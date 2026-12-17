@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { fallbackProducts } from "@/lib/products";
 import { supabase } from "@/lib/supabase";
 
-export const dynamic = "force-dynamic";
+export const dynamic = "force-static";
 
 export async function GET() {
   if (!supabase) return NextResponse.json({ products: fallbackProducts, source: "demo" });

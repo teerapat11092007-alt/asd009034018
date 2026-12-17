@@ -27,7 +27,7 @@ export default function HomePage() {
   const [mobileSearch, setMobileSearch] = useState(false);
 
   useEffect(() => {
-    fetch("/api/products").then((res) => res.json()).then((data) => {
+    fetch(`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/api/products`).then((res) => res.json()).then((data) => {
       if (Array.isArray(data.products)) setProducts(data.products);
     }).catch(() => undefined);
     try {
