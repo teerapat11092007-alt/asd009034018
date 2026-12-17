@@ -2,14 +2,14 @@ import { NextResponse } from "next/server";
 import { fallbackProducts } from "@/lib/products";
 import { supabase } from "@/lib/supabase";
 
-export const dynamic = "force-static";
+export const dynamic = "force-dynamic";
 
 export async function GET() {
   if (!supabase) return NextResponse.json({ products: fallbackProducts, source: "demo" });
 
   const { data, error } = await supabase
     .from("products")
-    .select("id,name,category,price,compare_at_price,image_url,badge,color")
+    .select("id,name,category,price,compare_at_price,image_url,badge,color,stock_quantity")
     .eq("is_active", true)
     .order("created_at", { ascending: false });
 

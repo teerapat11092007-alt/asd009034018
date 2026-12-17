@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "./store-panels.css";
 
 export const metadata: Metadata = {
   title: "LUMIÈRE — คัดสรรสิ่งดี ให้ทุกวันพิเศษ",

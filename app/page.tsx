@@ -2,6 +2,8 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { categories, fallbackProducts, type Product } from "@/lib/products";
+import { StorePanels } from "@/app/store-panels";
+import { supabase } from "@/lib/supabase";
 
 const money = (value: number) => new Intl.NumberFormat("th-TH", { style: "currency", currency: "THB", maximumFractionDigits: 0 }).format(value);
 
@@ -25,6 +27,7 @@ export default function HomePage() {
   const [cart, setCart] = useState<string[]>([]);
   const [toast, setToast] = useState("");
   const [mobileSearch, setMobileSearch] = useState(false);
+  const [panel, setPanel] = useState<"cart" | "favorites" | "account" | null>(null);
 
   useEffect(() => {
     fetch(`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/api/products`).then((res) => res.json()).then((data) => {
@@ -46,11 +49,25 @@ export default function HomePage() {
     const next = favorites.includes(id) ? favorites.filter((item) => item !== id) : [...favorites, id];
     setFavorites(next);
     localStorage.setItem("lumiere-favorites", JSON.stringify(next));
+    const client = supabase;
+    if (client) void client.auth.getUser().then(({ data }) => {
+      if (!data.user) return;
+      const query = next.includes(id)
+        ? client.from("favorites").upsert({ user_id: data.user.id, product_id: id }, { onConflict: "user_id,product_id" })
+        : client.from("favorites").delete().eq("user_id", data.user.id).eq("product_id", id);
+      void query;
+    });
     setToast(next.includes(id) ? "บันทึกในรายการโปรดแล้ว" : "นำออกจากรายการโปรดแล้ว");
     window.setTimeout(() => setToast(""), 2200);
   }
 
   function addToCart(product: Product) {
+    const quantity = cart.filter((item) => item === product.id).length;
+    if (quantity >= Math.min(20, product.stock_quantity ?? 20)) {
+      setToast(product.stock_quantity === 0 ? "สินค้าหมดชั่วคราว" : "เพิ่มได้สูงสุด 20 ชิ้นต่อรายการ");
+      window.setTimeout(() => setToast(""), 2200);
+      return;
+    }
     const next = [...cart, product.id];
     setCart(next);
     localStorage.setItem("lumiere-cart", JSON.stringify(next));
@@ -66,8 +83,9 @@ export default function HomePage() {
       <nav className="desktop-nav" aria-label="เมนูหลัก"><a href="#shop">สินค้าใหม่</a><a href="#shop">ผู้หญิง</a><a href="#shop">บ้านและไลฟ์สไตล์</a><a href="#story">เรื่องราวของเรา</a></nav>
       <div className="header-actions">
         <button className="icon-button search-desktop" aria-label="ค้นหา" onClick={() => document.getElementById("search-input")?.focus()}><Icon name="search" /></button>
-        <button className="icon-button" aria-label="บัญชี"><Icon name="user" /></button>
-        <button className="icon-button bag-button" aria-label={`ถุงช้อปปิง ${cart.length} ชิ้น`} onClick={() => setToast(cart.length ? `ในถุงมีสินค้า ${cart.length} ชิ้น` : "ถุงช้อปปิงของคุณยังว่างอยู่")}><Icon name="bag" />{cart.length > 0 && <span className="count-badge">{cart.length}</span>}</button>
+        <button className="icon-button" aria-label="บัญชี" onClick={() => setPanel("account")}><Icon name="user" /></button>
+        <button className="icon-button" aria-label={`รายการโปรด ${favorites.length} รายการ`} onClick={() => setPanel("favorites")}><Icon name="heart" />{favorites.length > 0 && <span className="count-badge">{favorites.length}</span>}</button>
+        <button className="icon-button bag-button" aria-label={`ถุงช้อปปิง ${cart.length} ชิ้น`} onClick={() => setPanel("cart")}><Icon name="bag" />{cart.length > 0 && <span className="count-badge">{cart.length}</span>}</button>
       </div>
     </header>
 
@@ -97,7 +115,7 @@ export default function HomePage() {
           <img src={product.image_url} alt={product.name} className="product-image" loading={index > 3 ? "lazy" : "eager"}/>
           {product.badge && <span className={product.badge.toLowerCase().includes("ลด") ? "product-badge sale-badge" : "product-badge"}>{product.badge}</span>}
           <button className={`favorite-button ${favorites.includes(product.id) ? "is-favorite" : ""}`} aria-label={favorites.includes(product.id) ? "นำออกจากรายการโปรด" : "เพิ่มในรายการโปรด"} aria-pressed={favorites.includes(product.id)} onClick={() => toggleFavorite(product.id)}><Icon name="heart" size={19}/></button>
-          <button className="quick-add" onClick={() => addToCart(product)}><span>เพิ่มลงถุง</span><span>＋</span></button>
+          <button className="quick-add" disabled={product.stock_quantity === 0} onClick={() => addToCart(product)}><span>{product.stock_quantity === 0 ? "สินค้าหมด" : "เพิ่มลงถุง"}</span><span>{product.stock_quantity === 0 ? "—" : "＋"}</span></button>
         </div>
         <div className="product-info"><p className="product-category">{product.category}</p><h3>{product.name}</h3><div className="price-row"><span className="price">{money(product.price)}</span>{product.compare_at_price && <span className="old-price">{money(product.compare_at_price)}</span>}</div></div>
       </article>)}</div> : <div className="empty-state"><span>⌕</span><h3>ไม่พบสินค้าที่ค้นหา</h3><p>ลองเปลี่ยนคำค้นหาหรือเลือกหมวดหมู่อื่น</p></div>}
@@ -107,6 +125,7 @@ export default function HomePage() {
     <section className="editorial" id="story"><div className="editorial-image"></div><div className="editorial-copy"><p className="eyebrow">A LITTLE MORE MEANINGFUL</p><h2>สิ่งของที่ดี<br/>ทำให้วันธรรมดา<br/><em>น่าจดจำ</em></h2><p>เราเชื่อในการเลือกสิ่งที่มีความหมาย ดีไซน์ที่อยู่กับเราได้นาน และคุณภาพที่สัมผัสได้ในทุกวัน</p><a className="text-link" href="#shop">รู้จัก LUMIÈRE <span>↗</span></a></div></section>
 
     <footer className="site-footer"><a className="wordmark footer-wordmark" href="#top">LUMIÈRE<span className="wordmark-dot">.</span></a><p>สิ่งที่เลือก บอกเล่าเรื่องราวของคุณ</p><div className="footer-bottom"><span>© 2026 LUMIÈRE. All rights reserved.</span><span>จัดส่งฟรี · ชำระเงินปลอดภัย · ดูแลโดย Concierge</span></div></footer>
+    <StorePanels panel={panel} onClose={() => setPanel(null)} onOpenAccount={() => setPanel("account")} products={products} cart={cart} setCart={setCart} favorites={favorites} setFavorites={setFavorites} notify={(message) => { setPanel(null); setToast(message); window.setTimeout(() => setToast(""), 2600); }} />
     {toast && <div className="toast" role="status">{toast}<button aria-label="ปิด" onClick={() => setToast("")}><Icon name="close" size={16}/></button></div>}
   </main>;
 }
