@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Product Quick View Modal with Quantity - E-commerce Mobile Web</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS with plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-highest": "#e0e2e7",
+            "on-tertiary-fixed-variant": "#004395",
+            "inverse-surface": "#2d3134",
+            "primary-fixed": "#ffdad6",
+            "on-error": "#ffffff",
+            "inverse-primary": "#ffb4ac",
+            "on-tertiary": "#ffffff",
+            "surface-container": "#eceef2",
+            "on-error-container": "#93000a",
+            "on-background": "#191c1f",
+            "primary-container": "#dd2e2e",
+            "inverse-on-surface": "#eff1f5",
+            "tertiary-container": "#2170e4",
+            "surface-container-low": "#f2f4f8",
+            "tertiary": "#0058be",
+            "surface-container-lowest": "#ffffff",
+            "secondary-fixed": "#e5e2e1",
+            "secondary-container": "#e2dfde",
+            "primary-fixed-dim": "#ffb4ac",
+            "surface-container-high": "#e6e8ed",
+            "outline": "#906f6c",
+            "on-secondary-fixed-variant": "#474746",
+            "tertiary-fixed": "#d8e2ff",
+            "on-secondary-container": "#636262",
+            "on-tertiary-container": "#fefcff",
+            "surface-bright": "#f7f9fe",
+            "on-primary-fixed-variant": "#93000e",
+            "error": "#ba1a1a",
+            "outline-variant": "#e5bdb9",
+            "on-surface": "#191c1f",
+            "on-surface-variant": "#5c403d",
+            "secondary": "#5f5e5e",
+            "primary": "#b90c18",
+            "on-secondary-fixed": "#1c1b1b",
+            "tertiary-fixed-dim": "#adc6ff",
+            "error-container": "#ffdad6",
+            "surface-variant": "#e0e2e7",
+            "on-primary-fixed": "#410003",
+            "surface-dim": "#d8dade",
+            "surface": "#f7f9fe",
+            "on-primary": "#ffffff",
+            "secondary-fixed-dim": "#c8c6c5",
+            "background": "#f7f9fe",
+            "on-primary-container": "#fffbff",
+            "on-secondary": "#ffffff",
+            "on-tertiary-fixed": "#001a42",
+            "surface-tint": "#bd111b"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "2xl": "1rem",
+            "3xl": "1.5rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-md": "0.75rem",
+            "space-lg": "1rem",
+            "space-xl": "1.5rem",
+            "space-2xl": "2rem",
+            "margin": "1rem",
+            "margin-md": "1.5rem",
+            "margin-lg": "2rem",
+            "gutter-sm": "0.75rem",
+            "gutter": "1rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-lg-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "Prompt", "sans-serif"]
+          },
+          "fontSize": {
+            "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "700" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.005em", "fontWeight": "400" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-lg-mobile": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-xl-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.025em", "fontWeight": "800" }],
+            "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "800" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased font-body-md text-body-md overflow-hidden relative min-h-screen">
+<!-- BACKGROUND: Simulated Discovery Page Behind the Dimmed Overlay -->
+<div class="fixed inset-0 overflow-y-auto filter blur-[2px] opacity-75 pointer-events-none select-none z-0">
+<!-- Simulated Top Bar from Shared Components Anchors -->
+<header class="fixed top-0 left-0 w-full z-10 flex items-center justify-between px-margin h-14 bg-surface/90 backdrop-blur-md shadow-sm border-b border-surface-variant/40">
+<button aria-label="Menu" class="w-10 h-10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold tracking-tight text-on-surface">LUMIÈRE</span>
+<div class="relative w-10 h-10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">shopping_bag</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary"></span>
+</div>
+</header>
+<!-- Simulated Store Grid & Filter Header -->
+<main class="pt-16 pb-24 px-margin space-y-4 max-w-lg mx-auto">
+<div class="flex items-center justify-between pt-2">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">COLLECTION 2025</span>
+<h1 class="font-headline-md text-headline-md text-on-surface">Lifestyle &amp; Devices</h1>
+</div>
+<div class="w-9 h-9 rounded-xl bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</div>
+</div>
+<!-- Simulated Grid Products -->
+<div class="grid grid-cols-2 gap-gutter-sm">
+<div class="bg-surface-container-lowest rounded-xl p-3 border border-surface-container-highest space-y-2">
+<div class="w-full aspect-[4/5] bg-surface-container rounded-lg overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="High-end sleek titanium smartwatch with dark silicone strap resting on a pristine white marble slab against a soft warm studio backdrop. The lighting is diffused and luminous, highlighting the brushed metallic frame and black circular sapphire crystal screen in a minimalist luxury e-commerce setup." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqMpO5sa7OprStVBeIfZx1EMzRZHeQO8OtvjgeuQCwA1AS5le6PGiZJsd4JSZf5Pxy4wg7XMIcnQzvkauvZv4w4gOTkiff2kecIBlx-YBBbjNS2h_C5WdANBlBrSyNGwGJXRSQXVvVvSmesumAwvzy3uxzaFXEIH1n3vicFZybP4Lv39uWY9ZeqkiCiPPetGB_pm1Zt8W4jMuC1x75N2YfMR7bBqzep2-BvhfQZIA"/>
+</div>
+<p class="font-label-md text-label-md text-on-surface truncate">Aura Smart Watch Series 5</p>
+<p class="font-headline-md text-headline-md text-primary font-bold">฿3,290</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-3 border border-surface-container-highest space-y-2">
+<div class="w-full aspect-[4/5] bg-surface-container rounded-lg overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="Minimalist ceramic aroma diffuser in sand-beige ceramic matte glaze on a clean wooden shelf. Soft gentle vapor wafts upward in natural morning sunlight, accentuating clean Scandinavian product aesthetic and peaceful lifestyle vibes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCo9I6fEc4nFVQxNIrC3H6SPFh2nZTcuo9uU23v39KNhEc60hCMzA1OOCw93QgVJMaWDC9fGdwRYhKC-kr29XdgOOC9UQv3yIbH6YVUTK1UXjCnELw1bZaHF0JNwuPqbFGvpgMGaUlNq7dvewd_X1EUQU0weR4n0WVSKTaawzgg5lPSNcme2zPaTUcM1IqzmPiX_XtcVgCrRYjLj37DGexCTlsBEVU0DaWG0tgWhmA"/>
+</div>
+<p class="font-label-md text-label-md text-on-surface truncate">Ceramic Diffuser Pure</p>
+<p class="font-headline-md text-headline-md text-on-surface font-bold">฿1,890</p>
+</div>
+</div>
+</main>
+</div>
+<!-- DIMMED SCRIM / BACKDROP (Task-focused Modal Context) -->
+<div class="fixed inset-0 bg-inverse-surface/40 backdrop-blur-[4px] z-40 transition-opacity duration-300"></div>
+<!-- PRODUCT QUICK VIEW BOTTOM SHEET -->
+<div class="fixed inset-x-0 bottom-0 z-50 flex flex-col justify-end max-w-lg mx-auto h-[813px] max-h-[850px] animate-in fade-in slide-in-from-bottom-8 duration-300">
+<div class="bg-surface-container-lowest rounded-t-3xl shadow-[0_20px_48px_-8px_rgba(26,26,26,0.22)] flex flex-col h-full overflow-hidden border-t border-surface-container-highest/60 relative">
+<!-- Sheet Header & Grab Bar -->
+<div class="relative pt-3 pb-2 px-margin flex items-center justify-between border-b border-surface-container/60 shrink-0 bg-surface-container-lowest z-10">
+<!-- Grab Pill Handle -->
+<div class="absolute top-2 left-1/2 -translate-x-1/2 w-10 h-1.5 bg-surface-container-highest rounded-full"></div>
+<div class="flex items-center gap-2 pt-1.5">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm tracking-wider uppercase font-bold">
+            OFFICIAL STORE
+          </span>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">
+            -15% SALE
+          </span>
+</div>
+<!-- Quick View Dismiss Button -->
+<button aria-label="ปิดหน้าต่างย่อสินค้า" class="w-9 h-9 rounded-full bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-on-surface transition-colors duration-150 active:scale-95">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Scrollable Product Content Area -->
+<div class="flex-1 overflow-y-auto overscroll-contain px-margin pt-3 pb-32 space-y-4 no-scrollbar">
+<!-- Image Gallery Preview Bento Card -->
+<div class="relative bg-surface-container-low rounded-2xl p-2 overflow-hidden border border-surface-container-highest/50">
+<div class="w-full aspect-[4/3] rounded-xl overflow-hidden relative bg-surface-container flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="A luxurious close-up studio shot of the Aura Smart Watch Series 5 Titanium Edition with a matte black strap, floating elegantly over a clean neutral pedestal. The watch face shows a crisp modern typography time display, illuminated with delicate studio rim lighting in a minimal, high-end retail visual style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBc7AgUYtDY6sezv1_fQtzxI2IX840f4BoB_ZaPsF8yAy7-mdKi9VEeufqzVaw1Xjw06qeHXhK8FlgYw9RT9BcwoeHyLghbXzj1KApER8Wf-CuzLUsRRvn1mvyX5YzRiQiaBFSjrNifpYNqJn92f9G2dmwq9pVT2ZYEmSWGVFhkeJfvvWf04kSnNN2Jv8VX9jJA3Ax6SdsfdLN4Gh3PbngaiQ1C3mnH3zi5FDiOh20"/>
+<!-- Wishlist Floating Icon Button -->
+<button aria-label="เพิ่มในรายการโปรด" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-md shadow-sm border border-surface-container-highest flex items-center justify-center text-primary active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<!-- Image Index Pagination Dots -->
+<div class="absolute bottom-3 left-1/2 -translate-x-1/2 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-inverse-surface/40 backdrop-blur-md">
+<span class="w-2 h-2 rounded-full bg-surface-container-lowest"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest/50"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest/50"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest/50"></span>
+</div>
+</div>
+</div>
+<!-- Product Identity & Ratings -->
+<div class="space-y-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">LUMIÈRE Tech &amp; Living</span>
+<span class="font-label-sm text-label-sm text-secondary">รหัสสินค้า: LMR-WAT5</span>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-on-surface leading-tight">
+            Aura Smart Watch Series 5 - Titanium Edition
+          </h2>
+<!-- Rating & Social Proof -->
+<div class="flex items-center gap-2 pt-0.5 flex-wrap">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">4.9</span>
+</div>
+<span class="text-secondary text-[12px]">•</span>
+<span class="font-body-sm text-body-sm text-secondary hover:underline cursor-pointer">420 รีวิว</span>
+<span class="text-secondary text-[12px]">•</span>
+<span class="font-label-md text-label-md text-secondary">ขายแล้ว 1.2k+ ชิ้น</span>
+</div>
+</div>
+<!-- Pricing & Promotional Highlight -->
+<div class="bg-surface-container-low rounded-xl p-3 border border-surface-container-highest/60 flex items-center justify-between">
+<div class="space-y-0.5">
+<div class="flex items-baseline gap-2">
+<span class="font-headline-xl-mobile text-headline-xl-mobile font-extrabold text-primary tracking-tight">฿3,290</span>
+<span class="font-body-sm text-body-sm text-secondary line-through">฿3,890</span>
+</div>
+<span class="inline-block px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm font-bold">
+              ประหยัด ฿600
+            </span>
+</div>
+<div class="text-right space-y-1">
+<span class="inline-flex items-center gap-1 text-primary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">bolt</span> จัดส่งด่วน 24 ชม.
+            </span>
+<div class="font-label-sm text-label-sm text-secondary">รับประกันของแท้ 100%</div>
+</div>
+</div>
+<!-- Voucher & Perk Tags -->
+<div class="grid grid-cols-2 gap-2">
+<div class="flex items-center gap-1.5 p-2 rounded-xl bg-surface-container-lowest border border-dashed border-outline-variant">
+<span class="material-symbols-outlined text-primary text-[18px]">local_shipping</span>
+<div class="truncate">
+<p class="font-label-sm text-label-sm font-bold text-on-surface truncate">จัดส่งฟรีทั่วไทย</p>
+<p class="font-body-sm text-[10px] text-secondary truncate">เมื่อสั่งซื้อ ฿1,500+</p>
+</div>
+</div>
+<div class="flex items-center gap-1.5 p-2 rounded-xl bg-surface-container-lowest border border-dashed border-outline-variant">
+<span class="material-symbols-outlined text-primary text-[18px]">confirmation_number</span>
+<div class="truncate">
+<p class="font-label-sm text-label-sm font-bold text-primary truncate">โค้ดลด LUMIERE10</p>
+<p class="font-body-sm text-[10px] text-secondary truncate">ลดเพิ่ม 10% ทันที</p>
+</div>
+</div>
+</div>
+<!-- Variant Selector 1: Color / Material -->
+<div class="space-y-2 pt-1 border-t border-surface-container/60">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface">สี / วัสดุตัวเรือน</span>
+<span class="font-label-md text-label-md text-primary font-medium">สีดำด้าน (Matte Black)</span>
+</div>
+<div class="flex items-center gap-2">
+<!-- Active Color Option -->
+<button class="flex items-center gap-2 px-3 py-2 rounded-xl border-2 border-primary bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm active:scale-95 transition-all">
+<span class="w-3.5 h-3.5 rounded-full bg-neutral-900 border border-neutral-300"></span>
+<span>สีดำด้าน (Matte Black)</span>
+<span class="material-symbols-outlined text-primary text-[16px]">check</span>
+</button>
+<!-- Inactive Color Option -->
+<button class="flex items-center gap-2 px-3 py-2 rounded-xl border border-surface-container-highest bg-surface-container-lowest text-secondary font-label-md text-label-md hover:text-on-surface active:scale-95 transition-all">
+<span class="w-3.5 h-3.5 rounded-full bg-slate-300 border border-neutral-300"></span>
+<span>สีเงิน (Silver)</span>
+</button>
+</div>
+</div>
+<!-- Variant Selector 2: Size / Spec -->
+<div class="space-y-2 pt-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface">ขนาดหน้าปัด (Size)</span>
+<span class="font-label-sm text-label-sm text-secondary">ตารางขนาด</span>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<!-- Option 1: 40mm -->
+<button class="py-2.5 px-3 rounded-xl border border-surface-container-highest bg-surface-container-lowest text-secondary font-label-md text-label-md text-center hover:border-on-surface active:scale-95 transition-all">
+              40mm (ข้อมือ 13-17 ซม.)
+            </button>
+<!-- Option 2: 44mm (Selected) -->
+<button class="py-2.5 px-3 rounded-xl border-2 border-primary bg-primary-fixed/20 text-on-surface font-label-md text-label-md font-bold text-center flex items-center justify-center gap-1.5 shadow-sm active:scale-95 transition-all">
+<span>44mm (รุ่นยอดนิยม)</span>
+<span class="material-symbols-outlined text-primary text-[16px]">check_circle</span>
+</button>
+</div>
+</div>
+<!-- Quantity Selector & Inventory Status -->
+<div class="flex items-center justify-between py-2 border-t border-surface-container/60">
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md font-bold text-on-surface">จำนวน</span>
+<span class="font-label-sm text-label-sm text-secondary">(มีสินค้าในคลัง 18 ชิ้น)</span>
+</div>
+</div>
+<div class="flex items-center border border-surface-container-highest rounded-xl bg-surface-container-low overflow-hidden h-10 shadow-sm">
+<button aria-label="ลดจำนวน" class="w-9 h-full flex items-center justify-center text-secondary hover:text-on-surface hover:bg-surface-container active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="w-10 text-center font-label-lg text-label-lg font-bold text-on-surface select-none">1</span>
+<button aria-label="เพิ่มจำนวน" class="w-9 h-full flex items-center justify-center text-secondary hover:text-on-surface hover:bg-surface-container active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+<!-- Key Feature Bullet Badges -->
+<div class="p-3 bg-surface-container-low rounded-xl border border-surface-container-highest/60 space-y-2">
+<span class="font-label-sm text-label-sm font-bold text-secondary uppercase tracking-wider">จุดเด่นที่สำคัญ</span>
+<div class="flex flex-wrap gap-1.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-surface-container-lowest border border-surface-container-highest text-on-surface font-body-sm text-[11px] font-medium">
+<span class="material-symbols-outlined text-primary text-[14px]">water_drop</span> กันน้ำระดับ 5ATM
+            </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-surface-container-lowest border border-surface-container-highest text-on-surface font-body-sm text-[11px] font-medium">
+<span class="material-symbols-outlined text-primary text-[14px]">battery_charging_full</span> แบตเตอรี่ 7 วัน
+            </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-surface-container-lowest border border-surface-container-highest text-on-surface font-body-sm text-[11px] font-medium">
+<span class="material-symbols-outlined text-primary text-[14px]">verified</span> ประกันศูนย์ไทย 1 ปี
+            </span>
+</div>
+</div>
+<!-- Full Details Navigation Link -->
+<div class="pt-1 text-center">
+<a class="inline-flex items-center gap-1 font-label-md text-label-md font-bold text-on-surface hover:text-primary transition-colors py-1" href="#">
+<span>ดูรายละเอียดสินค้าแบบเต็ม (Full Details)</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- STICKY BOTTOM PURCHASE ACTION BAR (Mobile Touch Optimized) -->
+<div class="fixed bottom-0 inset-x-0 bg-surface-container-lowest/95 backdrop-blur-md border-t border-surface-container-highest px-margin py-3 z-30 shadow-[0_-4px_20px_rgba(0,0,0,0.06)] max-w-lg mx-auto">
+<div class="flex items-center gap-2">
+<!-- Secondary Action: Chat / Share -->
+<button aria-label="ติดต่อแชทร้านค้า" class="w-11 h-12 rounded-xl border border-surface-container-highest flex items-center justify-center text-on-surface hover:bg-surface-container-low active:scale-95 transition-all shrink-0">
+<span class="material-symbols-outlined text-[20px]">chat_bubble_outline</span>
+</button>
+<!-- Add to Cart Outline CTA -->
+<button class="flex-1 h-12 rounded-xl border-2 border-on-surface text-on-surface font-label-md text-label-md font-bold flex items-center justify-center gap-1.5 hover:bg-surface-container-low active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>ใส่ตะกร้า</span>
+</button>
+<!-- Primary Brand CTA: Buy Now with dynamic total -->
+<button class="flex-[1.25] h-12 rounded-xl bg-primary-container text-on-primary font-label-md text-label-md font-bold flex items-center justify-center gap-1 shadow-md hover:opacity-95 active:scale-95 transition-all">
+<span>ซื้อทันที</span>
+<span class="font-headline-md text-headline-md leading-none ml-1">฿3,290</span>
+</button>
+</div>
+<!-- Mobile Home Bar Space Reserve -->
+<div class="h-1 w-full"></div>
+</div>
+</div>
+</div>
+</body></html>

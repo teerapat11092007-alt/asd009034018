@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>LUMIÈRE - ตะกร้าสินค้าและชำระเงิน</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-bright": "#f7f9fe",
+            "error-container": "#ffdad6",
+            "primary-fixed-dim": "#ffb4ac",
+            "on-tertiary": "#ffffff",
+            "secondary-fixed": "#e5e2e1",
+            "on-error-container": "#93000a",
+            "surface-dim": "#d8dade",
+            "surface-container-low": "#f2f4f8",
+            "on-error": "#ffffff",
+            "on-primary": "#ffffff",
+            "background": "#f7f9fe",
+            "inverse-surface": "#2d3134",
+            "on-secondary-fixed": "#1c1b1b",
+            "secondary-container": "#e2dfde",
+            "on-primary-container": "#fffbff",
+            "tertiary-fixed-dim": "#adc6ff",
+            "surface-tint": "#bd111b",
+            "on-tertiary-fixed": "#001a42",
+            "tertiary-container": "#2170e4",
+            "surface": "#f7f9fe",
+            "surface-container": "#eceef2",
+            "on-primary-fixed-variant": "#93000e",
+            "on-surface": "#191c1f",
+            "on-secondary": "#ffffff",
+            "primary-container": "#dd2e2e",
+            "surface-container-highest": "#e0e2e7",
+            "surface-container-high": "#e6e8ed",
+            "secondary-fixed-dim": "#c8c6c5",
+            "on-primary-fixed": "#410003",
+            "on-background": "#191c1f",
+            "primary": "#b90c18",
+            "on-tertiary-container": "#fefcff",
+            "on-surface-variant": "#5c403d",
+            "outline": "#906f6c",
+            "secondary": "#5f5e5e",
+            "on-secondary-fixed-variant": "#474746",
+            "surface-container-lowest": "#ffffff",
+            "inverse-primary": "#ffb4ac",
+            "on-secondary-container": "#636262",
+            "tertiary-fixed": "#d8e2ff",
+            "surface-variant": "#e0e2e7",
+            "tertiary": "#0058be",
+            "error": "#ba1a1a",
+            "primary-fixed": "#ffdad6",
+            "outline-variant": "#e5bdb9",
+            "on-tertiary-fixed-variant": "#004395",
+            "inverse-on-surface": "#eff1f5"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin-lg": "2rem",
+            "space-lg": "1rem",
+            "margin-md": "1.5rem",
+            "gutter-sm": "0.75rem",
+            "margin": "1rem",
+            "space-sm": "0.5rem",
+            "gutter": "1rem",
+            "space-md": "0.75rem",
+            "space-xl": "1.5rem",
+            "space-2xl": "2rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "body-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-lg-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"]
+          },
+          "fontSize": {
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "700" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-lg-mobile": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.005em", "fontWeight": "400" }],
+            "headline-xl-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.025em", "fontWeight": "800" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .material-symbols-outlined.fill {
+      font-variation-settings: 'FILL' 1;
+    }
+    /* Hide scrollbars while preserving scrolling */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md antialiased min-h-screen pb-36">
+<!-- ================= TOP APP BAR ================= -->
+<!-- Structured as small task/cart header with back, brand & edit action -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-margin h-14 bg-surface/90 backdrop-blur-md shadow-sm transition-all">
+<div class="flex items-center gap-space-sm">
+<button aria-label="กลับสู่หน้าก่อน" class="w-10 h-10 -ml-2 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container active:scale-95 transition-transform duration-100 ease-out" type="button">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<div class="flex items-baseline gap-space-xs">
+<h1 class="font-headline-md text-headline-md font-bold tracking-tight text-on-surface">ตะกร้าสินค้า</h1>
+<span class="font-label-md text-label-md text-primary font-bold">(3)</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="text-on-surface-variant font-label-md text-label-md hover:text-primary active:scale-95 transition-transform duration-100 ease-out px-space-xs py-1 rounded" type="button">
+        แก้ไข
+      </button>
+<button aria-label="แจ้งเตือน" class="w-9 h-9 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container active:scale-95 transition-transform duration-100 ease-out relative" type="button">
+<span class="material-symbols-outlined" data-icon="chat_bubble_outline">chat_bubble_outline</span>
+<span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-primary ring-2 ring-surface-container-lowest"></span>
+</button>
+</div>
+</header>
+<!-- Canvas Padding for fixed header -->
+<div class="h-14"></div>
+<main class="px-margin max-w-lg mx-auto space-y-space-md pt-space-sm">
+<!-- Free Shipping Progress Indicator -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm border border-surface-variant/40 flex items-center gap-space-md">
+<div class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]" data-icon="local_shipping">local_shipping</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-center mb-1">
+<p class="font-label-md text-label-md font-bold text-on-surface">คุณได้รับสิทธิ์จัดส่งฟรีแล้ว!</p>
+<span class="font-label-sm text-label-sm text-primary font-bold">฿0</span>
+</div>
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full transition-all duration-500" style="width: 100%;"></div>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mt-1">ยอดสั่งซื้อของคุณเกิน ฿990 ประหยัดค่าส่ง ฿50</p>
+</div>
+</div>
+<!-- ================= 2. STORE & CART ITEMS GROUPING ================= -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm border border-surface-variant/40 space-y-space-md">
+<!-- Store Header Row -->
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-variant/30">
+<label class="flex items-center gap-space-sm cursor-pointer select-none">
+<input checked="" class="w-5 h-5 rounded text-primary focus:ring-primary border-outline-variant focus:ring-offset-0 transition-colors" type="checkbox"/>
+<div class="flex items-center gap-1.5">
+<span class="font-headline-md text-body-md font-bold tracking-tight text-on-surface">LUMIÈRE OFFICIAL STORE</span>
+<span class="material-symbols-outlined fill text-primary text-[18px]" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</label>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container-low text-secondary font-semibold">ร้านค้าทางการ</span>
+</div>
+<!-- Item 1: Aura Smart Watch -->
+<div class="flex gap-space-sm pt-space-xs relative group">
+<div class="pt-10">
+<input checked="" class="w-5 h-5 rounded text-primary focus:ring-primary border-outline-variant focus:ring-offset-0 transition-colors" type="checkbox"/>
+</div>
+<!-- Product Thumbnail with aspect ratio -->
+<div class="w-24 h-24 rounded-lg bg-surface-container-low overflow-hidden shrink-0 relative border border-surface-variant/30">
+<img class="w-full h-full object-cover" data-alt="A minimalist sleek Aura Smart Watch Series 5 with a Midnight Black matte aluminum chassis resting on a light neutral stone plinth. Illuminated by subtle soft gallery lighting emphasizing high-contrast display curves and crisp digital interfaces. Clean contemporary studio aesthetic with delicate shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzIcGE63vjeL8rQF0Di4jIx2PE2AuR9x-Zcii9Id6owhkhr9oQHvWTPCoUHrQf5Hh5wLSWjE92y7m3gTc7Xs2g3lx7y15zwOvVr2UT1kLM4HMlFspr34y_V7Jujv78_10rebgBbEEB4dNafm_h-9hIpqPNptZsJkBFX48j0rkEMu3MLVIzbn1HyiK9ofA5u8CWOzR7to2C5B5BduWDn02vEvA3vrR1K7uj-bi4Qgo"/>
+<span class="absolute top-1 left-1 bg-primary text-on-primary font-label-sm text-label-sm px-1.5 py-0.5 rounded-full font-bold shadow-sm">-25%</span>
+</div>
+<!-- Product Details -->
+<div class="flex-1 flex flex-col justify-between min-w-0">
+<div class="space-y-0.5">
+<div class="flex justify-between items-start gap-1">
+<h2 class="font-label-lg text-label-lg font-bold text-on-surface line-clamp-1 leading-snug">Aura Smart Watch Series 5</h2>
+<button aria-label="ลบสินค้า" class="text-secondary hover:text-error active:scale-90 transition-transform p-0.5 -mr-1" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="delete">delete</span>
+</button>
+</div>
+<div class="inline-flex items-center gap-1 px-2 py-0.5 bg-surface-container-low rounded text-secondary font-body-sm text-body-sm">
+<span>42mm, Midnight Black</span>
+<span class="material-symbols-outlined text-[14px]" data-icon="keyboard_arrow_down">keyboard_arrow_down</span>
+</div>
+</div>
+<div class="flex items-center justify-between mt-2 pt-1">
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">฿3,290</span>
+<span class="font-body-sm text-body-sm text-secondary line-through">฿4,390</span>
+</div>
+<!-- Stepper -->
+<div class="flex items-center border border-surface-variant rounded-lg bg-surface-container-lowest overflow-hidden">
+<button aria-label="ลดจำนวน" class="w-7 h-7 flex items-center justify-center text-on-surface hover:bg-surface-container active:bg-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]" data-icon="remove">remove</span>
+</button>
+<span class="w-8 text-center font-label-md text-label-md font-bold text-on-surface">1</span>
+<button aria-label="เพิ่มจำนวน" class="w-7 h-7 flex items-center justify-center text-on-surface hover:bg-surface-container active:bg-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="h-px bg-surface-variant/30"></div>
+<!-- Item 2: Minimalist Linen Shirt -->
+<div class="flex gap-space-sm relative group">
+<div class="pt-10">
+<input checked="" class="w-5 h-5 rounded text-primary focus:ring-primary border-outline-variant focus:ring-offset-0 transition-colors" type="checkbox"/>
+</div>
+<div class="w-24 h-24 rounded-lg bg-surface-container-low overflow-hidden shrink-0 relative border border-surface-variant/30">
+<img class="w-full h-full object-cover" data-alt="An artisanal minimalist linen shirt in pure off-white texture casually folded against a bright warm interior backdrop. Ultra high resolution organic fabric weaves captured in crisp daytime studio light with soft architectural shadows and Scandinavian retail elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDvgnXz_Gu0_8NzA4hde1Z12EzWzsLoKqLwu8VSW7CPfGdUHVcW9z0IVgXFzFx_ot37ZXb6HNy68mLaOePsdiWbMKvOrXunUf47hX-c6cjoYj2Pn8CTzJ1-rP2UKOX4qLZRPhC9JB1YG67XrY4QnN30UEl-fVKmXndV79poo1ug6c2PP3dgTiSahwwrjc0aHe6UdopuSDj-Px6jc8t7vuByQ-zAXSdBpYwTyy-rBk"/>
+</div>
+<div class="flex-1 flex flex-col justify-between min-w-0">
+<div class="space-y-0.5">
+<div class="flex justify-between items-start gap-1">
+<h2 class="font-label-lg text-label-lg font-bold text-on-surface line-clamp-1 leading-snug">Minimalist Linen Shirt</h2>
+<button aria-label="ลบสินค้า" class="text-secondary hover:text-error active:scale-90 transition-transform p-0.5 -mr-1" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="delete">delete</span>
+</button>
+</div>
+<div class="inline-flex items-center gap-1 px-2 py-0.5 bg-surface-container-low rounded text-secondary font-body-sm text-body-sm">
+<span>Size M, Off-White</span>
+<span class="material-symbols-outlined text-[14px]" data-icon="keyboard_arrow_down">keyboard_arrow_down</span>
+</div>
+</div>
+<div class="flex items-center justify-between mt-2 pt-1">
+<div>
+<span class="font-headline-md text-headline-md font-bold text-on-surface">฿1,290</span>
+</div>
+<!-- Stepper -->
+<div class="flex items-center border border-surface-variant rounded-lg bg-surface-container-lowest overflow-hidden">
+<button aria-label="ลดจำนวน" class="w-7 h-7 flex items-center justify-center text-on-surface hover:bg-surface-container active:bg-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]" data-icon="remove">remove</span>
+</button>
+<span class="w-8 text-center font-label-md text-label-md font-bold text-on-surface">1</span>
+<button aria-label="เพิ่มจำนวน" class="w-7 h-7 flex items-center justify-center text-on-surface hover:bg-surface-container active:bg-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="h-px bg-surface-variant/30"></div>
+<!-- Item 3: Ceramic Aroma Diffuser -->
+<div class="flex gap-space-sm relative group">
+<div class="pt-10">
+<input checked="" class="w-5 h-5 rounded text-primary focus:ring-primary border-outline-variant focus:ring-offset-0 transition-colors" type="checkbox"/>
+</div>
+<div class="w-24 h-24 rounded-lg bg-surface-container-low overflow-hidden shrink-0 relative border border-surface-variant/30">
+<img class="w-full h-full object-cover" data-alt="A modern matte terracotta ceramic aroma diffuser with gentle micro-mist emitting upward against a clean warm off-white gallery wall. Captured in natural Scandinavian daylight with subtle earthen tones and luxury lifestyle home interior accessories." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAigCYy4z9Ab8Qqqhfm09HC2kF0aPCWYEHxPu0OmQblSSwH5RTFtKK9IUxdpKDqnKWOXv2-dMWKBKByOZawdx2OttPvzwnXkoWgk3b9AL2cxAoGyeih3uDj-V9VhjOR3mIbw6NgHkwQRePGl-9PLcooRrmznqrKHzjysWbGv8b2zzkuFgd8dNsO2gIPhnKHdkKHQ_y4hviQ64Kn-4PTI9fiTeDsT7NFBH3BhprQJvA"/>
+</div>
+<div class="flex-1 flex flex-col justify-between min-w-0">
+<div class="space-y-0.5">
+<div class="flex justify-between items-start gap-1">
+<h2 class="font-label-lg text-label-lg font-bold text-on-surface line-clamp-1 leading-snug">Ceramic Aroma Diffuser</h2>
+<button aria-label="ลบสินค้า" class="text-secondary hover:text-error active:scale-90 transition-transform p-0.5 -mr-1" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="delete">delete</span>
+</button>
+</div>
+<div class="inline-flex items-center gap-1 px-2 py-0.5 bg-surface-container-low rounded text-secondary font-body-sm text-body-sm">
+<span>Terracotta Edition</span>
+<span class="material-symbols-outlined text-[14px]" data-icon="keyboard_arrow_down">keyboard_arrow_down</span>
+</div>
+</div>
+<div class="flex items-center justify-between mt-2 pt-1">
+<div>
+<span class="font-headline-md text-headline-md font-bold text-on-surface">฿1,450</span>
+</div>
+<!-- Stepper -->
+<div class="flex items-center border border-surface-variant rounded-lg bg-surface-container-lowest overflow-hidden">
+<button aria-label="ลดจำนวน" class="w-7 h-7 flex items-center justify-center text-on-surface hover:bg-surface-container active:bg-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]" data-icon="remove">remove</span>
+</button>
+<span class="w-8 text-center font-label-md text-label-md font-bold text-on-surface">1</span>
+<button aria-label="เพิ่มจำนวน" class="w-7 h-7 flex items-center justify-center text-on-surface hover:bg-surface-container active:bg-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 3. DELIVERY ADDRESS & SHIPPING PREVIEW CARD ================= -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm border border-surface-variant/40 space-y-space-md">
+<!-- Address Header -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="location_on">location_on</span>
+<h2 class="font-headline-md text-body-md font-bold text-on-surface">ที่อยู่จัดส่ง</h2>
+</div>
+<button class="font-label-md text-label-md font-semibold text-primary hover:underline active:scale-95 transition-transform" type="button">
+          แก้ไข / เปลี่ยน
+        </button>
+</div>
+<!-- Address Content -->
+<div class="bg-surface-container-low/60 rounded-lg p-space-md border border-surface-variant/30 flex items-start justify-between">
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Kittisak M.</span>
+<span class="text-secondary font-body-sm text-body-sm">| 081-xxx-xxxx</span>
+<span class="bg-surface-container text-secondary text-[10px] font-bold px-1.5 py-0.5 rounded">บ้าน</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary leading-relaxed">
+            123/45 ถนนสุขุมวิท แขวงคลองเตย เขตคลองเตย กรุงเทพมหานคร 10110
+          </p>
+</div>
+</div>
+<!-- Shipping Option -->
+<div class="pt-space-xs border-t border-surface-variant/30">
+<div class="flex items-start justify-between">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] mt-0.5" data-icon="local_shipping">local_shipping</span>
+<div>
+<p class="font-label-md text-label-md font-bold text-on-surface">จัดส่งมาตรฐาน (Standard Delivery)</p>
+<p class="font-body-sm text-body-sm text-secondary">รับสินค้าภายใน 2-3 วันทำการ</p>
+<span class="inline-block mt-1 font-label-sm text-label-sm text-primary font-semibold bg-primary-fixed/40 px-2 py-0.5 rounded-full">
+                ส่งฟรีเมื่อช้อปครบ ฿990
+              </span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-md text-label-md font-bold text-primary">ฟรี</span>
+<span class="block font-body-sm text-body-sm text-secondary line-through">฿50</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 4. VOUCHER & DISCOUNT CODE ================= -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm border border-surface-variant/40 space-y-space-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="confirmation_number">confirmation_number</span>
+<h2 class="font-headline-md text-body-md font-bold text-on-surface">คูปองและส่วนลด</h2>
+</div>
+<!-- Coupon input & button -->
+<div class="flex gap-space-sm">
+<div class="relative flex-1">
+<input class="w-full h-12 bg-surface-container-low border border-surface-variant/50 focus:border-on-surface focus:bg-surface-container-lowest rounded-xl px-space-md font-body-md text-body-md font-bold uppercase text-on-surface transition-all outline-none" placeholder="กรอกโค้ดส่วนลด" type="text" value="LUMIERE10"/>
+<span class="material-symbols-outlined absolute right-3 top-3 text-primary text-[20px]" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<button class="h-12 px-space-lg rounded-xl bg-on-surface text-surface-bright font-label-md text-label-md font-bold hover:bg-secondary active:scale-95 transition-all" type="button">
+          ใช้โค้ด
+        </button>
+</div>
+<!-- Applied Coupon Tag -->
+<div class="flex items-center justify-between p-2.5 bg-primary-fixed/30 border border-primary-fixed-dim rounded-lg">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]" data-icon="loyalty">loyalty</span>
+<span class="font-label-md text-label-md font-bold text-primary">LUMIERE10 ลดเพิ่ม 10% สำหรับสมาชิก</span>
+</div>
+<span class="font-label-sm text-label-sm font-bold text-primary">-฿603</span>
+</div>
+</section>
+<!-- ================= 5. PAYMENT METHOD SELECTION ================= -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm border border-surface-variant/40 space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="payments">payments</span>
+<h2 class="font-headline-md text-body-md font-bold text-on-surface">วิธีการชำระเงิน</h2>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">ดูทั้งหมด</span>
+</div>
+<div class="space-y-2">
+<!-- Option 1: PromptPay QR Code (Selected Default) -->
+<label class="flex items-center justify-between p-space-md rounded-xl border-2 border-primary bg-primary-fixed/15 cursor-pointer transition-all">
+<div class="flex items-center gap-space-md">
+<input checked="" class="w-5 h-5 text-primary border-outline-variant focus:ring-primary focus:ring-offset-0" name="payment_method" type="radio"/>
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center border border-surface-variant/60 shadow-xs">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="qr_code_2">qr_code_2</span>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">พร้อมเพย์ (PromptPay QR)</span>
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-1.5 py-0.2 rounded-full font-bold">แนะนำ</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">สแกนจ่ายง่าย ปลอดภัย ไม่มีค่าธรรมเนียม</p>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</label>
+<!-- Option 2: Credit/Debit Card -->
+<label class="flex items-center justify-between p-space-md rounded-xl border border-surface-variant/60 bg-surface-container-lowest hover:bg-surface-container-low cursor-pointer transition-all">
+<div class="flex items-center gap-space-md">
+<input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary" name="payment_method" type="radio"/>
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center border border-surface-variant/60 shadow-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]" data-icon="credit_card">credit_card</span>
+</div>
+<div>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">บัตรเครดิต / เดบิต</span>
+<p class="font-body-sm text-body-sm text-secondary">Visa, Mastercard, JCB</p>
+</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">•••• 4242</span>
+</label>
+<!-- Option 3: Mobile Banking -->
+<label class="flex items-center justify-between p-space-md rounded-xl border border-surface-variant/60 bg-surface-container-lowest hover:bg-surface-container-low cursor-pointer transition-all">
+<div class="flex items-center gap-space-md">
+<input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary" name="payment_method" type="radio"/>
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center border border-surface-variant/60 shadow-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]" data-icon="account_balance">account_balance</span>
+</div>
+<div>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">โมบายแบงก์กิ้ง (Mobile Banking)</span>
+<p class="font-body-sm text-body-sm text-secondary">K PLUS, SCB EASY, Krungthai NEXT</p>
+</div>
+</div>
+</div>
+</label>
+<!-- Option 4: TrueMoney -->
+<label class="flex items-center justify-between p-space-md rounded-xl border border-surface-variant/60 bg-surface-container-lowest hover:bg-surface-container-low cursor-pointer transition-all">
+<div class="flex items-center gap-space-md">
+<input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary" name="payment_method" type="radio"/>
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center border border-surface-variant/60 shadow-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]" data-icon="account_balance_wallet">account_balance_wallet</span>
+</div>
+<div>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">ทรูมันนี่ (TrueMoney Wallet)</span>
+<p class="font-body-sm text-body-sm text-secondary">เชื่อมต่อวอลเล็ตชำระทันที</p>
+</div>
+</div>
+</div>
+</label>
+</div>
+</section>
+<!-- ================= 6. ORDER SUMMARY BREAKDOWN ================= -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm border border-surface-variant/40 space-y-space-sm mb-6">
+<h2 class="font-headline-md text-body-md font-bold text-on-surface mb-space-sm">สรุปข้อมูลคำสั่งซื้อ</h2>
+<div class="flex justify-between items-center font-body-md text-body-md">
+<span class="text-secondary">ยอดรวมสินค้า (3 ชิ้น)</span>
+<span class="font-semibold text-on-surface">฿6,030</span>
+</div>
+<div class="flex justify-between items-center font-body-md text-body-md">
+<span class="text-secondary flex items-center gap-1">
+          ส่วนลดโปรโมชัน
+          <span class="font-label-sm text-label-sm bg-primary-fixed/50 text-primary px-1 rounded">10%</span>
+</span>
+<span class="font-bold text-primary">-฿603</span>
+</div>
+<div class="flex justify-between items-center font-body-md text-body-md">
+<span class="text-secondary">ค่าจัดส่ง (Standard Delivery)</span>
+<div class="text-right">
+<span class="font-bold text-primary">ฟรี</span>
+<span class="text-secondary line-through font-body-sm text-body-sm ml-1">฿50</span>
+</div>
+</div>
+<div class="h-px bg-surface-variant/40 my-space-xs"></div>
+<div class="flex justify-between items-baseline pt-1">
+<div>
+<span class="font-headline-md text-headline-md font-bold text-on-surface">ยอดชำระสุทธิ</span>
+<p class="font-body-sm text-body-sm text-secondary">รวมภาษีมูลค่าเพิ่ม 7% แล้ว</p>
+</div>
+<div class="text-right">
+<span class="font-headline-xl-mobile text-headline-xl-mobile font-extrabold text-primary">฿5,427</span>
+</div>
+</div>
+<!-- Trust Badges -->
+<div class="pt-space-sm mt-space-sm border-t border-surface-variant/30 grid grid-cols-3 gap-2 text-center">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-[18px] text-secondary" data-icon="verified_user">verified_user</span>
+<span class="font-label-sm text-[10px] text-secondary mt-0.5">รับประกันแท้ 100%</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-[18px] text-secondary" data-icon="replay">replay</span>
+<span class="font-label-sm text-[10px] text-secondary mt-0.5">คืนสินค้าใน 15 วัน</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-[18px] text-secondary" data-icon="lock">lock</span>
+<span class="font-label-sm text-[10px] text-secondary mt-0.5">ชำระเงินปลอดภัย</span>
+</div>
+</div>
+</section>
+</main>
+<!-- ================= 7. STICKY BOTTOM CHECKOUT PURCHASE BAR ================= -->
+<!-- Contextual purchase bar with full-width primary CTA -->
+<aside class="fixed bottom-0 left-0 w-full z-50 bg-surface/95 dark:bg-inverse-surface/95 backdrop-blur-md shadow-[0_-4px_20px_rgba(0,0,0,0.08)] border-t border-surface-variant/40 py-2.5 px-margin">
+<div class="max-w-lg mx-auto flex items-center justify-between gap-space-md">
+<!-- Select all & Total -->
+<div class="flex items-center gap-space-sm min-w-0">
+<label class="flex items-center gap-1.5 cursor-pointer shrink-0">
+<input checked="" class="w-5 h-5 rounded text-primary focus:ring-primary border-outline-variant focus:ring-offset-0 transition-colors" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface font-semibold">ทั้งหมด</span>
+</label>
+<div class="flex flex-col pl-1 min-w-0">
+<div class="flex items-baseline gap-1">
+<span class="font-label-sm text-label-sm text-secondary font-medium">รวมสุทธิ:</span>
+<span class="font-headline-md text-headline-md font-extrabold text-primary truncate">฿5,427</span>
+</div>
+<span class="font-label-sm text-[11px] text-primary font-bold">ประหยัด ฿603</span>
+</div>
+</div>
+<!-- Action Button (Solid Primary Red CTA) -->
+<button class="h-12 px-6 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg font-bold shadow-md hover:bg-primary/95 active:scale-98 transition-transform duration-100 ease-out flex items-center justify-center shrink-0" type="button">
+<span>สั่งซื้อสินค้า (3)</span>
+<span class="material-symbols-outlined ml-1 text-[20px]" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</aside>
+<!-- Lightweight micro-interaction script -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Simple interactive quantity steppers
+      const steppers = document.querySelectorAll('.flex.items-center.border.border-surface-variant');
+      steppers.forEach(stepper => {
+        const minusBtn = stepper.querySelector('button[aria-label="ลดจำนวน"]');
+        const plusBtn = stepper.querySelector('button[aria-label="เพิ่มจำนวน"]');
+        const countSpan = stepper.querySelector('span');
+
+        if(minusBtn && plusBtn && countSpan) {
+          minusBtn.addEventListener('click', () => {
+            let val = parseInt(countSpan.textContent, 10);
+            if(val > 1) {
+              countSpan.textContent = val - 1;
+            }
+          });
+          plusBtn.addEventListener('click', () => {
+            let val = parseInt(countSpan.textContent, 10);
+            countSpan.textContent = val + 1;
+          });
+        }
+      });
+    });
+  </script>
+</body></html>

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+
+<html lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUMIÈRE - ตั้งค่าและการแจ้งเตือน</title>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Plus Jakarta Sans & Prompt for Thai Pairing -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "outline": "#906f6c",
+            "on-secondary-fixed": "#1c1b1b",
+            "secondary": "#5f5e5e",
+            "tertiary-fixed-dim": "#adc6ff",
+            "on-tertiary-container": "#fefcff",
+            "outline-variant": "#e5bdb9",
+            "on-tertiary": "#ffffff",
+            "tertiary-container": "#2170e4",
+            "on-surface": "#191c1f",
+            "surface-container": "#eceef2",
+            "inverse-surface": "#2d3134",
+            "surface-tint": "#bd111b",
+            "surface-bright": "#f7f9fe",
+            "error-container": "#ffdad6",
+            "on-primary-container": "#fffbff",
+            "inverse-on-surface": "#eff1f5",
+            "surface-dim": "#d8dade",
+            "surface-variant": "#e0e2e7",
+            "error": "#ba1a1a",
+            "primary-fixed-dim": "#ffb4ac",
+            "on-background": "#191c1f",
+            "on-tertiary-fixed-variant": "#004395",
+            "on-secondary-container": "#636262",
+            "primary-fixed": "#ffdad6",
+            "on-primary-fixed": "#410003",
+            "surface-container-highest": "#e0e2e7",
+            "inverse-primary": "#ffb4ac",
+            "on-primary": "#ffffff",
+            "secondary-container": "#e2dfde",
+            "on-error-container": "#93000a",
+            "on-secondary": "#ffffff",
+            "tertiary": "#0058be",
+            "primary-container": "#dd2e2e",
+            "on-surface-variant": "#5c403d",
+            "on-secondary-fixed-variant": "#474746",
+            "secondary-fixed-dim": "#c8c6c5",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary-fixed": "#001a42",
+            "on-primary-fixed-variant": "#93000e",
+            "secondary-fixed": "#e5e2e1",
+            "background": "#f7f9fe",
+            "tertiary-fixed": "#d8e2ff",
+            "surface-container-high": "#e6e8ed",
+            "surface": "#f7f9fe",
+            "on-error": "#ffffff",
+            "surface-container-low": "#f2f4f8",
+            "primary": "#b90c18"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "1.5rem",
+            "space-2xl": "2rem",
+            "space-sm": "0.5rem",
+            "margin-md": "1.5rem",
+            "margin-lg": "2rem",
+            "gutter-sm": "0.75rem",
+            "space-lg": "1rem",
+            "space-xs": "0.25rem",
+            "gutter": "1rem",
+            "margin": "1rem",
+            "space-md": "0.75rem"
+          },
+          "fontFamily": {
+            "body-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-lg-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"]
+          },
+          "fontSize": {
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.005em", "fontWeight": "400" }],
+            "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "700" }],
+            "headline-xl-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.025em", "fontWeight": "800" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    /* iOS-style toggle switch transition */
+    .toggle-checkbox:checked {
+      right: 2px;
+      transform: translateX(18px);
+      background-color: #ffffff;
+    }
+    .toggle-checkbox {
+      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease;
+    }
+    .toggle-track {
+      transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    input:checked ~ .toggle-track {
+      background-color: #b90c18;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed min-h-screen flex justify-center pb-24">
+<!-- Mobile Screen Frame Constraint -->
+<main class="w-full max-w-[420px] min-h-screen bg-background relative flex flex-col shadow-2xl">
+<!-- Top Sub-Navigation Header -->
+<header class="sticky top-0 z-40 bg-surface/90 backdrop-blur-md shadow-sm h-14 px-margin flex items-center justify-between">
+<button aria-label="ย้อนกลับไปหน้าบัญชี" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container active:scale-95 transition-transform duration-100 ease-out text-on-surface" type="button">
+<span class="material-symbols-outlined text-[24px]">chevron_left</span>
+</button>
+<div class="flex-1 text-center px-space-xs">
+<h1 class="font-headline-md text-headline-md text-on-surface truncate">ตั้งค่าและการแจ้งเตือน</h1>
+</div>
+<button aria-label="ศูนย์ช่วยเหลือ" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container active:scale-95 transition-transform duration-100 ease-out text-secondary" type="button">
+<span class="material-symbols-outlined text-[22px]">help_outline</span>
+</button>
+</header>
+<!-- Main Content Container -->
+<div class="px-margin pt-space-md space-y-space-lg pb-12">
+<!-- 1. User Account Overview Mini Card -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm border border-surface-variant/40 relative overflow-hidden">
+<div class="flex items-center gap-space-md">
+<div class="relative w-14 h-14 rounded-full overflow-hidden ring-2 ring-surface-variant shrink-0 bg-surface-container">
+<img alt="คุณกวินทร์ กิตติสาร" class="w-full h-full object-cover" data-alt="Close up photographic portrait of a modern Thai young professional man named Kawin in his late twenties, clean aesthetic, soft neutral studio lighting, subtle warm background tones, elegant and confident expression matching luxury lifestyle retail app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwKyMUFHZLut5iGf6zoNzi3vOHAavx62HJTF6D3RpgKZ-hLZYQmkNsz0tLqDA3UrjZL0qobrEhzmPAfT6-6fRJCRYCz1HtZhEAFG0nNiT6fTq6sI9cWJjkCp4IpSZr8mbBTC1ELIek0WzXnh80m3dwhh-geSXtth02l4iRL_VxklUa8kRII37wGp2kcu_NXqtcN5rJvVV0irF63nGK6Sfi2O3wCezWkdHH42MFdyI"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-space-xs">
+<h2 class="font-headline-md text-headline-md text-on-surface truncate">คุณกวินทร์ กิตติสาร</h2>
+</div>
+<p class="font-body-sm text-body-sm text-secondary truncate mt-0.5">kawin.k@email.com</p>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="inline-flex items-center gap-1 bg-surface-bright px-2 py-0.5 rounded-full border border-surface-variant/60 font-label-sm text-label-sm text-secondary">
+<span class="material-symbols-outlined text-[13px] text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                089-xxx-4567 • ยืนยันแล้ว
+              </span>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-surface-variant/40 flex justify-end">
+<button class="inline-flex items-center gap-1 text-primary hover:text-primary-container font-label-md text-label-md transition-colors active:scale-95 duration-100" type="button">
+<span>จัดการข้อมูลส่วนตัว</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</section>
+<!-- 2. หมวดหมู่การแจ้งเตือนคำสั่งซื้อ & พัสดุ -->
+<section class="space-y-space-xs">
+<div class="px-space-xs flex items-center gap-1.5 mb-1">
+<span class="material-symbols-outlined text-primary text-[18px]">local_shipping</span>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold">คำสั่งซื้อ &amp; การจัดส่ง</h3>
+</div>
+<div class="bg-surface-container-lowest rounded-xl divide-y divide-surface-variant/40 border border-surface-variant/40 shadow-sm overflow-hidden">
+<!-- Item 1 -->
+<div class="p-space-lg flex items-center justify-between gap-space-md hover:bg-surface-bright transition-colors">
+<div class="flex-1">
+<p class="font-label-lg text-label-lg text-on-surface">อัปเดตสถานะคำสั่งซื้อ &amp; พัสดุ</p>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">แจ้งเตือนทันทีเมื่อสินค้าจัดส่งและถึงปลายทาง</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-6 peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Item 2 -->
+<div class="p-space-lg flex items-center justify-between gap-space-md hover:bg-surface-bright transition-colors">
+<div class="flex-1">
+<p class="font-label-lg text-label-lg text-on-surface">แจ้งเตือนการชำระเงิน &amp; ใบเสร็จ</p>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">เตือนความจำคำสั่งซื้อค้างชำระและส่งใบเสร็จรับเงิน</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-6 peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- 3. หมวดหมู่โปรโมชัน & สิทธิประโยชน์ -->
+<section class="space-y-space-xs">
+<div class="px-space-xs flex items-center justify-between mb-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">loyalty</span>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold">โปรโมชัน &amp; สิทธิประโยชน์</h3>
+</div>
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-2 py-0.5 rounded-full">แนะนำ</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl divide-y divide-surface-variant/40 border border-surface-variant/40 shadow-sm overflow-hidden">
+<!-- Item 1 -->
+<div class="p-space-lg flex items-center justify-between gap-space-md hover:bg-surface-bright transition-colors">
+<div class="flex-1">
+<p class="font-label-lg text-label-lg text-on-surface">โปรโมชัน Flash Sale &amp; ส่วนลดพิเศษ</p>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">ดีลเด็ดและแคมเปญลดราคาสูงสุดรายสัปดาห์</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-6 peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Item 2 -->
+<div class="p-space-lg flex items-center justify-between gap-space-md hover:bg-surface-bright transition-colors">
+<div class="flex-1">
+<p class="font-label-lg text-label-lg text-on-surface">แจ้งเตือนราคาสินค้าลดลง (Price Drop)</p>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">สินค้าในรายการ Wishlist ปรับลดราคาพิเศษ</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-6 peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Item 3 -->
+<div class="p-space-lg flex items-center justify-between gap-space-md hover:bg-surface-bright transition-colors">
+<div class="flex-1">
+<p class="font-label-lg text-label-lg text-on-surface">คูปอง &amp; โค้ดส่วนลดใกล้หมดอายุ</p>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">แจ้งเตือนก่อนคูปองของคุณหมดอายุภายใน 48 ชม.</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-6 peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Item 4 -->
+<div class="p-space-lg flex items-center justify-between gap-space-md hover:bg-surface-bright transition-colors">
+<div class="flex-1">
+<p class="font-label-lg text-label-lg text-on-surface">สินค้าในตะกร้าใกล้หมดสต็อก</p>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">เตือนก่อนสินค้าชิ้นโปรดของคุณจะหมดลง</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-6 peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- 4. ช่องทางการรับแจ้งเตือน -->
+<section class="space-y-space-xs">
+<div class="px-space-xs flex items-center gap-1.5 mb-1">
+<span class="material-symbols-outlined text-primary text-[18px]">notifications_active</span>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold">ช่องทางการรับข้อมูล</h3>
+</div>
+<div class="bg-surface-container-lowest rounded-xl divide-y divide-surface-variant/40 border border-surface-variant/40 shadow-sm overflow-hidden">
+<!-- LINE OA -->
+<div class="p-space-lg flex items-center justify-between gap-space-md hover:bg-surface-bright transition-colors">
+<div class="flex items-center gap-space-md flex-1 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-[#06C755]/10 text-[#06C755] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface truncate">LINE Official Account</p>
+<p class="font-body-sm text-body-sm text-[#06C755] font-medium truncate">เชื่อมต่อแล้ว: @lumiere_th</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-6 peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Push Notifications -->
+<div class="p-space-lg flex items-center justify-between gap-space-md hover:bg-surface-bright transition-colors">
+<div class="flex items-center gap-space-md flex-1 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container text-on-surface flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">smartphone</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface truncate">Push Notification</p>
+<p class="font-body-sm text-body-sm text-secondary truncate">แจ้งเตือนบนเบราว์เซอร์ &amp; มือถือ</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-6 peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- SMS -->
+<div class="p-space-lg flex items-center justify-between gap-space-md hover:bg-surface-bright transition-colors">
+<div class="flex items-center gap-space-md flex-1 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container text-on-surface flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">sms</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface truncate">SMS ข้อความสั้น</p>
+<p class="font-body-sm text-body-sm text-secondary truncate">089-xxx-4567</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-6 peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Email -->
+<div class="p-space-lg flex items-center justify-between gap-space-md hover:bg-surface-bright transition-colors">
+<div class="flex items-center gap-space-md flex-1 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container text-on-surface flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface truncate">จดหมายข่าวทางอีเมล</p>
+<p class="font-body-sm text-body-sm text-secondary truncate">kawin.k@email.com</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-6 peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- 5. ความเป็นส่วนตัวและความปลอดภัย -->
+<section class="space-y-space-xs">
+<div class="px-space-xs flex items-center gap-1.5 mb-1">
+<span class="material-symbols-outlined text-primary text-[18px]">security</span>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold">ความปลอดภัย &amp; ความเป็นส่วนตัว</h3>
+</div>
+<div class="bg-surface-container-lowest rounded-xl divide-y divide-surface-variant/40 border border-surface-variant/40 shadow-sm overflow-hidden">
+<!-- Change Password -->
+<a class="p-space-lg flex items-center justify-between hover:bg-surface-bright transition-colors active:scale-[0.99]" href="#">
+<div class="flex items-center gap-space-md">
+<span class="material-symbols-outlined text-secondary text-[22px]">lock_reset</span>
+<span class="font-label-lg text-label-lg text-on-surface">เปลี่ยนรหัสผ่าน (Change Password)</span>
+</div>
+<span class="material-symbols-outlined text-secondary text-[20px]">chevron_right</span>
+</a>
+<!-- 2FA -->
+<a class="p-space-lg flex items-center justify-between hover:bg-surface-bright transition-colors active:scale-[0.99]" href="#">
+<div class="flex items-center gap-space-md">
+<span class="material-symbols-outlined text-secondary text-[22px]">verified_user</span>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface block">การยืนยันตัวตนสองชั้น (2FA)</span>
+<span class="font-body-sm text-body-sm text-secondary">เพิ่มความปลอดภัยอีกระดับสำหรับคำสั่งซื้อ</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="bg-[#E8F5E9] text-[#2E7D32] font-label-sm text-label-sm px-2 py-0.5 rounded-full">เปิดแล้ว</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">chevron_right</span>
+</div>
+</a>
+<!-- Privacy & Cookies -->
+<a class="p-space-lg flex items-center justify-between hover:bg-surface-bright transition-colors active:scale-[0.99]" href="#">
+<div class="flex items-center gap-space-md">
+<span class="material-symbols-outlined text-secondary text-[22px]">cookie</span>
+<span class="font-label-lg text-label-lg text-on-surface">การจัดการข้อมูลส่วนบุคคล &amp; คุกกี้</span>
+</div>
+<span class="material-symbols-outlined text-secondary text-[20px]">chevron_right</span>
+</a>
+</div>
+</section>
+<!-- 6. Bottom Action & Version Info -->
+<section class="pt-space-md space-y-space-md text-center">
+<!-- Save Settings Button -->
+<button class="w-full h-[50px] bg-primary hover:bg-primary-container text-on-primary font-headline-md text-headline-md rounded-xl shadow-md active:scale-[0.98] transition-all flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-[20px]">check</span>
+<span>บันทึกการตั้งค่า</span>
+</button>
+<!-- Log Out Button -->
+<button class="inline-flex items-center justify-center gap-1 text-secondary hover:text-error font-label-lg text-label-lg py-2 transition-colors active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px]">logout</span>
+<span>ออกจากระบบ (Log Out)</span>
+</button>
+<!-- App Version -->
+<p class="font-body-sm text-body-sm text-secondary/70">
+          LUMIÈRE Lifestyle Edition • v2.4.1 (build 408)
+        </p>
+</section>
+</div>
+<!-- Bottom Navigation Bar (Shared Component Anchor) -->
+<!-- Shell logic: Top level ecosystem, Profile tab is actively matching -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter h-16 bg-surface/90 backdrop-blur-md shadow-[0_-4px_20px_rgba(0,0,0,0.05)] border-t border-surface-variant/40 max-w-[420px] left-1/2 -translate-x-1/2">
+<!-- Home Tab (Inactive) -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined text-[22px]">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Home</span>
+</a>
+<!-- Explore Tab (Inactive) -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined text-[22px]">explore</span>
+<span class="font-label-sm text-label-sm mt-0.5">Explore</span>
+</a>
+<!-- Cart Tab (Inactive) -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95 relative" href="#">
+<span class="material-symbols-outlined text-[22px]">shopping_cart</span>
+<span class="font-label-sm text-label-sm mt-0.5">Cart</span>
+<span class="absolute top-0 right-1 w-2 h-2 rounded-full bg-primary ring-2 ring-surface"></span>
+</a>
+<!-- Profile Tab (Active based on context) -->
+<a class="flex flex-col items-center justify-center text-primary font-bold py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-sm text-label-sm mt-0.5">Profile</span>
+</a>
+</nav>
+</main>
+</body></html>

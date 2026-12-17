@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>LUMIÈRE - My Vouchers &amp; Rewards</title>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Plus Jakarta Sans & Prompt for pristine Thai & Latin typography -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-highest": "#e0e2e7",
+            "surface-dim": "#d8dade",
+            "on-tertiary": "#ffffff",
+            "tertiary-fixed-dim": "#adc6ff",
+            "tertiary-container": "#2170e4",
+            "outline": "#906f6c",
+            "on-primary-fixed": "#410003",
+            "on-primary-fixed-variant": "#93000e",
+            "on-tertiary-container": "#fefcff",
+            "primary-fixed": "#ffdad6",
+            "surface-container-low": "#f2f4f8",
+            "on-secondary-fixed-variant": "#474746",
+            "on-primary": "#ffffff",
+            "on-secondary": "#ffffff",
+            "inverse-primary": "#ffb4ac",
+            "on-surface-variant": "#5c403d",
+            "secondary-container": "#e2dfde",
+            "on-background": "#191c1f",
+            "on-tertiary-fixed-variant": "#004395",
+            "error": "#ba1a1a",
+            "on-error": "#ffffff",
+            "surface-tint": "#bd111b",
+            "on-error-container": "#93000a",
+            "primary": "#b90c18",
+            "outline-variant": "#e5bdb9",
+            "tertiary": "#0058be",
+            "error-container": "#ffdad6",
+            "tertiary-fixed": "#d8e2ff",
+            "on-surface": "#191c1f",
+            "inverse-on-surface": "#eff1f5",
+            "on-secondary-container": "#636262",
+            "surface-container-high": "#e6e8ed",
+            "on-secondary-fixed": "#1c1b1b",
+            "on-primary-container": "#fffbff",
+            "secondary": "#5f5e5e",
+            "inverse-surface": "#2d3134",
+            "surface-container": "#eceef2",
+            "surface-variant": "#e0e2e7",
+            "surface-container-lowest": "#ffffff",
+            "secondary-fixed-dim": "#c8c6c5",
+            "primary-fixed-dim": "#ffb4ac",
+            "secondary-fixed": "#e5e2e1",
+            "surface-bright": "#f7f9fe",
+            "surface": "#f7f9fe",
+            "primary-container": "#dd2e2e",
+            "on-tertiary-fixed": "#001a42",
+            "background": "#f7f9fe"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1rem",
+            "margin": "1rem",
+            "gutter-sm": "0.75rem",
+            "space-md": "0.75rem",
+            "margin-md": "1.5rem",
+            "space-2xl": "2rem",
+            "space-xl": "1.5rem",
+            "margin-lg": "2rem",
+            "gutter": "1rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-lg-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"]
+          },
+          "fontSize": {
+            "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "700" }],
+            "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-xl-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.025em", "fontWeight": "800" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.005em", "fontWeight": "400" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .ticket-cutout-l {
+      position: absolute;
+      left: -9px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 18px;
+      height: 18px;
+      background-color: #f7f9fe;
+      border-radius: 9999px;
+      border-right: 1px solid #e0e2e7;
+      z-index: 10;
+    }
+    .ticket-cutout-r {
+      position: absolute;
+      right: -9px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 18px;
+      height: 18px;
+      background-color: #f7f9fe;
+      border-radius: 9999px;
+      border-left: 1px solid #e0e2e7;
+      z-index: 10;
+    }
+    /* Hide scrollbars for pill bars while retaining native smooth swipe */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased min-h-screen pb-24 selection:bg-primary-fixed selection:text-primary">
+<!-- ================= TOP APP BAR / HEADER ================= -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-margin h-14 bg-surface/90 backdrop-blur-md shadow-sm">
+<div class="flex items-center gap-space-sm">
+<button aria-label="Go Back" class="w-10 h-10 -ml-2 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container active:scale-95 transition-all" onclick="history.back()">
+<span class="material-symbols-outlined text-[24px]" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md tracking-tight text-on-surface">คูปองและสิทธิพิเศษ</h1>
+</div>
+<div class="flex items-center gap-space-xs">
+<button aria-label="Search Vouchers" class="w-10 h-10 rounded-full flex items-center justify-center text-secondary hover:bg-surface-container active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[22px]" data-icon="search">search</span>
+</button>
+<button aria-label="Help &amp; Terms" class="w-10 h-10 rounded-full flex items-center justify-center text-secondary hover:bg-surface-container active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[22px]" data-icon="help_outline">help_outline</span>
+</button>
+</div>
+</header>
+<!-- Canvas Padding for Fixed Header -->
+<main class="pt-16 max-w-lg mx-auto">
+<!-- ================= PROMO CODE INPUT & CLAIM SECTION ================= -->
+<section class="px-margin pt-space-sm pb-space-md">
+<div class="bg-surface-container-lowest p-space-sm rounded-xl border border-surface-container-highest shadow-sm">
+<form class="flex items-center gap-space-sm" onsubmit="event.preventDefault();">
+<div class="relative flex-1 flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-secondary text-[20px]" data-icon="confirmation_number">confirmation_number</span>
+<input class="w-full h-11 pl-10 pr-space-md bg-surface-container-low border border-transparent focus:border-on-surface focus:bg-surface-container-lowest rounded-lg font-body-md text-body-md text-on-surface placeholder:text-secondary focus:outline-none transition-all duration-150" placeholder="กรอกโค้ดส่วนลด" type="text"/>
+</div>
+<button class="h-11 px-5 bg-primary text-on-primary font-label-lg text-label-lg rounded-lg shadow-sm hover:opacity-95 active:scale-95 transition-transform flex items-center justify-center shrink-0" type="submit">
+            เก็บโค้ด
+          </button>
+</form>
+</div>
+</section>
+<!-- ================= POINTS & TIER PERK BANNER ================= -->
+<section class="px-margin pb-space-lg">
+<div class="relative overflow-hidden rounded-xl bg-gradient-to-br from-inverse-surface to-on-surface text-surface-container-lowest p-space-lg shadow-md">
+<!-- Subtle decorative aesthetic rings -->
+<div class="absolute -right-10 -bottom-10 w-36 h-36 rounded-full bg-primary/20 blur-2xl pointer-events-none"></div>
+<div class="absolute right-4 top-3 opacity-10">
+<span class="material-symbols-outlined text-[80px]" data-icon="loyalty">loyalty</span>
+</div>
+<div class="relative z-10 flex items-start justify-between">
+<div>
+<div class="flex items-center gap-1.5 mb-1">
+<span class="material-symbols-outlined text-[#E5B64E] text-[18px]" data-icon="military_tech" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-[#F3CF7A]">LUMIÈRE Gold Member</span>
+</div>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-headline-xl-mobile text-headline-xl-mobile font-extrabold tracking-tight text-surface-container-lowest">1,254</span>
+<span class="font-label-md text-label-md text-surface-container-highest">pts</span>
+</div>
+<p class="font-body-sm text-body-sm text-surface-variant mt-0.5">คะแนนสะสมของคุณ Kittisak M.</p>
+</div>
+<button class="bg-surface-container-lowest/15 backdrop-blur-md border border-white/20 hover:bg-white/25 active:scale-95 text-surface-container-lowest px-3.5 py-2 rounded-lg font-label-md text-label-md flex items-center gap-1.5 transition-all">
+<span>แลกคูปองด้วยคะแนน</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+<!-- ================= STATUS FILTER TABS ================= -->
+<section class="bg-surface border-b border-surface-container-highest/60 sticky top-14 z-30 pt-1">
+<div class="flex items-center px-margin gap-space-lg overflow-x-auto no-scrollbar">
+<!-- Active Tab: ใช้ได้ (4) -->
+<button class="pb-3 border-b-2 border-primary text-primary font-headline-md text-headline-md flex items-center gap-1.5 shrink-0 transition-colors">
+<span>ใช้ได้</span>
+<span class="px-1.5 py-0.2 bg-primary text-on-primary rounded-full font-label-sm text-label-sm">4</span>
+</button>
+<!-- Inactive Tab: เก็บเพิ่ม/แนะนำ (8) -->
+<button class="pb-3 border-b-2 border-transparent text-secondary hover:text-on-surface font-body-md text-body-md flex items-center gap-1.5 shrink-0 transition-colors">
+<span>เก็บเพิ่ม/แนะนำ</span>
+<span class="px-1.5 py-0.2 bg-surface-container-highest text-on-surface-variant rounded-full font-label-sm text-label-sm">8</span>
+</button>
+<!-- Inactive Tab: ใช้แล้ว (12) -->
+<button class="pb-3 border-b-2 border-transparent text-secondary hover:text-on-surface font-body-md text-body-md shrink-0 transition-colors">
+<span>ใช้แล้ว (12)</span>
+</button>
+<!-- Inactive Tab: หมดอายุ -->
+<button class="pb-3 border-b-2 border-transparent text-secondary hover:text-on-surface font-body-md text-body-md shrink-0 transition-colors">
+<span>หมดอายุ</span>
+</button>
+</div>
+</section>
+<!-- ================= CATEGORY FILTER PILLS ================= -->
+<section class="px-margin py-space-md">
+<div class="flex items-center gap-space-sm overflow-x-auto no-scrollbar py-0.5">
+<button class="px-4 py-1.5 rounded-full bg-on-surface text-surface-container-lowest font-label-md text-label-md shrink-0 shadow-sm">
+          ทั้งหมด
+        </button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-secondary hover:text-on-surface border border-surface-container-highest font-label-md text-label-md shrink-0 active:scale-95 transition-all">
+          ส่วนลดร้านค้า
+        </button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-secondary hover:text-on-surface border border-surface-container-highest font-label-md text-label-md shrink-0 active:scale-95 transition-all">
+          ส่งฟรี
+        </button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-secondary hover:text-on-surface border border-surface-container-highest font-label-md text-label-md shrink-0 active:scale-95 transition-all">
+          โค้ดแบรนด์ Official
+        </button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-secondary hover:text-on-surface border border-surface-container-highest font-label-md text-label-md shrink-0 active:scale-95 transition-all">
+          เงินคืน Coins
+        </button>
+</div>
+</section>
+<!-- ================= ACTIVE VOUCHERS LIST (4 CARDS) ================= -->
+<section class="px-margin space-y-space-md">
+<!-- VOUCHER CARD 1: LUMIERE10 -->
+<article class="relative bg-surface-container-lowest border border-surface-container-highest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="ticket-cutout-l"></div>
+<div class="ticket-cutout-r"></div>
+<div class="p-space-lg flex gap-space-md items-start">
+<!-- Left Badge Column -->
+<div class="w-20 h-24 rounded-lg bg-primary-fixed/40 border border-primary-container/20 flex flex-col items-center justify-center text-center p-1 shrink-0">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-extrabold text-primary leading-none">10%</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary mt-1">ส่วนลด</span>
+<div class="mt-1 px-1.5 py-0.5 rounded bg-primary text-on-primary font-label-sm text-[8px] leading-tight">OFFICIAL</div>
+</div>
+<!-- Middle Content Column -->
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm font-bold bg-[#E8DEB5]/40 text-[#82610A] px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]" data-icon="stars" style="font-variation-settings: 'FILL' 1;">stars</span>
+                Gold Member
+              </span>
+<span class="font-label-sm text-label-sm text-primary font-semibold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px]" data-icon="schedule">schedule</span>
+                อีก 3 วัน
+              </span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mt-1 truncate">LUMIERE10</h2>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">ลด 10% ทุกคำสั่งซื้อ (ขั้นต่ำ ฿2,000 ลดสูงสุด ฿1,000)</p>
+<p class="font-body-sm text-[11px] text-secondary mt-1">หมดอายุ: 21 ก.ค. 2024</p>
+</div>
+</div>
+<!-- Perforated separator bar & Action -->
+<div class="border-t border-dashed border-surface-container-highest px-space-lg py-2.5 bg-surface-container-low/40 flex items-center justify-between">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[14px]" data-icon="info">info</span>
+<button class="font-body-sm text-body-sm text-secondary underline hover:text-on-surface">เงื่อนไขการใช้</button>
+</div>
+<button class="px-4 py-1.5 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg hover:opacity-90 active:scale-95 transition-all shadow-sm">
+            ใช้โค้ดเลย
+          </button>
+</div>
+</article>
+<!-- VOUCHER CARD 2: ส่งฟรีทั่วประเทศ -->
+<article class="relative bg-surface-container-lowest border border-surface-container-highest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="ticket-cutout-l"></div>
+<div class="ticket-cutout-r"></div>
+<div class="p-space-lg flex gap-space-md items-start">
+<!-- Left Badge Column -->
+<div class="w-20 h-24 rounded-lg bg-surface-container-high/60 border border-surface-container-highest flex flex-col items-center justify-center text-center p-1 shrink-0">
+<span class="material-symbols-outlined text-[30px] text-tertiary" data-icon="local_shipping">local_shipping</span>
+<span class="font-label-md text-label-md font-bold text-on-surface mt-0.5 leading-none">ส่งฟรี</span>
+<span class="font-label-sm text-[9px] text-secondary mt-0.5">ทั่วไทย</span>
+</div>
+<!-- Middle Content Column -->
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm bg-surface-container-highest text-on-surface-variant px-2 py-0.5 rounded-full font-bold">
+                ไม่มีขั้นต่ำ
+              </span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mt-1 truncate">ส่งฟรีทั่วประเทศ</h2>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">สั่งซื้อขั้นต่ำ ฿0 (สนับสนุนค่าส่งสูงสุด ฿50)</p>
+<p class="font-body-sm text-[11px] text-secondary mt-1">หมดอายุ: 31 ก.ค. 2024</p>
+</div>
+</div>
+<div class="border-t border-dashed border-surface-container-highest px-space-lg py-2.5 bg-surface-container-low/40 flex items-center justify-between">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[14px]" data-icon="info">info</span>
+<button class="font-body-sm text-body-sm text-secondary underline hover:text-on-surface">เงื่อนไขการใช้</button>
+</div>
+<button class="px-4 py-1.5 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg hover:opacity-90 active:scale-95 transition-all shadow-sm">
+            ใช้โค้ดเลย
+          </button>
+</div>
+</article>
+<!-- VOUCHER CARD 3: Gadget & Living -->
+<article class="relative bg-surface-container-lowest border border-surface-container-highest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="ticket-cutout-l"></div>
+<div class="ticket-cutout-r"></div>
+<div class="p-space-lg flex gap-space-md items-start">
+<!-- Left Badge Column -->
+<div class="w-20 h-24 rounded-lg bg-surface-container border border-surface-container-highest flex flex-col items-center justify-center text-center p-1 shrink-0">
+<span class="font-headline-md text-headline-md font-extrabold text-on-surface leading-tight">฿300</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase mt-0.5">ส่วนลด</span>
+<span class="font-label-sm text-[8px] text-on-surface-variant bg-surface-container-highest px-1 rounded mt-1">เฉพาะหมวด</span>
+</div>
+<!-- Middle Content Column -->
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm text-secondary font-medium flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px]" data-icon="schedule">schedule</span>
+                อีก 7 วัน
+              </span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mt-1 truncate">ลด ฿300 ช้อปครบ ฿3,500</h2>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">หมวดสินค้า Gadget &amp; Living (Aura Series &amp; Diffuser)</p>
+<p class="font-body-sm text-[11px] text-secondary mt-1">หมดอายุ: 25 ก.ค. 2024</p>
+</div>
+</div>
+<div class="border-t border-dashed border-surface-container-highest px-space-lg py-2.5 bg-surface-container-low/40 flex items-center justify-between">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[14px]" data-icon="info">info</span>
+<button class="font-body-sm text-body-sm text-secondary underline hover:text-on-surface">เงื่อนไขการใช้</button>
+</div>
+<button class="px-4 py-1.5 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg hover:opacity-90 active:scale-95 transition-all shadow-sm">
+            ใช้โค้ดเลย
+          </button>
+</div>
+</article>
+<!-- VOUCHER CARD 4: รับ Coins คืน 15% -->
+<article class="relative bg-surface-container-lowest border border-surface-container-highest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="ticket-cutout-l"></div>
+<div class="ticket-cutout-r"></div>
+<div class="p-space-lg flex gap-space-md items-start">
+<!-- Left Badge Column -->
+<div class="w-20 h-24 rounded-lg bg-amber-50 border border-amber-200/50 flex flex-col items-center justify-center text-center p-1 shrink-0">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-extrabold text-amber-600 leading-none">15%</span>
+<span class="font-label-sm text-label-sm font-bold text-amber-700 mt-1">COINS</span>
+<span class="font-label-sm text-[8px] text-amber-600">เงินคืน</span>
+</div>
+<!-- Middle Content Column -->
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm bg-amber-100/70 text-amber-800 px-2 py-0.5 rounded-full font-bold">
+                LUMIÈRE REWARDS
+              </span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mt-1 truncate">รับ Coins คืน 15%</h2>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">สั่งซื้อขั้นต่ำ ฿1,500 คืนสูงสุด 300 Coins</p>
+<p class="font-body-sm text-[11px] text-secondary mt-1">หมดอายุ: 25 ก.ค. 2024</p>
+</div>
+</div>
+<div class="border-t border-dashed border-surface-container-highest px-space-lg py-2.5 bg-surface-container-low/40 flex items-center justify-between">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[14px]" data-icon="info">info</span>
+<button class="font-body-sm text-body-sm text-secondary underline hover:text-on-surface">เงื่อนไขการใช้</button>
+</div>
+<button class="px-4 py-1.5 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg hover:opacity-90 active:scale-95 transition-all shadow-sm">
+            ใช้โค้ดเลย
+          </button>
+</div>
+</article>
+</section>
+<!-- ================= RECOMMENDED VOUCHERS TO CLAIM ================= -->
+<section class="mt-space-2xl px-margin">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">โค้ดแนะนำที่ยังไม่ได้เก็บ</h2>
+<p class="font-body-sm text-body-sm text-secondary">กดรับสิทธิ์ก่อนโค้ดจะหมดจำนวน</p>
+</div>
+<button class="font-label-md text-label-md text-primary font-bold hover:underline flex items-center">
+          ดูทั้งหมด (8)
+          <span class="material-symbols-outlined text-[16px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="space-y-space-md">
+<!-- Claimable 1 -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest border border-surface-container-highest flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-12 h-12 rounded-lg bg-primary-fixed/50 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[24px]" data-icon="percent">percent</span>
+</div>
+<div class="min-w-0">
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold truncate">ส่วนลดพิเศษ ฿500</h3>
+<p class="font-body-sm text-body-sm text-secondary truncate">ช้อปสินค้าคอลเลกชันใหม่ครบ ฿4,000</p>
+<div class="w-32 bg-surface-container-highest rounded-full h-1.5 mt-1.5 overflow-hidden">
+<div class="bg-primary h-1.5 rounded-full" style="width: 78%"></div>
+</div>
+<span class="font-label-sm text-[10px] text-secondary mt-0.5 block">เหลืออีก 22%</span>
+</div>
+</div>
+<button class="ml-space-sm px-3.5 py-2 rounded-lg bg-surface-container border border-on-surface text-on-surface font-label-md text-label-md hover:bg-on-surface hover:text-white active:scale-95 transition-all shrink-0">
+            กดเก็บโค้ด
+          </button>
+</div>
+<!-- Claimable 2 -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest border border-surface-container-highest flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-12 h-12 rounded-lg bg-tertiary-fixed/60 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-tertiary text-[24px]" data-icon="redeem">redeem</span>
+</div>
+<div class="min-w-0">
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold truncate">Exclusive Gold Gift</h3>
+<p class="font-body-sm text-body-sm text-secondary truncate">รับของขวัญ LUMIÈRE Mini Aroma ฟรี</p>
+<div class="w-32 bg-surface-container-highest rounded-full h-1.5 mt-1.5 overflow-hidden">
+<div class="bg-primary h-1.5 rounded-full" style="width: 45%"></div>
+</div>
+<span class="font-label-sm text-[10px] text-secondary mt-0.5 block">เหลืออีก 55%</span>
+</div>
+</div>
+<button class="ml-space-sm px-3.5 py-2 rounded-lg bg-surface-container border border-on-surface text-on-surface font-label-md text-label-md hover:bg-on-surface hover:text-white active:scale-95 transition-all shrink-0">
+            กดเก็บโค้ด
+          </button>
+</div>
+</div>
+</section>
+<!-- ================= TERMS & CONDITIONS FOOTER ================= -->
+<footer class="mt-space-2xl px-margin mb-8 text-center">
+<div class="p-space-md rounded-xl bg-surface-container-low text-secondary text-left space-y-1.5">
+<p class="font-label-md text-label-md font-bold text-on-surface">ข้อกำหนดและเงื่อนไขการใช้คูปองส่วนลด:</p>
+<ul class="font-body-sm text-[11px] leading-relaxed list-disc pl-4 space-y-1 text-secondary">
+<li>คูปอง 1 ใบสามารถใช้ได้ต่อ 1 คำสั่งซื้อตามเงื่อนไขที่กำหนดเท่านั้น</li>
+<li>ไม่สามารถโอนสิทธิ์ คืนเงิน หรือแลกเปลี่ยนเป็นเงินสดได้ในทุกกรณี</li>
+<li>คูปองที่หมดอายุจะไม่สามารถขยายระยะเวลาใช้งานได้</li>
+<li>LUMIÈRE ขอสงวนสิทธิ์ในการเปลี่ยนแปลงข้อกำหนดและเงื่อนไขโดยมิต้องแจ้งให้ทราบล่วงหน้า</li>
+</ul>
+</div>
+<p class="font-body-sm text-[11px] text-secondary-container text-secondary mt-4">LUMIÈRE Retail Platform © 2024</p>
+</footer>
+</main>
+<!-- ================= BOTTOM NAVIGATION BAR (Anchored Blueprint) ================= -->
+<!-- Context Match: Vouchers and member benefits sit under "Profile" (Kittisak M. member hub) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter h-16 bg-surface/90 backdrop-blur-md shadow-[0_-4px_20px_rgba(0,0,0,0.05)] md:hidden">
+<!-- Home -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary active:scale-95 transition-transform duration-100 ease-out" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Home</span>
+</a>
+<!-- Explore -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary active:scale-95 transition-transform duration-100 ease-out" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="explore">explore</span>
+<span class="font-label-sm text-label-sm mt-0.5">Explore</span>
+</a>
+<!-- Cart -->
+<a class="relative flex flex-col items-center justify-center text-secondary py-1 hover:text-primary active:scale-95 transition-transform duration-100 ease-out" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="shopping_cart">shopping_cart</span>
+<span class="absolute top-0.5 right-1.5 w-4 h-4 bg-primary text-on-primary font-label-sm text-[9px] font-bold rounded-full flex items-center justify-center">3</span>
+<span class="font-label-sm text-label-sm mt-0.5">Cart</span>
+</a>
+<!-- Profile (ACTIVE: Vouchers & Rewards is part of User Profile / Account Hub) -->
+<a class="flex flex-col items-center justify-center text-primary font-bold py-1 active:scale-95 transition-transform duration-100 ease-out" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-sm text-label-sm mt-0.5">Profile</span>
+</a>
+</nav>
+</body></html>

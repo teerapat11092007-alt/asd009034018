@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUMIÈRE - ปลดล็อกและเปลี่ยนรหัสผ่านสำเร็จ</title>
+<!-- Google Fonts: Plus Jakarta Sans & Prompt for Thai harmony -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed": "#1c1b1b",
+            "secondary-container": "#e2dfde",
+            "on-primary": "#ffffff",
+            "surface": "#f7f9fe",
+            "primary-fixed-dim": "#ffb4ac",
+            "surface-bright": "#f7f9fe",
+            "on-tertiary-fixed": "#001a42",
+            "secondary": "#5f5e5e",
+            "tertiary-container": "#2170e4",
+            "tertiary": "#0058be",
+            "primary-fixed": "#ffdad6",
+            "surface-variant": "#e0e2e7",
+            "inverse-primary": "#ffb4ac",
+            "tertiary-fixed-dim": "#adc6ff",
+            "on-secondary": "#ffffff",
+            "surface-dim": "#d8dade",
+            "on-background": "#191c1f",
+            "background": "#f7f9fe",
+            "on-surface": "#191c1f",
+            "on-tertiary-fixed-variant": "#004395",
+            "on-primary-fixed": "#410003",
+            "on-primary-fixed-variant": "#93000e",
+            "on-secondary-container": "#636262",
+            "on-surface-variant": "#5c403d",
+            "on-tertiary": "#ffffff",
+            "secondary-fixed": "#e5e2e1",
+            "on-secondary-fixed-variant": "#474746",
+            "surface-container-high": "#e6e8ed",
+            "surface-container-highest": "#e0e2e7",
+            "on-error-container": "#93000a",
+            "error": "#ba1a1a",
+            "on-tertiary-container": "#fefcff",
+            "primary": "#b90c18",
+            "inverse-on-surface": "#eff1f5",
+            "surface-container-lowest": "#ffffff",
+            "surface-tint": "#bd111b",
+            "primary-container": "#dd2e2e",
+            "on-error": "#ffffff",
+            "inverse-surface": "#2d3134",
+            "surface-container-low": "#f2f4f8",
+            "surface-container": "#eceef2",
+            "tertiary-fixed": "#d8e2ff",
+            "outline-variant": "#e5bdb9",
+            "outline": "#906f6c",
+            "error-container": "#ffdad6",
+            "secondary-fixed-dim": "#c8c6c5",
+            "on-primary-container": "#fffbff",
+            /* Neo-Minimalist Brand Action Token */
+            "brand-action": "#FF4742",
+            "brand-action-hover": "#E53E3E",
+            "security-green": "#0F9D58",
+            "security-green-bg": "#E8F8F0"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "2xl": "1rem",
+            "3xl": "1.5rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin-lg": "2rem",
+            "margin": "1rem",
+            "space-md": "0.75rem",
+            "gutter-sm": "0.75rem",
+            "space-sm": "0.5rem",
+            "gutter": "1rem",
+            "space-2xl": "2rem",
+            "margin-md": "1.5rem",
+            "space-lg": "1rem",
+            "space-xs": "0.25rem",
+            "space-xl": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-lg-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"]
+          },
+          "fontSize": {
+            "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-lg-mobile": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "headline-xl-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.025em", "fontWeight": "800" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "700" }],
+            "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.005em", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', 'Prompt', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .material-symbols-outlined.fill-icon {
+      font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+    @keyframes pulse-subtle {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.04); opacity: 1; }
+    }
+    .celebrate-glow {
+      box-shadow: 0 0 50px -5px rgba(15, 157, 88, 0.25), 0 10px 25px -5px rgba(15, 157, 88, 0.15);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col justify-between selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- ================= TOP APP BAR (Shared Component Anchor) ================= -->
+<!-- Applied style_shell_layout, style_bg_color, style_shadows_and_elevation, style_separation_logic without harsh borders -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-margin h-14 bg-surface/90 backdrop-blur-md shadow-sm border-b border-surface-variant/40">
+<!-- Leading Action -->
+<button aria-label="Menu" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container active:scale-95 transition-all text-on-surface" type="button">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<!-- Center Brand Typography with Status Badge -->
+<div class="flex flex-col items-center">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold tracking-tight text-on-surface">LUMIÈRE</span>
+<div class="flex items-center gap-1 -mt-0.5">
+<span class="w-1.5 h-1.5 rounded-full bg-security-green animate-ping"></span>
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-security-green font-bold">SECURE PROTOCOL</span>
+</div>
+</div>
+<!-- Trailing Action: Bag with notification dot -->
+<button aria-label="Shopping Bag" class="relative w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container active:scale-95 transition-all text-on-surface" type="button">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-brand-action ring-2 ring-surface"></span>
+</button>
+</header>
+<!-- ================= MAIN CONTENT CANVAS ================= -->
+<main class="w-full max-w-md mx-auto pt-20 pb-28 px-margin flex-1 flex flex-col">
+<!-- HERO SECTION: Celebratory Security Milestone -->
+<section class="flex flex-col items-center text-center mt-2 mb-space-xl">
+<!-- Glow Shield & Star Icon Hero Graphic -->
+<div class="relative mb-space-lg">
+<div class="w-24 h-24 rounded-full bg-gradient-to-tr from-security-green-bg via-white to-surface-container-low celebrate-glow flex items-center justify-center ring-8 ring-security-green/10">
+<div class="w-16 h-16 rounded-full bg-security-green flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined fill-icon text-white text-3xl" data-icon="verified_user">verified_user</span>
+</div>
+</div>
+<!-- Sparkling Floating Badges -->
+<div class="absolute -top-1 -right-1 bg-surface-container-lowest p-1.5 rounded-full shadow-sm ring-1 ring-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-security-green text-sm fill-icon" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div class="absolute bottom-0 -left-1 bg-surface-container-lowest p-1 rounded-full shadow-sm ring-1 ring-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-xs fill-icon" data-icon="lock_reset">lock_reset</span>
+</div>
+</div>
+<!-- Live Status Pill -->
+<div class="inline-flex items-center gap-1.5 px-3 py-1 bg-security-green/10 text-security-green rounded-full border border-security-green/20 mb-space-sm">
+<span class="w-2 h-2 rounded-full bg-security-green"></span>
+<span class="font-label-sm text-label-sm font-bold tracking-wide">คืนสิทธิ์การใช้งานบัญชีสำเร็จ • ใช้งานได้ตามปกติ (Account Active)</span>
+</div>
+<!-- Headlines in Thai & Neo-Minimalist typography -->
+<h1 class="font-headline-xl-mobile text-headline-xl-mobile text-on-surface tracking-tight mt-1 mb-2">
+        ปลดล็อกและตั้งรหัสผ่านใหม่สำเร็จ!
+      </h1>
+<p class="font-body-md text-body-md text-secondary max-w-xs leading-relaxed">
+        ยินดีต้อนรับกลับสู่ <span class="font-bold text-on-surface">LUMIÈRE</span> บัญชีของคุณได้รับการคุ้มครองด้วยรหัสผ่านใหม่และการรักษาความปลอดภัยระดับสูงสุดเรียบร้อยแล้ว
+      </p>
+</section>
+<!-- CASE RESOLUTION SUMMARY CARD (Bento Accent Card) -->
+<section class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm border border-surface-variant/60 mb-space-lg relative overflow-hidden">
+<!-- Top banner strip -->
+<div class="flex items-center justify-between pb-3 mb-space-md border-b border-surface-container">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="task_alt">task_alt</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">สรุปการปิดเคสความปลอดภัย</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-bold">
+          Case #SEC-8821
+        </span>
+</div>
+<!-- Case Key-Value Details Grid -->
+<div class="space-y-3">
+<div class="flex items-start justify-between text-left">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined text-base" data-icon="person">person</span>
+<span class="font-body-sm text-body-sm">บัญชีผู้ใช้</span>
+</div>
+<div class="text-right">
+<p class="font-label-md text-label-md text-on-surface font-semibold">คุณ นรินทร์ วัฒนพาณิชย์</p>
+<p class="font-body-sm text-body-sm text-secondary">narin.sukhumvit@email.com</p>
+</div>
+</div>
+<div class="flex items-center justify-between text-left">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined text-base" data-icon="phone_iphone">phone_iphone</span>
+<span class="font-body-sm text-body-sm">เบอร์โทรศัพท์</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">+66 89-xxx-0199</span>
+</div>
+<div class="flex items-center justify-between text-left">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined text-base" data-icon="schedule">schedule</span>
+<span class="font-body-sm text-body-sm">เวลาที่ดำเนินการ</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">วันนี้ • เรียลไทม์ (Secure Auth)</span>
+</div>
+<div class="flex items-start justify-between text-left pt-1 border-t border-surface-container/60">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined text-base" data-icon="shield">shield</span>
+<span class="font-body-sm text-body-sm">การดำเนินการ</span>
+</div>
+<span class="font-label-sm text-label-sm text-security-green bg-security-green/10 px-2 py-0.5 rounded font-bold text-right">
+            รีเซ็ตรหัสผ่านใหม่ • เคลียร์เซสชัน • เปิด 2FA
+          </span>
+</div>
+</div>
+</section>
+<!-- SECURITY SAFEGUARDS ACTIVE (Security Shield Modules) -->
+<section class="space-y-space-sm mb-space-xl">
+<div class="flex items-center justify-between px-1 mb-1">
+<h2 class="font-label-md text-label-md uppercase tracking-wider text-secondary font-bold">
+          มาตรการความปลอดภัยที่เปิดใช้งานแล้ว (3/3 Active)
+        </h2>
+<span class="material-symbols-outlined text-security-green text-base fill-icon" data-icon="check_circle">check_circle</span>
+</div>
+<!-- Feature Card 1: Revoked Sessions -->
+<div class="flex items-start gap-3 p-3.5 bg-surface-container-lowest rounded-xl border border-surface-variant/40 shadow-sm">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center shrink-0 text-on-surface">
+<span class="material-symbols-outlined text-xl" data-icon="devices_off">devices_off</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-md text-headline-md text-on-surface text-[15px] leading-5">ออกจากระบบอุปกรณ์อื่นทั้งหมดแล้ว</h3>
+<span class="font-label-sm text-label-sm text-security-green font-bold bg-security-green/10 px-1.5 py-0.5 rounded">Active</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mt-1">
+            เซสชันแปลกปลอมหรืออุปกรณ์เดิมถูกตัดการเชื่อมต่อทันทีเพื่อความปลอดภัย 100%
+          </p>
+</div>
+</div>
+<!-- Feature Card 2: 2FA Authentication -->
+<div class="flex items-start gap-3 p-3.5 bg-surface-container-lowest rounded-xl border border-surface-variant/40 shadow-sm">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center shrink-0 text-on-surface">
+<span class="material-symbols-outlined text-xl" data-icon="phonelink_lock">phonelink_lock</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-md text-headline-md text-on-surface text-[15px] leading-5">ระบบยืนยันตัวตน 2FA พร้อมใช้งาน</h3>
+<span class="font-label-sm text-label-sm text-security-green font-bold bg-security-green/10 px-1.5 py-0.5 rounded">Active</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mt-1">
+            แจ้งเตือนและส่งรหัส OTP ผ่าน SMS ทุกครั้งเมื่อมีการล็อกอินจากบราวเซอร์หรือเครื่องใหม่
+          </p>
+</div>
+</div>
+<!-- Feature Card 3: Shield AI Monitoring -->
+<div class="flex items-start gap-3 p-3.5 bg-surface-container-lowest rounded-xl border border-surface-variant/40 shadow-sm">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center shrink-0 text-on-surface">
+<span class="material-symbols-outlined text-xl" data-icon="security_update_good">security_update_good</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-md text-headline-md text-on-surface text-[15px] leading-5">LUMIÈRE Shield AI Monitoring</h3>
+<span class="font-label-sm text-label-sm text-security-green font-bold bg-security-green/10 px-1.5 py-0.5 rounded">Active</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mt-1">
+            ระบบตรวจสอบการสั่งซื้อผิดปกติและแจ้งเตือนฉุกเฉินทันทีตลอด 24 ชั่วโมง
+          </p>
+</div>
+</div>
+</section>
+<!-- QUICK ACCOUNT NEXT STEPS / ACTIONS -->
+<section class="flex flex-col gap-3 mb-space-lg">
+<!-- Primary Action CTA: Solid Coral (#FF4742) as mandated in Style Guidance -->
+<a class="w-full min-h-[50px] bg-brand-action hover:bg-brand-action-hover text-white font-label-lg text-label-lg font-bold rounded-xl flex items-center justify-center gap-2 shadow-sm active:scale-[0.98] transition-transform duration-100 ease-out" href="#shop">
+<span>เข้าสู่ระบบและเริ่มช้อปปิ้งเลย (Go to Shopping)</span>
+<span class="material-symbols-outlined text-lg" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<!-- Secondary Action: Ghost Surface with dark outline -->
+<a class="w-full min-h-[48px] bg-surface-container-lowest hover:bg-surface-container border-[1.5px] border-on-surface text-on-surface font-label-lg text-label-lg font-semibold rounded-xl flex items-center justify-center gap-2 active:scale-[0.98] transition-transform duration-100 ease-out" href="#security-settings">
+<span class="material-symbols-outlined text-lg" data-icon="manage_accounts">manage_accounts</span>
+<span>ดูการตั้งค่าความปลอดภัยบัญชี</span>
+</a>
+<!-- Concierge Support Contact Note -->
+<div class="p-3 bg-surface-container-low rounded-xl text-center border border-surface-variant/30 mt-1">
+<p class="font-body-sm text-body-sm text-secondary">
+          ต้องการสอบถามข้อมูลเพิ่มเติมเกี่ยวกับเคสนี้?
+        </p>
+<a class="font-label-md text-label-md font-bold text-on-surface inline-flex items-center gap-1.5 mt-1 hover:text-primary transition-colors" href="tel:028398899">
+<span class="material-symbols-outlined text-sm" data-icon="support_agent">support_agent</span>
+<span>ติดต่อ Concierge 24/7 (โทร 02-839-8899)</span>
+</a>
+</div>
+</section>
+<!-- FOOTER TRUST METRICS -->
+<div class="text-center pt-2 pb-4">
+<div class="flex items-center justify-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-sm" data-icon="lock">lock</span>
+<span class="font-label-sm text-label-sm font-semibold tracking-wider text-secondary uppercase">
+          256-BIT AES ENCRYPTED • LUMIÈRE CYBER SHIELD CERTIFIED
+        </span>
+</div>
+</div>
+</main>
+<!-- ================= BOTTOM NAVIGATION BAR (Shared Component Anchor) ================= -->
+<!-- Fully mapped to JSON: labels ["Home", "Explore", "Cart", "Profile"], destination_count 4 -->
+<!-- Contextual Active: Profile is highlighted as user is directly interacting with account security -->
+<nav aria-label="Bottom Navigation" class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter h-16 bg-surface/90 backdrop-blur-md shadow-[0_-4px_20px_rgba(0,0,0,0.05)] border-t border-surface-variant/40">
+<!-- Destination 1: Home -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#home">
+<span class="material-symbols-outlined text-2xl" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Home</span>
+</a>
+<!-- Destination 2: Explore -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#explore">
+<span class="material-symbols-outlined text-2xl" data-icon="explore">explore</span>
+<span class="font-label-sm text-label-sm mt-0.5">Explore</span>
+</a>
+<!-- Destination 3: Cart -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#cart">
+<div class="relative">
+<span class="material-symbols-outlined text-2xl" data-icon="shopping_cart">shopping_cart</span>
+</div>
+<span class="font-label-sm text-label-sm mt-0.5">Cart</span>
+</a>
+<!-- Destination 4: Profile (ACTIVE STATE for Account Resolution) -->
+<!-- Applied style_active_navigation: text-primary font-bold -->
+<a class="flex flex-col items-center justify-center text-primary font-bold py-1 active:scale-95 transition-transform duration-100 ease-out" href="#profile">
+<span class="material-symbols-outlined fill-icon text-2xl" data-icon="person">person</span>
+<span class="font-label-sm text-label-sm mt-0.5">Profile</span>
+</a>
+</nav>
+<!-- Lightweight micro-interaction script -->
+<script>
+    // Smooth haptic visual pulse on completion
+    document.addEventListener('DOMContentLoaded', () => {
+      const shield = document.querySelector('.celebrate-glow');
+      if (shield) {
+        shield.classList.add('transition-all', 'duration-700');
+        shield.style.transform = 'scale(1.02)';
+        setTimeout(() => {
+          shield.style.transform = 'scale(1)';
+        }, 500);
+      }
+    });
+  </script>
+</body></html>

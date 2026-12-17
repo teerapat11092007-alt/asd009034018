@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUMIÈRE | ตะกร้าสินค้า VIP ELITE</title>
+<!-- Google Fonts: Plus Jakarta Sans & Prompt for Thai Glyphs -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS with Forms and Container Queries -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Theme Configuration Verbatim -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error-container": "#93000a",
+            "inverse-on-surface": "#eff1f5",
+            "surface-container-lowest": "#ffffff",
+            "on-secondary-container": "#636262",
+            "tertiary-fixed": "#d8e2ff",
+            "outline": "#906f6c",
+            "surface-bright": "#f7f9fe",
+            "on-surface": "#191c1f",
+            "secondary-container": "#e2dfde",
+            "on-surface-variant": "#5c403d",
+            "on-secondary-fixed": "#1c1b1b",
+            "surface-container-high": "#e6e8ed",
+            "surface": "#f7f9fe",
+            "secondary": "#5f5e5e",
+            "outline-variant": "#e5bdb9",
+            "tertiary": "#0058be",
+            "on-tertiary-fixed": "#001a42",
+            "primary-container": "#dd2e2e",
+            "surface-dim": "#d8dade",
+            "surface-tint": "#bd111b",
+            "primary": "#b90c18",
+            "on-background": "#191c1f",
+            "on-primary": "#ffffff",
+            "on-tertiary-container": "#fefcff",
+            "on-tertiary-fixed-variant": "#004395",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed": "#410003",
+            "inverse-surface": "#2d3134",
+            "surface-container-highest": "#e0e2e7",
+            "primary-fixed": "#ffdad6",
+            "tertiary-container": "#2170e4",
+            "on-secondary-fixed-variant": "#474746",
+            "surface-variant": "#e0e2e7",
+            "on-secondary": "#ffffff",
+            "on-primary-fixed-variant": "#93000e",
+            "primary-fixed-dim": "#ffb4ac",
+            "on-error": "#ffffff",
+            "surface-container-low": "#f2f4f8",
+            "error": "#ba1a1a",
+            "on-primary-container": "#fffbff",
+            "error-container": "#ffdad6",
+            "secondary-fixed": "#e5e2e1",
+            "inverse-primary": "#ffb4ac",
+            "background": "#f7f9fe",
+            "surface-container": "#eceef2",
+            "tertiary-fixed-dim": "#adc6ff",
+            "secondary-fixed-dim": "#c8c6c5"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin-lg": "2rem",
+            "space-md": "0.75rem",
+            "gutter-sm": "0.75rem",
+            "space-xl": "1.5rem",
+            "margin": "1rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1rem",
+            "gutter": "1rem",
+            "margin-md": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-2xl": "2rem"
+          },
+          "fontFamily": {
+            "body-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-lg-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"]
+          },
+          "fontSize": {
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "headline-xl-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.025em", "fontWeight": "800" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.005em", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    /* Ambient micro-blur & smooth transitions */
+    .glass-bar {
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    input[type="checkbox"]:checked {
+      background-color: #191c1f;
+      border-color: #191c1f;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased min-h-screen pb-44 flex justify-center selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Mobile Viewport Constraint Box (390px - Responsive) -->
+<div class="w-full max-w-[420px] bg-background min-h-screen flex flex-col relative shadow-2xl">
+<!-- TOP APP BAR (Shared Components Tokenized Implementation) -->
+<header class="fixed top-0 left-0 right-0 max-w-[420px] mx-auto z-50 flex items-center justify-between px-margin h-14 bg-surface/90 backdrop-blur-md shadow-sm">
+<div class="flex items-center gap-space-sm">
+<button aria-label="Menu or Back" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container active:scale-95 transition-transform duration-100 ease-out" type="button">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold tracking-tight text-on-surface">LUMIÈRE</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<div class="hidden sm:flex items-center gap-1 bg-surface-container-high px-2 py-0.5 rounded-full text-secondary">
+<span class="material-symbols-outlined text-[14px]">support_agent</span>
+<span class="font-label-sm text-label-sm">CONCIERGE</span>
+</div>
+<button aria-label="Shopping Bag" class="relative w-10 h-10 rounded-full flex items-center justify-center text-primary hover:bg-surface-container active:scale-95 transition-transform duration-100 ease-out" type="button">
+<span class="material-symbols-outlined text-[24px]">shopping_bag</span>
+<span class="absolute top-1.5 right-1.5 w-4 h-4 bg-primary text-on-primary font-label-sm text-[9px] rounded-full flex items-center justify-center font-bold">2</span>
+</button>
+</div>
+</header>
+<!-- CONTENT CANVAS (Offset for top header) -->
+<main class="mt-14 flex-1 flex flex-col">
+<!-- SUBHEADER TITLE & VIP HERO STRIP -->
+<section class="bg-surface-container-lowest px-margin pt-4 pb-3">
+<div class="flex items-center justify-between">
+<div class="flex items-baseline gap-2">
+<h1 class="font-headline-md text-headline-md text-on-surface">ถุงช้อปปิ้งของฉัน</h1>
+<span class="font-label-md text-label-md text-secondary font-medium">(2 ชิ้น)</span>
+</div>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span class="font-label-sm text-label-sm tracking-wide">VIP CONCIERGE ACTIVE</span>
+</div>
+</div>
+<!-- VIP Member Card / Identity Strip -->
+<div class="mt-3 p-3 rounded-xl bg-gradient-to-r from-inverse-surface via-[#1f2225] to-inverse-surface text-inverse-on-surface shadow-sm relative overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 bg-primary/20 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between relative z-10">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-gradient-to-tr from-amber-500 to-amber-200 text-[#191c1f] flex items-center justify-center font-bold text-xs shadow">
+                NW
+              </div>
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md font-bold text-inverse-on-surface">คุณ นรินทร์ วัฒนพาณิชย์</span>
+<span class="bg-amber-400/20 text-amber-300 border border-amber-300/30 px-1.5 py-0.2 rounded-full font-label-sm text-[9px] tracking-wider uppercase">VIP ELITE</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary-fixed-dim">สะสม 124,500 LUMIÈRE Points</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-[10px] text-amber-300 font-bold bg-amber-400/10 px-2 py-1 rounded-lg border border-amber-400/20 inline-block">2X POINTS</span>
+</div>
+</div>
+<div class="mt-2.5 pt-2 border-t border-white/10 flex items-center justify-between text-[11px] font-body-sm text-inverse-on-surface/90">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-amber-300">workspace_premium</span>
+              สิทธิ์ส่งฟรี White-Glove Delivery ทั่วประเทศ &amp; รับคะแนน 2X
+            </span>
+</div>
+</div>
+</section>
+<!-- CART ITEMS LIST -->
+<section class="px-margin mt-3 space-y-3">
+<!-- Item 1: Luxury Watch -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 border border-surface-container-high relative shadow-sm">
+<!-- Selection & Brand Header -->
+<div class="flex items-center justify-between pb-2 mb-2 border-b border-surface-container-low">
+<div class="flex items-center gap-2">
+<input checked="" class="w-4 h-4 rounded text-on-surface focus:ring-0 cursor-pointer" type="checkbox"/>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">HAUTE HORLOGERIE</span>
+</div>
+<span class="bg-primary/10 text-primary px-2 py-0.5 rounded-full font-label-sm text-[10px] font-bold">VIP EXCLUSIVE PRICE</span>
+</div>
+<!-- Product Details Row -->
+<div class="flex gap-3">
+<!-- Product Thumbnail (4:5 Ratio Luxury Image) -->
+<div class="w-24 h-28 rounded-xl overflow-hidden bg-surface-container flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="A luxurious rose gold skeleton mechanical watch resting on a sleek dark slate background with warm cinematic lighting. The intricate watch movements are exposed through the sapphire crystal dial, reflecting fine craftsmanship. The backdrop incorporates subtle warm crimson accents and soft high-key ambient illumination suitable for a modern luxury boutique." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEhJ6xj_9ENdUizo4Xj2z1ckyojd2LNEyUPvkL6hcSbHelmxtncf9D7eEc7EZwjNHDkfFwW15m_ft9p9uOcgHE6vYhb_AfrYAO1bQfnzooFTNPBe8CtukMdUlBZozUBrFQzBXcFT0gWy-MBVr8cXeQmSHqoxPLpqQ356_PcHEPw_5AiF0GIx7LPxvz5etC2qiIFJLfAQzVQVmn49Sf4yPkudZh0MspF4yLx0iMonE"/>
+<div class="absolute bottom-1 left-1 bg-inverse-surface/80 backdrop-blur-xs text-inverse-on-surface text-[9px] px-1 rounded font-label-sm">42mm</div>
+</div>
+<!-- Meta & Pricing -->
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h2 class="font-label-lg text-label-lg font-bold text-on-surface leading-snug">Vanguard Skeleton Rose Gold 18K</h2>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5 leading-tight">ขนาดหน้าปัด 42mm • สายหนังจระเข้สีน้ำตาลเข้ม (Alligator)</p>
+<div class="mt-1.5 inline-flex items-center gap-1 bg-amber-50 text-amber-800 border border-amber-200/60 px-1.5 py-0.5 rounded text-[10px] font-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
+<span>เหลือน้อยมาก (เหลือเพียง 2 เรือน)</span>
+</div>
+</div>
+<!-- Price Breakdown -->
+<div class="mt-2">
+<div class="flex items-baseline gap-2">
+<span class="font-headline-md text-headline-md text-primary font-bold">฿1,420,000</span>
+<span class="font-body-sm text-body-sm text-secondary line-through">฿1,580,000</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Actions Bar: Stepper & Remove/Wishlist -->
+<div class="mt-3 pt-2.5 border-t border-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-3">
+<button aria-label="Move to Wishlist" class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-secondary hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<button aria-label="Remove item" class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-secondary hover:text-error transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<!-- Stepper -->
+<div class="flex items-center bg-surface-container-low rounded-lg p-0.5 border border-surface-container-high">
+<button class="w-7 h-7 flex items-center justify-center rounded text-on-surface hover:bg-surface-container-lowest font-bold text-sm active:scale-95 transition-transform" type="button">-</button>
+<span class="w-8 text-center font-headline-md text-sm font-bold">1</span>
+<button class="w-7 h-7 flex items-center justify-center rounded text-on-surface hover:bg-surface-container-lowest font-bold text-sm active:scale-95 transition-transform" type="button">+</button>
+</div>
+</div>
+</div>
+<!-- Item 2: Luxury Perfume -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 border border-surface-container-high relative shadow-sm">
+<!-- Selection & Brand Header -->
+<div class="flex items-center justify-between pb-2 mb-2 border-b border-surface-container-low">
+<div class="flex items-center gap-2">
+<input checked="" class="w-4 h-4 rounded text-on-surface focus:ring-0 cursor-pointer" type="checkbox"/>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">L'ATELIER PARFUMS</span>
+</div>
+<span class="bg-inverse-surface text-inverse-on-surface px-2 py-0.5 rounded-full font-label-sm text-[10px] font-bold">LIMITED EDITION 1/100</span>
+</div>
+<!-- Product Details Row -->
+<div class="flex gap-3">
+<!-- Product Thumbnail -->
+<div class="w-24 h-28 rounded-xl overflow-hidden bg-surface-container flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="An artisanal amber perfume flacon with a heavy magnetic gold cap placed on a pristine marble vanity pedestal. Soft directional daylight illuminates the golden extrait liquid inside the transparent bottle. The composition radiates refined minimalism with accents of high-end French luxury, featuring subtle tones of coral red and pristine neutral grays." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcfQuP5L02W922UhgZ2gw5r3sGtSuA_Ma3v8Iq9XkDWfPwEoW3fvXB8iO1yp60oWv0qhmb5HK5vyRszmS6j7SbNXGtvrcQNzHOEBBmjGmmXAwMaGrtMQ_bJF-G6TzXwZE2dqSXzPiY7yVQD04pOVvXPRvbIQJHb__0QoJm-M95rdjyrBLpnPSqJRIViLiIOILzH4-Coa3FI3lF44hrf8W0MboaazO6ipe7EGJfGcc"/>
+<div class="absolute bottom-1 left-1 bg-inverse-surface/80 backdrop-blur-xs text-inverse-on-surface text-[9px] px-1 rounded font-label-sm">100ml</div>
+</div>
+<!-- Meta & Pricing -->
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h2 class="font-label-lg text-label-lg font-bold text-on-surface leading-snug">Santal Impérial Extrait de Parfum</h2>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5 leading-tight">ขนาด 100ml • สลักชื่อฟรี: <span class="text-on-surface font-semibold">'N.W.'</span></p>
+<div class="mt-1.5 inline-flex items-center gap-1.5 bg-emerald-50 text-emerald-800 border border-emerald-200/60 px-1.5 py-0.5 rounded text-[10px] font-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+<span>พร้อมจัดส่งทันที (In Stock)</span>
+</div>
+</div>
+<!-- Price Breakdown -->
+<div class="mt-2">
+<span class="font-headline-md text-headline-md text-on-surface font-bold">฿34,500</span>
+</div>
+</div>
+</div>
+<!-- Actions Bar: Stepper & Remove/Wishlist -->
+<div class="mt-3 pt-2.5 border-t border-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-3">
+<button aria-label="Move to Wishlist" class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-secondary hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<button aria-label="Remove item" class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-secondary hover:text-error transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<!-- Stepper -->
+<div class="flex items-center bg-surface-container-low rounded-lg p-0.5 border border-surface-container-high">
+<button class="w-7 h-7 flex items-center justify-center rounded text-on-surface hover:bg-surface-container-lowest font-bold text-sm active:scale-95 transition-transform" type="button">-</button>
+<span class="w-8 text-center font-headline-md text-sm font-bold">1</span>
+<button class="w-7 h-7 flex items-center justify-center rounded text-on-surface hover:bg-surface-container-lowest font-bold text-sm active:scale-95 transition-transform" type="button">+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- VIP PRIVILEGES APPLIED (Luxury Slate & Gold Bento Card) -->
+<section class="px-margin mt-4">
+<div class="bg-gradient-to-br from-inverse-surface via-[#25282b] to-[#1e2023] rounded-xl p-4 text-inverse-on-surface shadow-md border border-white/5 relative overflow-hidden">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-amber-300 text-[20px]" style="font-variation-settings: 'FILL' 1;">stars</span>
+<h3 class="font-label-lg text-label-lg font-bold text-inverse-on-surface">สิทธิประโยชน์ VIP ในออเดอร์นี้</h3>
+</div>
+<div class="space-y-2.5 text-xs">
+<!-- Perk 1: Gift -->
+<div class="flex items-start gap-2.5 bg-white/5 p-2.5 rounded-lg border border-white/5">
+<div class="w-7 h-7 rounded-full bg-amber-400/20 text-amber-300 flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">featured_seasonal_and_gifts</span>
+</div>
+<div class="flex-1">
+<p class="font-label-md text-label-md font-semibold text-inverse-on-surface">รับฟรี LUMIÈRE Leather Travel Pouch</p>
+<p class="font-body-sm text-body-sm text-inverse-on-surface/70">มูลค่า ฿12,500 (มอบแด่สมาชิก VIP ELITE เมื่อช้อปครบ ฿500,000)</p>
+</div>
+<span class="bg-amber-400/20 text-amber-300 font-label-sm text-[9px] px-1.5 py-0.5 rounded font-bold">FREE</span>
+</div>
+<!-- Perk 2: White Glove Courier -->
+<div class="flex items-start gap-2.5 bg-white/5 p-2.5 rounded-lg border border-white/5">
+<div class="w-7 h-7 rounded-full bg-primary/20 text-primary-fixed flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">local_shipping</span>
+</div>
+<div class="flex-1">
+<p class="font-label-md text-label-md font-semibold text-inverse-on-surface">White-Glove Courier &amp; Valuables Escort</p>
+<p class="font-body-sm text-body-sm text-inverse-on-surface/70">จัดส่งโดยเจ้าหน้าที่ดูแลความปลอดภัยพร้อมประกันคุ้มครองเต็มวงเงิน 100%</p>
+</div>
+</div>
+<!-- Perk 3: Reward Multiplier -->
+<div class="flex items-start gap-2.5 bg-white/5 p-2.5 rounded-lg border border-white/5">
+<div class="w-7 h-7 rounded-full bg-emerald-400/20 text-emerald-300 flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">workspace_premium</span>
+</div>
+<div class="flex-1">
+<p class="font-label-md text-label-md font-semibold text-emerald-300">+145,450 LUMIÈRE Points</p>
+<p class="font-body-sm text-body-sm text-inverse-on-surface/70">ได้รับสิทธิคะแนนพิเศษ 2X จากคำสั่งซื้อระดับ VIP ยอดนี้</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- COUPON & POINTS REDEMPTION SECTION -->
+<section class="px-margin mt-4 space-y-3">
+<!-- VIP Coupon Component -->
+<div class="bg-surface-container-lowest p-3.5 rounded-xl border border-surface-container-high shadow-sm">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md font-bold text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary">confirmation_number</span>
+              ใช้คูปองส่วนลด VIP
+            </span>
+<button class="font-label-sm text-label-sm text-primary hover:underline font-bold" type="button">เปลี่ยนคูปอง</button>
+</div>
+<div class="flex items-center justify-between p-2.5 bg-primary-fixed/30 rounded-lg border border-primary-fixed-dim">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+<div>
+<p class="font-label-md text-label-md font-bold text-on-surface">คูปองต้อนรับกลับ VIP ลด ฿25,000</p>
+<p class="font-body-sm text-body-sm text-secondary">ใช้กับสินค้า Haute Horlogerie &amp; Fragrance</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm bg-primary text-on-primary font-bold px-2 py-0.5 rounded-full">-฿25,000</span>
+</div>
+</div>
+<!-- Points Redemption Switch -->
+<div class="bg-surface-container-lowest p-3.5 rounded-xl border border-surface-container-high shadow-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-amber-600">toll</span>
+<div>
+<span class="font-label-md text-label-md font-bold text-on-surface">แลกคะแนนสะสม LUMIÈRE</span>
+<p class="font-body-sm text-body-sm text-secondary">คุณมี 124,500 pts (ใช้ลดสูงสุด ฿12,450)</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- ORDER COST BREAKDOWN SUMMARY -->
+<section class="px-margin mt-4">
+<div class="bg-surface-container-lowest rounded-xl p-4 border border-surface-container-high shadow-sm space-y-2.5">
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface pb-2 border-b border-surface-container-low">สรุปรายละเอียดการสั่งซื้อ</h4>
+<div class="flex justify-between font-body-md text-body-md text-secondary">
+<span>ยอดรวมสินค้า (Subtotal, 2 ชิ้น)</span>
+<span class="font-medium text-on-surface">฿1,454,500</span>
+</div>
+<div class="flex justify-between font-body-md text-body-md text-primary font-medium">
+<span class="flex items-center gap-1">
+<span>ส่วนลดสิทธิพิเศษ VIP</span>
+<span class="bg-primary/10 text-primary px-1 rounded text-[10px]">COUPON</span>
+</span>
+<span>-฿25,000</span>
+</div>
+<div class="flex justify-between font-body-md text-body-md text-secondary">
+<span>บริการจัดส่งพรีเมียม (White-Glove)</span>
+<span class="text-emerald-700 font-bold">ฟรี <span class="line-through font-normal text-secondary text-xs">฿1,500</span></span>
+</div>
+<div class="flex justify-between font-body-md text-body-md text-secondary">
+<span>ประกันภัยสินค้าและพัสดุเต็มมูลค่า</span>
+<span class="text-emerald-700 font-bold">ฟรี (เอกสิทธิ์ VIP)</span>
+</div>
+<div class="pt-3 border-t border-surface-container-low flex justify-between items-baseline">
+<div>
+<span class="font-headline-md text-headline-md text-on-surface">ยอดชำระสุทธิ</span>
+<p class="font-body-sm text-body-sm text-emerald-700 font-medium">ประหยัดไปได้ทั้งสิ้น ฿26,500</p>
+</div>
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-on-surface">฿1,429,500</span>
+</div>
+</div>
+</section>
+<!-- Trust Badges -->
+<section class="px-margin my-5">
+<div class="grid grid-cols-3 gap-2 text-center">
+<div class="p-2 bg-surface-container-lowest rounded-lg border border-surface-container-high flex flex-col items-center">
+<span class="material-symbols-outlined text-[20px] text-secondary mb-1">verified_user</span>
+<span class="font-label-sm text-[10px] text-secondary">ของแท้ 100% รับประกันสากล</span>
+</div>
+<div class="p-2 bg-surface-container-lowest rounded-lg border border-surface-container-high flex flex-col items-center">
+<span class="material-symbols-outlined text-[20px] text-secondary mb-1">security</span>
+<span class="font-label-sm text-[10px] text-secondary">ระบบชำระเงินปลอดภัยสูงสุด</span>
+</div>
+<div class="p-2 bg-surface-container-lowest rounded-lg border border-surface-container-high flex flex-col items-center">
+<span class="material-symbols-outlined text-[20px] text-secondary mb-1">lock</span>
+<span class="font-label-sm text-[10px] text-secondary">ประกันมูลค่าสินค้าระดับสูง</span>
+</div>
+</div>
+</section>
+</main>
+<!-- STICKY DOCKED BOTTOM CHECKOUT BAR (Anchored directly above Bottom Navigation Bar) -->
+<div class="fixed bottom-16 left-0 right-0 max-w-[420px] mx-auto z-40 bg-surface/95 backdrop-blur-md px-margin py-3 border-t border-surface-container-high shadow-[0_-4px_20px_rgba(0,0,0,0.05)]">
+<div class="flex items-center justify-between gap-3">
+<!-- Net Amount Display -->
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary">ยอดชำระสุทธิ (2 รายการ)</span>
+<span class="font-headline-md text-headline-md font-extrabold text-on-surface tracking-tight leading-tight">฿1,429,500</span>
+<span class="font-label-sm text-[10px] text-emerald-700 font-semibold">รวมภาษีมูลค่าเพิ่มแล้ว</span>
+</div>
+<!-- Checkout Action Button (Coral / Deep Red CTA) -->
+<button class="flex-1 bg-primary hover:bg-primary-container text-on-primary py-3 px-4 rounded-xl font-headline-md text-sm font-bold flex items-center justify-center gap-1.5 shadow-md active:scale-98 transition-transform duration-100 ease-out" type="button">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+<span>ดำเนินการชำระเงิน</span>
+</button>
+</div>
+</div>
+<!-- BOTTOM NAVIGATION BAR (Shared Components Tokenized Implementation) -->
+<!-- Active State: 'Cart' tab is active for this screen -->
+<nav class="fixed bottom-0 left-0 right-0 max-w-[420px] mx-auto z-50 flex justify-around items-center px-gutter h-16 bg-surface/90 backdrop-blur-md shadow-[0_-4px_20px_rgba(0,0,0,0.05)]">
+<!-- Home Tab (Inactive) -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#home">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<!-- Explore Tab (Inactive) -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#explore">
+<span class="material-symbols-outlined text-[24px]">explore</span>
+<span class="font-label-sm text-label-sm">Explore</span>
+</a>
+<!-- Cart Tab (ACTIVE DESTINATION) -->
+<a class="flex flex-col items-center justify-center text-primary font-bold py-1 hover:text-primary transition-colors duration-150 active:scale-95 relative" href="#cart">
+<div class="relative">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">shopping_cart</span>
+<span class="absolute -top-1 -right-2 bg-primary text-on-primary font-label-sm text-[9px] w-4 h-4 rounded-full flex items-center justify-center font-bold">2</span>
+</div>
+<span class="font-label-sm text-label-sm">Cart</span>
+</a>
+<!-- Profile Tab (Inactive) -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#profile">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</a>
+</nav>
+</div>
+</body></html>

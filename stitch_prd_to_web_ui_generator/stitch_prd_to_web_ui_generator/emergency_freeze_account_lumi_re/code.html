@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUMIÈRE — รายงานและระงับบัญชีฉุกเฉิน (Emergency Freeze)</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Script -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-fixed-variant": "#004395",
+            "on-secondary-fixed-variant": "#474746",
+            "secondary-fixed": "#e5e2e1",
+            "on-surface-variant": "#5c403d",
+            "tertiary": "#0058be",
+            "primary-fixed": "#ffdad6",
+            "on-error": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "on-background": "#191c1f",
+            "surface-container-high": "#e6e8ed",
+            "secondary": "#5f5e5e",
+            "surface-dim": "#d8dade",
+            "primary": "#b90c18",
+            "outline": "#906f6c",
+            "on-secondary-fixed": "#1c1b1b",
+            "on-primary-fixed": "#410003",
+            "inverse-surface": "#2d3134",
+            "surface-container-lowest": "#ffffff",
+            "surface-container": "#eceef2",
+            "on-surface": "#191c1f",
+            "surface-tint": "#bd111b",
+            "tertiary-fixed-dim": "#adc6ff",
+            "tertiary-fixed": "#d8e2ff",
+            "on-primary-container": "#fffbff",
+            "on-secondary-container": "#636262",
+            "outline-variant": "#e5bdb9",
+            "surface-container-highest": "#e0e2e7",
+            "error-container": "#ffdad6",
+            "on-error-container": "#93000a",
+            "background": "#f7f9fe",
+            "secondary-fixed-dim": "#c8c6c5",
+            "surface-bright": "#f7f9fe",
+            "tertiary-container": "#2170e4",
+            "primary-fixed-dim": "#ffb4ac",
+            "on-tertiary-container": "#fefcff",
+            "surface-container-low": "#f2f4f8",
+            "error": "#ba1a1a",
+            "on-secondary": "#ffffff",
+            "on-primary-fixed-variant": "#93000e",
+            "surface": "#f7f9fe",
+            "inverse-primary": "#ffb4ac",
+            "on-primary": "#ffffff",
+            "inverse-on-surface": "#eff1f5",
+            "on-tertiary-fixed": "#001a42",
+            "surface-variant": "#e0e2e7",
+            "secondary-container": "#e2dfde",
+            "primary-container": "#dd2e2e"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-lg": "1rem",
+            "gutter-sm": "0.75rem",
+            "margin-md": "1.5rem",
+            "space-md": "0.75rem",
+            "space-2xl": "2rem",
+            "space-sm": "0.5rem",
+            "margin": "1rem",
+            "margin-lg": "2rem",
+            "gutter": "1rem",
+            "space-xl": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-xl": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-xl-mobile": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-md": ["18px", {"lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+            "headline-lg-mobile": ["22px", {"lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "700"}],
+            "label-sm": ["10px", {"lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "700"}],
+            "headline-xl": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+            "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "label-lg": ["15px", {"lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600"}],
+            "body-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400"}],
+            "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+            "body-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.005em", "fontWeight": "400"}],
+            "headline-xl-mobile": ["28px", {"lineHeight": "34px", "letterSpacing": "-0.025em", "fontWeight": "800"}],
+            "body-lg": ["16px", {"lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400"}]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .material-symbols-outlined.fill-icon {
+      font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+    @keyframes pulse-subtle {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.05); opacity: 0.85; }
+    }
+    .animate-pulse-glow {
+      animation: pulse-subtle 2.4s ease-in-out infinite;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased font-body-md selection:bg-primary selection:text-white pb-32">
+<!-- TOP EMERGENCY BANNER PROTOCOL -->
+<div class="bg-inverse-surface text-inverse-on-surface px-margin py-1.5 flex items-center justify-between text-center sticky top-0 z-[60] shadow-sm">
+<div class="flex items-center gap-space-xs mx-auto">
+<span class="inline-block w-2 h-2 rounded-full bg-primary animate-ping"></span>
+<span class="font-label-sm text-label-sm tracking-wider uppercase font-bold text-inverse-primary">
+        EMERGENCY SECURITY PROTOCOL • CASE #SEC-8821
+      </span>
+</div>
+</div>
+<!-- TOP APP BAR -->
+<header class="bg-surface/90 dark:bg-inverse-surface/90 backdrop-blur-md sticky top-7 left-0 w-full z-50 flex items-center justify-between px-margin h-14 shadow-sm">
+<button aria-label="Go Back" class="w-10 h-10 rounded-xl flex items-center justify-center hover:bg-surface-container active:scale-95 transition-transform duration-100 ease-out text-on-surface" type="button">
+<span class="material-symbols-outlined text-[22px]">arrow_back</span>
+</button>
+<div class="flex flex-col items-center">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold tracking-tight text-on-surface dark:text-inverse-on-surface">
+        LUMIÈRE
+      </span>
+<span class="font-label-sm text-label-sm text-primary font-bold">ระงับบัญชีฉุกเฉิน (Emergency Freeze)</span>
+</div>
+<button aria-label="Support Hotline" class="w-10 h-10 rounded-xl flex items-center justify-center hover:bg-surface-container active:scale-95 transition-transform duration-100 ease-out text-primary" onclick="window.location.href='tel:028398899'" type="button">
+<span class="material-symbols-outlined fill-icon text-[22px]">phone_in_talk</span>
+</button>
+</header>
+<!-- MAIN VIEWPORT CONTAINER (Mobile 390-412px target) -->
+<main class="max-w-[430px] mx-auto px-margin pt-space-lg flex flex-col gap-space-lg">
+<!-- URGENT WARNING & INCIDENT HERO -->
+<div class="relative overflow-hidden bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-space-lg shadow-sm">
+<div class="absolute -right-8 -top-8 w-32 h-32 bg-primary/10 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex flex-col items-center text-center">
+<!-- Shield Pulsing Graphic -->
+<div class="relative mb-space-md">
+<div class="w-20 h-20 rounded-full bg-primary/10 flex items-center justify-center animate-pulse-glow">
+<div class="w-14 h-14 rounded-full bg-primary text-white flex items-center justify-center shadow-lg shadow-primary/25">
+<span class="material-symbols-outlined fill-icon text-[32px]">gpp_maybe</span>
+</div>
+</div>
+<span class="absolute bottom-0 right-0 w-6 h-6 rounded-full bg-error border-2 border-surface-container-lowest flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+</span>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-error-container/70 border border-outline-variant mb-space-sm">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-on-error-container uppercase">High Risk Security Threat Detected</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight mb-space-xs font-bold">
+          ระงับและล็อกบัญชีฉุกเฉิน
+        </h1>
+<p class="font-body-sm text-body-sm text-secondary leading-relaxed max-w-sm">
+          หากท่านตรวจพบกิจกรรมที่น่าสงสัย หรือไม่ได้เป็นผู้ทำรายการปลดล็อก/เปลี่ยนรหัสผ่านในเคส <span class="font-bold text-on-surface">#SEC-8821</span> ให้ดำเนินการระงับบัญชีทันทีเพื่อป้องกันความเสียหายต่อข้อมูลและทรัพย์สิน
+        </p>
+</div>
+</div>
+<!-- ACCOUNT & INCIDENT REFERENCE CARD -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-container">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">badge</span>
+<span class="font-label-md text-label-md text-on-surface uppercase tracking-wider font-bold">ข้อมูลเหตุการณ์ฉุกเฉิน</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] fill-icon">warning</span>
+          รอดำเนินการสั่งระงับ
+        </span>
+</div>
+<div class="grid grid-cols-1 gap-space-sm text-left">
+<!-- Target Account -->
+<div class="p-space-sm bg-surface-container-low rounded-lg flex items-start gap-space-md">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined fill-icon text-[18px]">person</span>
+</div>
+<div class="min-w-0 flex-1">
+<p class="font-label-sm text-label-sm text-secondary">เจ้าของบัญชีเป้าหมาย (Target Account)</p>
+<p class="font-label-lg text-label-lg text-on-surface font-bold truncate">คุณ นรินทร์ วัฒนพาณิชย์</p>
+<p class="font-body-sm text-body-sm text-secondary truncate">narin.sukhumvit@email.com • VIP Tier</p>
+</div>
+</div>
+<!-- Incident Reference Details -->
+<div class="p-space-sm bg-surface-container-low rounded-lg space-y-2">
+<div class="flex justify-between items-center text-left">
+<span class="font-label-sm text-label-sm text-secondary">หมายเลขเคส (Incident Ref):</span>
+<span class="font-label-md text-label-md font-bold text-primary font-mono tracking-tight bg-primary-fixed px-2 py-0.5 rounded">
+              #SEC-8821
+            </span>
+</div>
+<div class="flex items-start gap-2 pt-1 border-t border-surface-container-high/60">
+<span class="material-symbols-outlined text-error text-[18px] flex-shrink-0 mt-0.5">crisis_alert</span>
+<div class="text-left">
+<span class="font-label-sm text-label-sm text-secondary block">กิจกรรมล่าสุดที่ตรวจพบ:</span>
+<p class="font-body-sm text-body-sm text-on-surface font-semibold leading-snug">
+                เข้าสู่ระบบและรีเซ็ตรหัสผ่านสำเร็จจาก <span class="text-primary font-bold">iPhone 15 Pro</span> (Bangkok, TH) เวลา 14:50 น. วันนี้
+              </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- WHAT WILL HAPPEN IMMEDIATELY (CHECKLIST) -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-space-lg shadow-sm">
+<div class="flex items-center gap-2 mb-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px] fill-icon">shield_lock</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">มาตรการคุ้มครองทันทีเมื่อกดระงับ</h2>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mb-space-md">
+        ระบบความปลอดภัย LUMIÈRE Cyber Shield จะบังคับใช้มาตรการอัตโนมัติ 5 ระดับชั้น:
+      </p>
+<ul class="space-y-space-md text-left">
+<!-- 1 -->
+<li class="flex items-start gap-space-sm">
+<div class="w-7 h-7 rounded-full bg-error-container text-on-error-container flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px] font-bold">cancel</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-bold">ตัดการเชื่อมต่อและบังคับออกจากระบบทันที</p>
+<p class="font-body-sm text-body-sm text-secondary leading-tight">บังคับ Sign-out ในทุกเบราว์เซอร์, แอป iOS/Android และทุกเซสชันที่กำลังใช้งานอยู่</p>
+</div>
+</li>
+<!-- 2 -->
+<li class="flex items-start gap-space-sm">
+<div class="w-7 h-7 rounded-full bg-error-container text-on-error-container flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px] font-bold">credit_card_off</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-bold">ระงับบัตรและช่องทางชำระเงินที่บันทึกไว้</p>
+<p class="font-body-sm text-body-sm text-secondary leading-tight">บล็อกระบบ Auto-Checkout, บัตรเครดิต/เดบิต, Apple Pay และบัญชีธนาคารทั้งหมด</p>
+</div>
+</li>
+<!-- 3 -->
+<li class="flex items-start gap-space-sm">
+<div class="w-7 h-7 rounded-full bg-error-container text-on-error-container flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px] font-bold">pause_circle</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-bold">สั่งพักการจัดส่งหรือเปลี่ยนที่อยู่คำสั่งซื้อล่าสุด</p>
+<p class="font-body-sm text-body-sm text-secondary leading-tight">กักคำสั่งซื้อนาฬิกาและสินค้าพรีเมียมที่กำลังดำเนินการจัดส่งเพื่อป้องกันการสวมรอยรับสินค้า</p>
+</div>
+</li>
+<!-- 4 -->
+<li class="flex items-start gap-space-sm">
+<div class="w-7 h-7 rounded-full bg-error-container text-on-error-container flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px] font-bold">lock_person</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-bold">ล็อกสิทธิ์คะแนน LUMIÈRE Privilege Points</p>
+<p class="font-body-sm text-body-sm text-secondary leading-tight">ระงับการโอนย้าย การแลกของรางวัล หรือการใช้ Gift Card ภายในบัญชีทั้งหมด</p>
+</div>
+</li>
+<!-- 5 -->
+<li class="flex items-start gap-space-sm">
+<div class="w-7 h-7 rounded-full bg-error-container text-on-error-container flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px] font-bold">support_agent</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-bold">เปิด Incident Ticket ถึงหัวหน้า Concierge Security</p>
+<p class="font-body-sm text-body-sm text-secondary leading-tight">ส่งมอบข้อมูลทางดิจิทัลและ IP Address เข้าสู่ทีมสืบสวนภัยคุกคามแบบเรียลไทม์</p>
+</div>
+</li>
+</ul>
+</div>
+<!-- REASON SELECTION (INTERACTIVE) -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-space-lg shadow-sm">
+<div class="flex items-center gap-2 mb-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">contact_support</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">ระบุสาเหตุที่ต้องการระงับบัญชี</h2>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mb-space-md">
+        โปรดเลือกเหตุผลเพื่อให้ทีมงานประสานงานปลดล็อกและคืนสิทธิ์ได้อย่างรวดเร็ว:
+      </p>
+<form class="space-y-space-sm" id="freeze-reason-form" onsubmit="event.preventDefault();">
+<!-- Option 1 (Default selected) -->
+<label class="reason-card flex items-start gap-space-md p-space-md rounded-xl border-2 border-primary bg-primary-fixed/20 cursor-pointer transition-colors duration-150">
+<input checked="" class="mt-1 w-[22px] h-[22px] text-primary focus:ring-primary border-outline accent-primary" name="freeze_reason" type="radio" value="unauthorized"/>
+<div class="flex-1">
+<span class="font-label-md text-label-md text-on-surface font-bold block">
+              ฉันไม่ได้เป็นผู้ขอปลดล็อกหรือรีเซ็ตรหัสผ่านนี้
+            </span>
+<span class="font-body-sm text-body-sm text-secondary block mt-0.5">
+              (Unauthorized Account Access / Reset Attempt)
+            </span>
+</div>
+</label>
+<!-- Option 2 -->
+<label class="reason-card flex items-start gap-space-md p-space-md rounded-xl border border-outline-variant/80 bg-surface-container-lowest cursor-pointer hover:bg-surface-container-low transition-colors duration-150">
+<input class="mt-1 w-[22px] h-[22px] text-primary focus:ring-primary border-outline accent-primary" name="freeze_reason" type="radio" value="fraudulent_tx"/>
+<div class="flex-1">
+<span class="font-label-md text-label-md text-on-surface font-bold block">
+              มีคำสั่งซื้อหรือธุรกรรมที่ฉันไม่ได้ทำ
+            </span>
+<span class="font-body-sm text-body-sm text-secondary block mt-0.5">
+              (Fraudulent Transaction or Unrecognized Charges)
+            </span>
+</div>
+</label>
+<!-- Option 3 -->
+<label class="reason-card flex items-start gap-space-md p-space-md rounded-xl border border-outline-variant/80 bg-surface-container-lowest cursor-pointer hover:bg-surface-container-low transition-colors duration-150">
+<input class="mt-1 w-[22px] h-[22px] text-primary focus:ring-primary border-outline accent-primary" name="freeze_reason" type="radio" value="lost_device"/>
+<div class="flex-1">
+<span class="font-label-md text-label-md text-on-surface font-bold block">
+              อุปกรณ์หรือเบอร์โทรศัพท์สูญหาย/ถูกขโมย
+            </span>
+<span class="font-body-sm text-body-sm text-secondary block mt-0.5">
+              (Lost or Stolen Primary Device / SIM Swapped)
+            </span>
+</div>
+</label>
+<!-- Option 4 -->
+<label class="reason-card flex items-start gap-space-md p-space-md rounded-xl border border-outline-variant/80 bg-surface-container-lowest cursor-pointer hover:bg-surface-container-low transition-colors duration-150">
+<input class="mt-1 w-[22px] h-[22px] text-primary focus:ring-primary border-outline accent-primary" name="freeze_reason" type="radio" value="other"/>
+<div class="flex-1">
+<span class="font-label-md text-label-md text-on-surface font-bold block">
+              อื่นๆ (โปรดระบุเพิ่มเติม)
+            </span>
+<span class="font-body-sm text-body-sm text-secondary block mt-0.5">
+              (Other security vulnerability)
+            </span>
+</div>
+</label>
+<!-- Optional text area revealed when other -->
+<div class="hidden pt-2" id="other-input-container">
+<textarea class="w-full rounded-xl bg-surface-container border border-outline-variant text-on-surface p-3 font-body-sm focus:border-on-surface focus:bg-surface-container-lowest focus:ring-0 outline-none" placeholder="ระบุรายละเอียดเพิ่มเติมเพื่อประกอบการตรวจสอบ..." rows="2"></textarea>
+</div>
+</form>
+</div>
+<!-- EMERGENCY ACTIONS SECTION -->
+<div class="space-y-space-md pt-2">
+<!-- Confirmation Primary Button -->
+<button class="w-full min-h-[52px] bg-primary hover:bg-primary-container text-on-primary rounded-xl font-headline-md text-headline-md flex items-center justify-center gap-space-sm shadow-md active:scale-98 transition-all duration-150 tracking-tight" id="freeze-trigger-btn" type="button">
+<span class="material-symbols-outlined fill-icon text-[24px]">lock</span>
+<span>ยืนยันการสั่งระงับบัญชีทันที (Confirm Instant Freeze)</span>
+</button>
+<!-- 24/7 Hotline Secondary Button -->
+<a class="w-full min-h-[50px] bg-surface-container-lowest border-2 border-on-surface text-on-surface rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-space-sm hover:bg-surface-container active:scale-98 transition-all duration-150" href="tel:028398899">
+<span class="material-symbols-outlined fill-icon text-primary text-[20px]">call</span>
+<span>โทรแจ้งสายด่วน Concierge ด่วนพิเศษ (02-839-8899) ตลอด 24 ชม.</span>
+</a>
+<!-- Security Guarantee Notice -->
+<div class="p-space-md rounded-xl bg-surface-container-high/50 border border-outline-variant/40 flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0 mt-0.5">info</span>
+<p class="font-body-sm text-body-sm text-secondary leading-snug">
+          หลังจากสั่งระงับ บัญชีจะถูกล็อกอย่างปลอดภัยสูงสุดจนกว่าท่านจะติดต่อแสดงตนและยืนยันตัวตน (e-KYC) กับเจ้าหน้าที่ความปลอดภัยด้วยตนเอง
+        </p>
+</div>
+</div>
+<!-- TRUST BADGES / FOOTER ENCRYPTION -->
+<div class="pt-space-md pb-6 text-center space-y-2">
+<div class="flex items-center justify-center gap-2 text-secondary">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<span class="font-label-sm text-label-sm tracking-widest uppercase">
+          256-BIT AES ENCRYPTION • LUMIÈRE CYBER SHIELD DISPATCH
+        </span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary-fixed-dim">
+        LUMIÈRE Global Luxury Concierge Security Infrastructure • Case ID #SEC-8821
+      </p>
+</div>
+</main>
+<!-- CONFIRMATION MODAL / DRAWERS (INTERACTIVE MOCKUP) -->
+<div class="fixed inset-0 z-[100] hidden items-center justify-center px-margin bg-inverse-surface/60 backdrop-blur-sm transition-opacity" id="freeze-modal">
+<div class="bg-surface-container-lowest rounded-xl max-w-sm w-full p-space-lg shadow-2xl border border-outline-variant space-y-space-md text-center">
+<div class="w-16 h-16 rounded-full bg-error-container text-on-error-container mx-auto flex items-center justify-center">
+<span class="material-symbols-outlined text-[36px] font-bold">lock_clock</span>
+</div>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-on-surface">ยืนยันระงับบัญชีถาวรชั่วคราว?</h3>
+<p class="font-body-sm text-body-sm text-secondary leading-relaxed">
+        ระบบจะตัดการเชื่อมต่อบัญชี คุณ นรินทร์ วัฒนพาณิชย์ จากทุกอุปกรณ์ทันที และกักทุกคำสั่งซื้อที่มีความเสี่ยงสูง
+      </p>
+<div class="space-y-space-sm pt-2">
+<button class="w-full min-h-[48px] bg-primary text-white rounded-xl font-label-lg text-label-lg font-bold flex items-center justify-center gap-2" id="modal-confirm-action" type="button">
+<span>ดำเนินการระงับทันที</span>
+</button>
+<button class="w-full min-h-[44px] bg-surface-container text-on-surface rounded-xl font-label-md text-label-md font-semibold" id="modal-cancel-action" type="button">
+          ยกเลิก / ตรวจสอบอีกครั้ง
+        </button>
+</div>
+</div>
+</div>
+<!-- SUCCESS TOAST NOTIFICATION -->
+<div class="fixed bottom-20 left-1/2 -translate-x-1/2 z-[110] hidden bg-inverse-surface text-inverse-on-surface px-5 py-3.5 rounded-xl shadow-xl border border-outline/40 items-center gap-3 w-[90%] max-w-sm" id="freeze-toast">
+<span class="material-symbols-outlined text-primary-fixed text-[24px] fill-icon">check_circle</span>
+<div class="text-left flex-1">
+<p class="font-label-md text-label-md font-bold text-white">สั่งระงับบัญชีสำเร็จแล้ว</p>
+<p class="font-body-sm text-body-sm text-surface-variant">ส่งคำขอไปยังทีม Concierge Security แล้ว</p>
+</div>
+</div>
+<!-- BOTTOM NAVIGATION BAR (Anchored Shared Component) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter h-16 bg-surface/90 dark:bg-inverse-surface/90 backdrop-blur-md shadow-[0_-4px_20px_rgba(0,0,0,0.05)] md:hidden">
+<!-- Home -->
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim py-1 hover:text-primary dark:hover:text-inverse-primary transition-colors duration-150 active:scale-95 transition-transform duration-100 ease-out" href="#">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Home</span>
+</a>
+<!-- Explore -->
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim py-1 hover:text-primary dark:hover:text-inverse-primary transition-colors duration-150 active:scale-95 transition-transform duration-100 ease-out" href="#">
+<span class="material-symbols-outlined text-[24px]">explore</span>
+<span class="font-label-sm text-label-sm mt-0.5">Explore</span>
+</a>
+<!-- Cart -->
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim py-1 hover:text-primary dark:hover:text-inverse-primary transition-colors duration-150 active:scale-95 transition-transform duration-100 ease-out relative" href="#">
+<span class="material-symbols-outlined text-[24px]">shopping_cart</span>
+<span class="font-label-sm text-label-sm mt-0.5">Cart</span>
+</a>
+<!-- Profile (Active destination mapping for Account Security) -->
+<a class="flex flex-col items-center justify-center text-primary dark:text-inverse-primary font-bold py-1 active:scale-95 transition-transform duration-100 ease-out" href="#">
+<span class="material-symbols-outlined fill-icon text-[24px]">person</span>
+<span class="font-label-sm text-label-sm mt-0.5">Profile</span>
+</a>
+</nav>
+<!-- Interactive Logic for Radio card selection and confirmation -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Reason Card Selector State
+      const radioInputs = document.querySelectorAll('input[name="freeze_reason"]');
+      const reasonCards = document.querySelectorAll('.reason-card');
+      const otherContainer = document.getElementById('other-input-container');
+
+      radioInputs.forEach((input) => {
+        input.addEventListener('change', () => {
+          reasonCards.forEach(card => {
+            card.classList.remove('border-primary', 'bg-primary-fixed/20');
+            card.classList.add('border-outline-variant/80', 'bg-surface-container-lowest');
+          });
+
+          const parentCard = input.closest('.reason-card');
+          if (parentCard) {
+            parentCard.classList.remove('border-outline-variant/80', 'bg-surface-container-lowest');
+            parentCard.classList.add('border-primary', 'bg-primary-fixed/20');
+          }
+
+          if (input.value === 'other') {
+            otherContainer.classList.remove('hidden');
+          } else {
+            otherContainer.classList.add('hidden');
+          }
+        });
+      });
+
+      // Modal Dialog Logic
+      const freezeBtn = document.getElementById('freeze-trigger-btn');
+      const modal = document.getElementById('freeze-modal');
+      const cancelModal = document.getElementById('modal-cancel-action');
+      const confirmModal = document.getElementById('modal-confirm-action');
+      const toast = document.getElementById('freeze-toast');
+
+      if (freezeBtn && modal) {
+        freezeBtn.addEventListener('click', () => {
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+        });
+      }
+
+      if (cancelModal && modal) {
+        cancelModal.addEventListener('click', () => {
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+        });
+      }
+
+      if (confirmModal && modal && toast) {
+        confirmModal.addEventListener('click', () => {
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+          
+          // Trigger Notification
+          toast.classList.remove('hidden');
+          toast.classList.add('flex');
+          
+          if (freezeBtn) {
+            freezeBtn.innerHTML = '<span class="material-symbols-outlined text-[20px] fill-icon">check_circle</span> บัญชีถูกระงับเรียบร้อยแล้ว (Locked)';
+            freezeBtn.classList.remove('bg-primary');
+            freezeBtn.classList.add('bg-secondary', 'opacity-70', 'cursor-not-allowed');
+            freezeBtn.disabled = true;
+          }
+
+          setTimeout(() => {
+            toast.classList.add('hidden');
+            toast.classList.remove('flex');
+          }, 4500);
+        });
+      }
+    });
+  </script>
+</body></html>

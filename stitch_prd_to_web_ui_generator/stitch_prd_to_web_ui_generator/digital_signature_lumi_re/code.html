@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+
+<html lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUMIÈRE Security Shield | Digital Signature</title>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Plus Jakarta Sans & Prompt for Thai Elegance -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&amp;family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration Verbatim -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-fixed": "#d8e2ff",
+            "secondary-container": "#e2dfde",
+            "inverse-primary": "#ffb4ac",
+            "on-secondary": "#ffffff",
+            "surface-variant": "#e0e2e7",
+            "on-tertiary-container": "#fefcff",
+            "inverse-surface": "#2d3134",
+            "outline-variant": "#e5bdb9",
+            "error-container": "#ffdad6",
+            "primary-container": "#dd2e2e",
+            "background": "#f7f9fe",
+            "surface-container-low": "#f2f4f8",
+            "on-background": "#191c1f",
+            "inverse-on-surface": "#eff1f5",
+            "outline": "#906f6c",
+            "surface-container": "#eceef2",
+            "on-surface-variant": "#5c403d",
+            "tertiary-container": "#2170e4",
+            "tertiary-fixed-dim": "#adc6ff",
+            "primary": "#b90c18",
+            "surface-container-lowest": "#ffffff",
+            "on-secondary-fixed-variant": "#474746",
+            "on-error": "#ffffff",
+            "primary-fixed": "#ffdad6",
+            "on-error-container": "#93000a",
+            "on-primary-fixed": "#410003",
+            "surface": "#f7f9fe",
+            "on-primary-fixed-variant": "#93000e",
+            "on-primary-container": "#fffbff",
+            "on-surface": "#191c1f",
+            "on-secondary-container": "#636262",
+            "error": "#ba1a1a",
+            "on-tertiary": "#ffffff",
+            "secondary": "#5f5e5e",
+            "surface-dim": "#d8dade",
+            "on-secondary-fixed": "#1c1b1b",
+            "surface-tint": "#bd111b",
+            "on-tertiary-fixed-variant": "#004395",
+            "on-tertiary-fixed": "#001a42",
+            "surface-container-highest": "#e0e2e7",
+            "primary-fixed-dim": "#ffb4ac",
+            "tertiary": "#0058be",
+            "secondary-fixed": "#e5e2e1",
+            "on-primary": "#ffffff",
+            "secondary-fixed-dim": "#c8c6c5",
+            "surface-container-high": "#e6e8ed",
+            "surface-bright": "#f7f9fe"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "1rem",
+            "space-xl": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1rem",
+            "space-2xl": "2rem",
+            "space-md": "0.75rem",
+            "margin-md": "1.5rem",
+            "margin-lg": "2rem",
+            "gutter": "1rem",
+            "gutter-sm": "0.75rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-lg-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"]
+          },
+          "fontSize": {
+            "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.005em", "fontWeight": "400" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "700" }],
+            "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-xl-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.025em", "fontWeight": "800" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .custom-scroll-hidden::-webkit-scrollbar {
+      display: none;
+    }
+    .custom-scroll-hidden {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .signature-grid {
+      background-size: 20px 20px;
+      background-image: 
+        linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed min-h-screen pb-24">
+<!-- Top Security Metadata Strip -->
+<div class="bg-inverse-surface text-inverse-on-surface text-body-sm font-body-sm px-margin py-1.5 flex items-center justify-between shadow-sm">
+<div class="flex items-center space-x-1.5">
+<span class="material-symbols-outlined text-sm text-primary-fixed" data-icon="lock" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span class="font-semibold tracking-wider uppercase text-[10px] text-inverse-on-surface/90">PROTOCOL SECURE E-KYC • STEP 3/3</span>
+</div>
+<div class="flex items-center space-x-2">
+<span class="text-[11px] font-mono text-tertiary-fixed-dim">TLS 256-BIT</span>
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+</div>
+</div>
+<!-- Shared Component: TopAppBar (Strictly mapped from JSON with case retention) -->
+<header class="bg-surface/90 backdrop-blur-md text-primary shadow-sm fixed top-6 left-0 w-full z-40 flex items-center justify-between px-margin h-14 border-b border-surface-variant/40">
+<!-- Leading Action -->
+<button aria-label="Menu" class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container transition-colors duration-150 active:scale-95 text-on-surface" type="button">
+<span class="material-symbols-outlined text-xl" data-icon="menu">menu</span>
+</button>
+<!-- Wordmark & Shield Meta -->
+<div class="flex flex-col items-center">
+<div class="flex items-center space-x-1">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold tracking-tight text-on-surface">LUMIÈRE</span>
+<span class="material-symbols-outlined text-primary text-sm" data-icon="verified_user" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+<span class="text-[9px] font-bold tracking-widest text-primary uppercase -mt-0.5">CYBER SHIELD • CASE #SEC-8821</span>
+</div>
+<!-- Trailing Action -->
+<button aria-label="Shopping Bag" class="relative flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container transition-colors duration-150 active:scale-95 text-on-surface" type="button">
+<span class="material-symbols-outlined text-xl" data-icon="shopping_bag">shopping_bag</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary ring-2 ring-surface"></span>
+</button>
+</header>
+<!-- Space Offset for Sticky Bars -->
+<div class="h-20"></div>
+<!-- Main Content Layout -->
+<main class="px-margin max-w-md mx-auto space-y-4 pt-2">
+<!-- Concierge Hotline & VIP Identification Header -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm border border-surface-variant flex items-center justify-between">
+<div class="flex items-center space-x-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary font-bold border border-outline-variant/30">
+<span class="material-symbols-outlined text-xl" data-icon="shield_person">shield_person</span>
+</div>
+<div>
+<div class="flex items-center space-x-1.5">
+<span class="font-label-md text-label-md text-on-surface font-bold">คุณ นรินทร์ วัฒนพาณิชย์</span>
+<span class="bg-primary/10 text-primary text-[10px] font-bold px-1.5 py-0.5 rounded-full">VIP</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary truncate max-w-[170px]">narin.sukhumvit@email.com</p>
+</div>
+</div>
+<a class="flex items-center space-x-1 bg-surface-container text-on-surface hover:bg-surface-variant/40 px-2.5 py-1.5 rounded-lg active:scale-95 transition-all text-body-sm font-label-md border border-surface-variant/70" href="tel:028398899">
+<span class="material-symbols-outlined text-sm text-primary" data-icon="support_agent">support_agent</span>
+<span class="text-[11px] font-semibold">02-839-8899</span>
+</a>
+</section>
+<!-- Progress Stepper Component (3 Steps) -->
+<section aria-label="ขั้นตอนยืนยันตัวตน" class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm border border-surface-variant">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface font-bold tracking-tight">ขั้นตอนการกู้คืนและปลดระงับบัญชี (e-KYC)</span>
+<span class="text-body-sm font-bold text-primary">ขั้นตอนที่ 3 จาก 3</span>
+</div>
+<div class="grid grid-cols-3 gap-2 relative">
+<!-- Step 1 Complete -->
+<div class="flex flex-col items-center text-center p-2 rounded-lg bg-surface-container-low border border-surface-variant/50">
+<div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-sm" data-icon="check" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<span class="text-[11px] font-medium text-on-surface line-clamp-1">1. Liveness Video</span>
+<span class="text-[9px] text-emerald-600 font-semibold">ผ่านการตรวจ</span>
+</div>
+<!-- Step 2 Complete -->
+<div class="flex flex-col items-center text-center p-2 rounded-lg bg-surface-container-low border border-surface-variant/50">
+<div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-sm" data-icon="check" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<span class="text-[11px] font-medium text-on-surface line-clamp-1">2. Chip &amp; Card Scan</span>
+<span class="text-[9px] text-emerald-600 font-semibold">ยืนยันชิปบัตร</span>
+</div>
+<!-- Step 3 Active -->
+<div class="flex flex-col items-center text-center p-2 rounded-lg bg-primary/5 border border-primary/40 relative overflow-hidden">
+<div class="w-6 h-6 rounded-full bg-primary text-white flex items-center justify-center mb-1 shadow-sm">
+<span class="material-symbols-outlined text-xs" data-icon="edit_document">edit_document</span>
+</div>
+<span class="text-[11px] font-bold text-primary line-clamp-1">3. ลายมือชื่อดิจิทัล</span>
+<span class="text-[9px] text-primary font-bold">กำลังดำเนินการ</span>
+<div class="absolute bottom-0 left-0 right-0 h-0.5 bg-primary"></div>
+</div>
+</div>
+</section>
+<!-- Case Verification Context Card -->
+<div class="bg-surface-container-high/40 rounded-xl px-3.5 py-2.5 flex items-center justify-between text-body-sm text-secondary border border-surface-variant">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-base text-primary" data-icon="badge">badge</span>
+<span>เจ้าหน้าที่ผู้ดูแล: <strong class="text-on-surface">พิชชาภา รัตนวิมล (Pitchapa R.)</strong></span>
+</div>
+<span class="font-mono text-[10px] bg-surface-container px-2 py-0.5 rounded text-on-surface font-semibold">#CS-9941</span>
+</div>
+<!-- Legal Affidavit & Terms Summary Card -->
+<section class="bg-surface-container-lowest rounded-xl p-4 shadow-sm border border-surface-variant space-y-3">
+<div class="flex items-start justify-between border-b border-surface-variant pb-3">
+<div class="space-y-0.5">
+<div class="flex items-center space-x-1.5">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="gavel">gavel</span>
+<h2 class="font-headline-md text-[15px] font-bold text-on-surface">คำประกาศและบันทึกข้อตกลงยกเลิกระงับบัญชี</h2>
+</div>
+<p class="font-body-sm text-secondary text-[11px]">Account Restoration &amp; Security Affidavit • Case #SEC-8821-FRZ-UNLK</p>
+</div>
+<span class="bg-surface-container text-on-secondary-fixed text-[10px] font-bold px-2 py-0.5 rounded uppercase">Legal Doc</span>
+</div>
+<!-- Legal Declaration Points -->
+<div class="space-y-2.5 text-body-md text-on-surface">
+<div class="flex items-start space-x-2.5 bg-surface-container-low/50 p-2.5 rounded-lg border border-surface-variant/40">
+<span class="material-symbols-outlined text-primary text-base mt-0.5 shrink-0" data-icon="verified">verified</span>
+<p class="text-body-sm text-[12px] leading-snug">
+<strong>การยืนยันความเป็นเจ้าของ:</strong> ข้าพเจ้าขอยืนยันว่าเป็นเจ้าของบัญชีตัวจริง ได้ผ่านการสนทนาต่อหน้าเจ้าหน้าที่ Concierge และได้รับรองภาพถ่ายใบหน้าพร้อมบัตรสมาร์ทการ์ดครบถ้วน
+          </p>
+</div>
+<div class="flex items-start space-x-2.5 bg-surface-container-low/50 p-2.5 rounded-lg border border-surface-variant/40">
+<span class="material-symbols-outlined text-primary text-base mt-0.5 shrink-0" data-icon="devices">devices</span>
+<p class="text-body-sm text-[12px] leading-snug">
+<strong>ความปลอดภัยของอุปกรณ์:</strong> ขอรับรองว่าอุปกรณ์ปัจจุบันปราศจากมัลแวร์ และยินยอมให้ระบบ <em>LUMIÈRE Security Shield</em> ยกเลิกการเข้าสู่ระบบ (Force Logout) จากอุปกรณ์อื่นทุกเครื่องทันที
+          </p>
+</div>
+<div class="flex items-start space-x-2.5 bg-surface-container-low/50 p-2.5 rounded-lg border border-surface-variant/40">
+<span class="material-symbols-outlined text-primary text-base mt-0.5 shrink-0" data-icon="phonelink_lock">phonelink_lock</span>
+<p class="text-body-sm text-[12px] leading-snug">
+<strong>การเปิดใช้การยืนยัน 2 ชั้น (2FA):</strong> เข้าใจและตกลงให้เปิดใช้งานการยืนยันความปลอดภัยหลายปัจจัย (Multi-Factor Authentication) ในทุกธุรกรรมยอดสูงกว่า ฿50,000 บาท
+          </p>
+</div>
+</div>
+<!-- Expandable Legal Full Disclosure -->
+<div class="pt-1 flex items-center justify-between text-body-sm border-t border-surface-variant/40">
+<button class="text-primary font-semibold hover:underline flex items-center space-x-1 text-[11px] active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-sm" data-icon="description">description</span>
+<span>อ่านข้อกำหนดฉบับเต็มและนโยบายคุ้มครอง (Full Terms)</span>
+</button>
+<button class="text-secondary hover:text-on-surface flex items-center space-x-1 text-[11px]" type="button">
+<span class="material-symbols-outlined text-sm" data-icon="download">download</span>
+<span>PDF (3.2 MB)</span>
+</button>
+</div>
+</section>
+<!-- Interactive Digital Signature Pad Card -->
+<section class="bg-surface-container-lowest rounded-xl p-4 shadow-sm border border-surface-variant space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-1.5">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="draw">draw</span>
+<h3 class="font-headline-md text-[15px] font-bold text-on-surface">พื้นที่ลงลายมือชื่อดิจิทัล</h3>
+</div>
+<span class="text-[10px] font-mono text-secondary bg-surface-container px-2 py-0.5 rounded">Bangkok, TH • 0x8F9...2A1</span>
+</div>
+<p class="font-body-sm text-secondary text-[11px]">
+        กรุณาลงลายมือชื่อด้วยนิ้วมือหรือสไตลัสให้ตรงกับลายมือชื่อด้านหลังบัตรประชาชนเพื่อการตรวจสอบอัตโนมัติ
+      </p>
+<!-- Signature Surface Area -->
+<div class="relative w-full h-44 rounded-xl border-2 border-dashed border-outline-variant/60 bg-surface signature-grid flex flex-col justify-end p-3 overflow-hidden select-none">
+<!-- Ambient Watermark -->
+<div class="absolute inset-0 flex items-center justify-center opacity-[0.04] pointer-events-none">
+<span class="material-symbols-outlined text-9xl text-on-surface" data-icon="verified_user">verified_user</span>
+</div>
+<!-- Simulated Handwritten Signature in Deep Indigo Ink -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none px-4">
+<svg class="w-full h-auto text-slate-800 drop-shadow-sm" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 450 140">
+<!-- Simulated Realistic Luxury Signature "Narin W." -->
+<path d="M 50 110 C 65 30, 75 20, 85 45 C 95 70, 90 120, 100 110 C 110 95, 120 70, 135 60 C 145 55, 150 90, 155 105" stroke="currentColor" stroke-width="3.2"></path>
+<path d="M 155 105 C 170 80, 185 75, 195 90 C 205 105, 215 100, 225 75 C 235 50, 240 100, 255 105" stroke="currentColor" stroke-width="2.8"></path>
+<path d="M 270 50 C 285 45, 295 110, 305 115 C 320 120, 340 30, 360 40 C 375 50, 360 125, 380 115 C 400 105, 420 85, 430 75" stroke="currentColor" stroke-width="3"></path>
+<!-- Elegant flourish underline -->
+<path d="M 60 125 C 140 115, 260 135, 415 105" stroke="currentColor" stroke-dasharray="1 0" stroke-width="2.2"></path>
+</svg>
+</div>
+<!-- Baseline Guide Line -->
+<div class="relative w-full border-b border-outline-variant/60 pb-1 flex justify-between items-center text-[10px] text-secondary">
+<span class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-xs text-primary" data-icon="ink_pen">ink_pen</span>
+<span class="font-medium text-secondary">(ลงลายมือชื่อที่นี่ / Sign above)</span>
+</span>
+<span class="font-mono text-[9px] text-secondary">TIMESTAMP: 14:26:08 ICT</span>
+</div>
+</div>
+<!-- Pad Controls & Tools -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center space-x-2">
+<button class="px-2.5 py-1.5 rounded-lg bg-surface-container hover:bg-surface-variant text-on-surface text-body-sm text-[11px] font-semibold flex items-center space-x-1 transition-colors active:scale-95" type="button">
+<span class="material-symbols-outlined text-sm" data-icon="refresh">refresh</span>
+<span>เซ็นใหม่ (Redo)</span>
+</button>
+<button class="px-2.5 py-1.5 rounded-lg bg-surface-container hover:bg-surface-variant text-on-surface text-body-sm text-[11px] font-semibold flex items-center space-x-1 transition-colors active:scale-95" type="button">
+<span class="material-symbols-outlined text-sm" data-icon="upload_file">upload_file</span>
+<span>อัปโหลดรูปลายเซ็น</span>
+</button>
+</div>
+<button class="text-secondary hover:text-error text-body-sm text-[11px] font-medium flex items-center space-x-1 active:scale-95" type="button">
+<span class="material-symbols-outlined text-sm" data-icon="delete">delete</span>
+<span>ล้าง (Clear)</span>
+</button>
+</div>
+<!-- Identity Match AI Verification Pill -->
+<div class="bg-emerald-50 border border-emerald-200/80 rounded-lg p-2.5 flex items-center space-x-2 text-emerald-800">
+<span class="material-symbols-outlined text-emerald-600 text-lg" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-[11px] font-bold text-emerald-900">ผลการตรวจสอบอัตลักษณ์ชีวมิติ: ตรงกับฐานข้อมูล 98.7%</span>
+<span class="text-[10px] font-mono bg-emerald-200/60 text-emerald-900 px-1.5 py-0.2 rounded font-bold">MATCH CERTIFIED</span>
+</div>
+<p class="text-[10px] text-emerald-700">ลายมือชื่อมีโครงสร้างเวกเตอร์สอดคล้องกับบัตรประชาชนชิปการ์ดและบันทึกเปิดบัญชีเดิม</p>
+</div>
+</div>
+</section>
+<!-- Security Checkbox & Legal Consent Declaration -->
+<section class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm border border-surface-variant">
+<label class="flex items-start space-x-3 cursor-pointer select-none">
+<div class="relative flex items-center pt-0.5">
+<input checked="" class="w-5 h-5 text-primary rounded border-outline-variant focus:ring-primary focus:ring-offset-0 transition duration-150 cursor-pointer" type="checkbox"/>
+</div>
+<div class="text-body-sm text-[11.5px] leading-relaxed text-on-surface">
+          ข้าพเจ้ายอมรับว่าลายมือชื่ออิเล็กทรอนิกส์นี้ถือเป็นหลักฐานอันสมบูรณ์และมีผลผูกพันทางกฎหมายตาม <strong>พ.ร.บ. ว่าด้วยธุรกรรมทางอิเล็กทรอนิกส์ พ.ศ. 2544</strong> และฉบับแก้ไขเพิ่มเติมทุกประการ
+        </div>
+</label>
+</section>
+<!-- Action Buttons (CTAs) -->
+<div class="space-y-2 pt-2">
+<!-- Primary Action CTA Button -->
+<button class="w-full h-[52px] bg-primary text-white font-headline-md text-[15px] font-bold rounded-xl flex items-center justify-center space-x-2 shadow-lg shadow-primary/20 hover:brightness-110 active:scale-[0.98] transition-all duration-150" type="button">
+<span class="material-symbols-outlined text-xl" data-icon="lock_open">lock_open</span>
+<span>ยืนยันและส่งเอกสารลงนาม (Submit &amp; Unfreeze)</span>
+</button>
+<!-- Secondary Return to Concierge Call -->
+<button class="w-full h-11 bg-surface-container text-on-surface hover:bg-surface-variant font-label-md text-label-md rounded-xl flex items-center justify-center space-x-2 border border-surface-variant/80 active:scale-[0.98] transition-all duration-150" type="button">
+<span class="material-symbols-outlined text-base text-secondary" data-icon="videocam">videocam</span>
+<span>ย้อนกลับไปยังห้องวิดีโอคอล Concierge</span>
+</button>
+</div>
+<!-- Regulatory Compliance & Security Trust Badges -->
+<footer class="pt-4 pb-6 text-center space-y-2.5">
+<div class="flex items-center justify-center space-x-4 text-secondary text-body-sm text-[10px]">
+<div class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-xs text-primary" data-icon="policy">policy</span>
+<span>BOT &amp; DGA Standard</span>
+</div>
+<span class="text-surface-variant">•</span>
+<div class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-xs text-primary" data-icon="enhanced_encryption">enhanced_encryption</span>
+<span>PKI ISO/IEC 27001</span>
+</div>
+<span class="text-surface-variant">•</span>
+<div class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-xs text-emerald-600" data-icon="lock">lock</span>
+<span>e-Signature Validated</span>
+</div>
+</div>
+<p class="font-body-sm text-[10px] text-secondary max-w-xs mx-auto leading-tight">
+        LUMIÈRE Cyber Shield Security Network • ศูนย์ปฏิบัติการคุ้มครองธุรกรรมลูกค้าพิเศษ กรณีเร่งด่วนติดต่อ 02-839-8899
+      </p>
+</footer>
+</main>
+<!-- Shared Component: BottomNavBar (Strictly mapped from JSON with case retention & active state logic) -->
+<!-- Contextual note: Mapping to 'Profile' as unfreezing account settings falls directly under user account & credentials domain -->
+<nav aria-label="Bottom Navigation" class="bg-surface/90 backdrop-blur-md shadow-[0_-4px_20px_rgba(0,0,0,0.05)] fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter h-16 border-t border-surface-variant/40">
+<!-- Item 1: Home -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Home</span>
+</a>
+<!-- Item 2: Explore -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="explore">explore</span>
+<span class="font-label-sm text-label-sm mt-0.5">Explore</span>
+</a>
+<!-- Item 3: Cart -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="shopping_cart">shopping_cart</span>
+<span class="font-label-sm text-label-sm mt-0.5">Cart</span>
+</a>
+<!-- Item 4: Profile (ACTIVE: Exact match hierarchy for user account security flow) -->
+<a class="flex flex-col items-center justify-center text-primary font-bold py-1 active:scale-95" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-sm text-label-sm mt-0.5">Profile</span>
+</a>
+</nav>
+<!-- Inline Micro-interaction Script for Interactive Touch & Clarity Feedback -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const primaryBtn = document.querySelector('button.bg-primary');
+      if (primaryBtn) {
+        primaryBtn.addEventListener('click', () => {
+          const originalText = primaryBtn.innerHTML;
+          primaryBtn.innerHTML = `
+            <span class="material-symbols-outlined animate-spin text-xl" data-icon="progress_activity">progress_activity</span>
+            <span>กำลังเข้ารหัสลายเซ็นและส่งปลดระงับ...</span>
+          `;
+          primaryBtn.classList.add('opacity-90', 'pointer-events-none');
+          
+          setTimeout(() => {
+            primaryBtn.innerHTML = `
+              <span class="material-symbols-outlined text-xl text-white" data-icon="check_circle">check_circle</span>
+              <span>ส่งเอกสารและปลดระงับสำเร็จ</span>
+            `;
+            primaryBtn.classList.remove('bg-primary');
+            primaryBtn.classList.add('bg-emerald-600');
+          }, 1800);
+        });
+      }
+    });
+  </script>
+</body></html>

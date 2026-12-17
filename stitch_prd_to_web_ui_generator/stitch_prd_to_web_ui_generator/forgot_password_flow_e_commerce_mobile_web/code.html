@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUMIÈRE - กู้คืนรหัสผ่าน</title>
+<!-- Plus Jakarta Sans Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed-variant": "#474746",
+            "tertiary-fixed-dim": "#adc6ff",
+            "surface-variant": "#e0e2e7",
+            "surface-container-low": "#f2f4f8",
+            "on-surface-variant": "#5c403d",
+            "surface-bright": "#f7f9fe",
+            "on-secondary": "#ffffff",
+            "surface-container-high": "#e6e8ed",
+            "on-secondary-fixed": "#1c1b1b",
+            "on-tertiary-fixed-variant": "#004395",
+            "on-tertiary-container": "#fefcff",
+            "on-secondary-container": "#636262",
+            "primary-fixed": "#ffdad6",
+            "on-error-container": "#93000a",
+            "primary-fixed-dim": "#ffb4ac",
+            "secondary-container": "#e2dfde",
+            "on-surface": "#191c1f",
+            "surface-container": "#eceef2",
+            "surface-container-lowest": "#ffffff",
+            "inverse-surface": "#2d3134",
+            "on-tertiary": "#ffffff",
+            "secondary-fixed-dim": "#c8c6c5",
+            "error": "#ba1a1a",
+            "primary": "#b90c18",
+            "error-container": "#ffdad6",
+            "surface-tint": "#bd111b",
+            "surface-container-highest": "#e0e2e7",
+            "surface": "#f7f9fe",
+            "inverse-primary": "#ffb4ac",
+            "on-error": "#ffffff",
+            "on-background": "#191c1f",
+            "primary-container": "#dd2e2e",
+            "on-primary-fixed-variant": "#93000e",
+            "secondary": "#5f5e5e",
+            "inverse-on-surface": "#eff1f5",
+            "secondary-fixed": "#e5e2e1",
+            "tertiary": "#0058be",
+            "on-primary-fixed": "#410003",
+            "on-primary": "#ffffff",
+            "background": "#f7f9fe",
+            "tertiary-container": "#2170e4",
+            "on-tertiary-fixed": "#001a42",
+            "tertiary-fixed": "#d8e2ff",
+            "on-primary-container": "#fffbff",
+            "surface-dim": "#d8dade",
+            "outline": "#906f6c",
+            "outline-variant": "#e5bdb9"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter-sm": "0.75rem",
+            "space-xs": "0.25rem",
+            "gutter": "1rem",
+            "space-md": "0.75rem",
+            "space-2xl": "2rem",
+            "margin-lg": "2rem",
+            "space-xl": "1.5rem",
+            "margin-md": "1.5rem",
+            "margin": "1rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-lg-mobile": ["Plus Jakarta Sans", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-xl-mobile": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-md": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "sans-serif"]
+          },
+          "fontSize": {
+            "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "700" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.005em", "fontWeight": "400" }],
+            "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-xl-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.025em", "fontWeight": "800" }],
+            "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "800" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    /* Safe space for mobile layout */
+    body {
+      -webkit-font-smoothing: antialiased;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex justify-center selection:bg-primary-fixed selection:text-primary">
+<!-- Mobile Viewport Frame (390px max-width centered) -->
+<main class="w-full max-w-[390px] min-h-screen bg-surface flex flex-col relative pb-28 shadow-xl">
+<!-- Top App Bar (Task Flow Header: Back Button + Title + Help Action) -->
+<header class="sticky top-0 z-40 bg-surface/90 backdrop-blur-md px-margin h-14 flex items-center justify-between shadow-sm border-b border-surface-variant/40">
+<button aria-label="ย้อนกลับ" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container active:scale-95 transition-all text-on-surface" type="button">
+<span class="material-symbols-outlined text-[22px]">arrow_back</span>
+</button>
+<div class="flex flex-col items-center">
+<span class="font-headline-md text-headline-md font-bold tracking-tight text-on-surface">กู้คืนรหัสผ่าน</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">RESET PASSWORD</span>
+</div>
+<button aria-label="ศูนย์ช่วยเหลือ" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container active:scale-95 transition-all text-on-surface" type="button">
+<span class="material-symbols-outlined text-[22px]">support_agent</span>
+</button>
+</header>
+<!-- Main Content Flow -->
+<div class="px-margin pt-space-lg flex-1 flex flex-col gap-space-lg">
+<!-- Step 1: Step Indicator / Progress Tracker -->
+<section aria-label="ขั้นตอนการกู้คืน" class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm border border-surface-variant/30">
+<div class="flex items-center justify-between relative">
+<!-- Connecting Line -->
+<div class="absolute left-6 right-6 top-4 h-[2px] bg-surface-container-high -z-0">
+<div class="w-1/3 h-full bg-primary-container transition-all duration-300"></div>
+</div>
+<!-- Step 1 (Active) -->
+<div class="flex flex-col items-center gap-1 z-10">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-md text-label-md font-bold shadow-md shadow-primary/20 ring-4 ring-primary-fixed/50">
+              1
+            </div>
+<span class="font-label-sm text-label-sm text-primary font-bold">ระบุบัญชี</span>
+</div>
+<!-- Step 2 (Upcoming) -->
+<div class="flex flex-col items-center gap-1 z-10">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-secondary flex items-center justify-center font-label-md text-label-md font-semibold border border-surface-variant">
+              2
+            </div>
+<span class="font-label-sm text-label-sm text-secondary">ยืนยัน OTP</span>
+</div>
+<!-- Step 3 (Upcoming) -->
+<div class="flex flex-col items-center gap-1 z-10">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-secondary flex items-center justify-center font-label-md text-label-md font-semibold border border-surface-variant">
+              3
+            </div>
+<span class="font-label-sm text-label-sm text-secondary">ตั้งรหัสใหม่</span>
+</div>
+</div>
+</section>
+<!-- Step 2: Hero Visual & Reassuring Intro Card -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg border border-surface-variant/40 shadow-sm relative overflow-hidden">
+<div class="absolute -top-10 -right-10 w-32 h-32 bg-primary-fixed/30 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center text-primary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">lock_reset</span>
+</div>
+<div class="flex-1">
+<div class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm mb-1.5 border border-surface-variant/60">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+              ความปลอดภัยของบัญชี
+            </div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-on-surface tracking-tight mb-1">
+              ลืมรหัสผ่านใช่หรือไม่?
+            </h1>
+<p class="font-body-sm text-body-sm text-secondary leading-relaxed">
+              ไม่ต้องกังวล ระบุเบอร์โทรศัพท์หรืออีเมลที่ผูกกับบัญชี LUMIÈRE ของคุณเพื่อรับรหัส OTP สำหรับตั้งรหัสผ่านใหม่
+            </p>
+</div>
+</div>
+</section>
+<!-- Step 3: Account Recovery Method Selector (Interactive Radio Cards) -->
+<section aria-label="เลือกวิธีรับรหัสยืนยัน" class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md font-bold text-on-surface">เลือกช่องทางรับรหัสยืนยัน (OTP)</label>
+<span class="font-label-sm text-label-sm text-secondary">เลือกได้ 1 ช่องทาง</span>
+</div>
+<div class="grid grid-cols-1 gap-2.5">
+<!-- Option A: SMS OTP (Selected Default) -->
+<label class="relative flex items-center justify-between p-3.5 rounded-xl border-2 border-primary bg-primary-fixed/10 cursor-pointer shadow-sm transition-all hover:bg-primary-fixed/20">
+<input checked="" class="hidden" id="method-sms" name="recovery_method" type="radio" value="sms"/>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center shadow-xs border border-surface-variant/50">
+<span class="material-symbols-outlined text-[22px]">smartphone</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">เบอร์โทรศัพท์มือถือ</span>
+<span class="font-label-sm text-label-sm bg-primary text-on-primary px-2 py-0.5 rounded-full font-bold">รวดเร็วที่สุด</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">รับทางข้อความ SMS • 089-xxx-0199</span>
+</div>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-primary flex items-center justify-center bg-primary text-on-primary">
+<span class="material-symbols-outlined text-[14px] font-bold">check</span>
+</div>
+</label>
+<!-- Option B: Email OTP -->
+<label class="relative flex items-center justify-between p-3.5 rounded-xl border border-surface-variant/60 bg-surface-container-lowest cursor-pointer transition-all hover:border-secondary hover:bg-surface-container-low">
+<input class="hidden" id="method-email" name="recovery_method" type="radio" value="email"/>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container text-secondary flex items-center justify-center border border-surface-variant/50">
+<span class="material-symbols-outlined text-[22px]">mail</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">อีเมลที่ลงทะเบียน</span>
+<span class="font-label-sm text-label-sm bg-surface-container text-secondary px-2 py-0.5 rounded-full border border-surface-variant">สำรอง</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">kawin.k••••@email.com</span>
+</div>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-surface-variant flex items-center justify-center bg-surface">
+<!-- radio circle unselected -->
+</div>
+</label>
+</div>
+</section>
+<!-- Step 4: Floating Label Input Field Section -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md border border-surface-variant/40 shadow-sm flex flex-col gap-space-sm">
+<label class="font-label-md text-label-md font-bold text-on-surface flex items-center gap-1.5" for="recovery_input">
+<span>หมายเลขโทรศัพท์มือถือ หรือ อีเมล</span>
+<span class="text-primary">*</span>
+</label>
+<div class="relative flex items-center">
+<div class="absolute left-3.5 text-secondary flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-[20px]" id="input-icon">smartphone</span>
+</div>
+<input class="w-full h-12 pl-11 pr-10 rounded-xl bg-surface-container-low border border-surface-variant/50 text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:border-on-surface focus:ring-1 focus:ring-on-surface transition-all outline-none" id="recovery_input" placeholder="08X-XXX-XXXX หรือ your@email.com" type="text" value="089-555-0199"/>
+<button aria-label="ล้างข้อความ" class="absolute right-3 text-secondary hover:text-on-surface p-1 rounded-full active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[18px]">cancel</span>
+</button>
+</div>
+<div class="flex items-start gap-1.5 text-secondary pt-0.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary shrink-0 mt-0.5">info</span>
+<p class="font-body-sm text-body-sm leading-tight text-secondary">
+            เราจะส่งรหัสผ่านชั่วคราวแบบใช้ครั้งเดียว (OTP 6 หลัก) ไปยังช่องทางที่คุณเลือกเพื่อความปลอดภัยสูงสุด
+          </p>
+</div>
+</section>
+<!-- Step 5: OTP Preview / Micro-verification Teaser -->
+<section class="bg-surface-container-low rounded-xl p-space-md border border-surface-variant/30 flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary">mark_email_unread</span>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wide text-on-surface">พรีวิวขั้นตอน OTP ยืนยัน 6 หลัก</span>
+</div>
+<span class="font-label-sm text-label-sm font-bold text-primary bg-primary-fixed/40 px-2 py-0.5 rounded-full">
+            รอการกดรับรหัส
+          </span>
+</div>
+<!-- Simulated 6-box OTP entry (inactive mock) -->
+<div class="flex justify-between items-center gap-1.5 py-1">
+<div class="w-11 h-12 rounded-lg bg-surface-container-lowest border border-surface-variant flex items-center justify-center font-headline-md text-headline-md text-on-surface font-bold shadow-xs">4</div>
+<div class="w-11 h-12 rounded-lg bg-surface-container-lowest border border-surface-variant flex items-center justify-center font-headline-md text-headline-md text-on-surface font-bold shadow-xs">8</div>
+<div class="w-11 h-12 rounded-lg bg-surface-container-lowest border border-surface-variant flex items-center justify-center font-headline-md text-headline-md text-on-surface font-bold shadow-xs">2</div>
+<div class="w-11 h-12 rounded-lg bg-surface-container-lowest border border-surface-variant/60 border-dashed flex items-center justify-center text-secondary">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+<div class="w-11 h-12 rounded-lg bg-surface-container-lowest border border-surface-variant/60 border-dashed flex items-center justify-center text-secondary">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+<div class="w-11 h-12 rounded-lg bg-surface-container-lowest border border-surface-variant/60 border-dashed flex items-center justify-center text-secondary">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+</div>
+<div class="flex items-center justify-between text-secondary pt-1">
+<span class="font-body-sm text-body-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">timer</span>
+            ขอรหัสใหม่ได้ใน <strong class="text-on-surface font-semibold">00:48</strong> นาที
+          </span>
+<button class="font-label-sm text-label-sm text-primary font-bold hover:underline opacity-80 cursor-pointer" type="button">
+            ส่งซ้ำ (Resend)
+          </button>
+</div>
+</section>
+<!-- Step 6: Primary Call To Action & Links -->
+<section class="flex flex-col gap-3 pt-space-xs">
+<!-- Prominent Primary Coral Action Button -->
+<button class="w-full min-h-[50px] bg-primary text-on-primary rounded-xl font-headline-md text-headline-md font-bold flex items-center justify-center gap-2 shadow-md shadow-primary/25 active:scale-[0.98] transition-transform duration-100 ease-out hover:opacity-95" type="button">
+<span>รับรหัส OTP เพื่อยืนยันตัวตน</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+<!-- Secondary Navigation Options -->
+<div class="flex flex-col items-center gap-2 pt-1 text-center">
+<a class="font-body-md text-body-md text-on-surface font-medium hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span>จำรหัสผ่านได้แล้ว?</span>
+<span class="text-primary font-bold underline underline-offset-4">เข้าสู่ระบบ</span>
+</a>
+<a class="font-body-sm text-body-sm text-secondary hover:text-on-surface transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[16px]">headset_mic</span>
+<span>ติดต่อศูนย์บริการลูกค้า LUMIÈRE Concierge 24/7</span>
+</a>
+</div>
+</section>
+<!-- Step 7: Security & Trust Badges -->
+<section class="mt-auto pt-space-md">
+<div class="rounded-xl p-3 bg-surface-container/60 border border-surface-variant/40 flex items-center justify-center gap-2 text-center">
+<span class="material-symbols-outlined text-[18px] text-tertiary" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<p class="font-label-sm text-label-sm text-secondary tracking-normal">
+            256-bit SSL Encryption • ระบบความปลอดภัยมาตรฐานสากล LUMIÈRE Shield
+          </p>
+</div>
+</section>
+</div>
+<!-- Bottom Navigation Bar (Matching established Shared Components JSON) -->
+<!-- Destination count: 4, Labels: Home, Explore, Cart, Profile. Active tab context: Profile (Account & Security settings flow) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter h-16 bg-surface/90 backdrop-blur-md shadow-[0_-4px_20px_rgba(0,0,0,0.05)] border-t border-surface-variant/40 max-w-[390px] mx-auto right-0">
+<!-- Home -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined text-[22px]">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<!-- Explore -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined text-[22px]">explore</span>
+<span class="font-label-sm text-label-sm">Explore</span>
+</a>
+<!-- Cart -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined text-[22px]">shopping_cart</span>
+<span class="font-label-sm text-label-sm">Cart</span>
+</a>
+<!-- Profile (Active context: Account security & password recovery) -->
+<a class="flex flex-col items-center justify-center text-primary font-bold py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</a>
+</nav>
+</main>
+<!-- Interactive script for radio toggle feedback -->
+<script>
+    const smsRadio = document.getElementById('method-sms');
+    const emailRadio = document.getElementById('method-email');
+    const recoveryInput = document.getElementById('recovery_input');
+    const inputIcon = document.getElementById('input-icon');
+
+    if (smsRadio && emailRadio && recoveryInput) {
+      smsRadio.addEventListener('change', () => {
+        if (smsRadio.checked) {
+          recoveryInput.value = '089-555-0199';
+          inputIcon.textContent = 'smartphone';
+        }
+      });
+      emailRadio.addEventListener('change', () => {
+        if (emailRadio.checked) {
+          recoveryInput.value = 'kawin.k@email.com';
+          inputIcon.textContent = 'mail';
+        }
+      });
+    }
+  </script>
+</body></html>

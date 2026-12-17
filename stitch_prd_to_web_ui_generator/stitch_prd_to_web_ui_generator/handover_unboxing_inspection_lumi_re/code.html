@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+
+<html lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUMIÈRE — Handover &amp; Unboxing Inspection Protocol</title>
+<!-- Google Fonts: Plus Jakarta Sans for precision luxury typography -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+Thai:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary": "#ffffff",
+            "on-surface-variant": "#5c403d",
+            "on-tertiary-container": "#fefcff",
+            "inverse-primary": "#ffb4ac",
+            "surface-bright": "#f7f9fe",
+            "on-primary-container": "#fffbff",
+            "on-tertiary-fixed": "#001a42",
+            "surface-container": "#eceef2",
+            "surface-container-high": "#e6e8ed",
+            "surface-container-highest": "#e0e2e7",
+            "secondary": "#5f5e5e",
+            "primary-fixed-dim": "#ffb4ac",
+            "on-error": "#ffffff",
+            "error": "#ba1a1a",
+            "surface-container-low": "#f2f4f8",
+            "secondary-fixed-dim": "#c8c6c5",
+            "on-tertiary-fixed-variant": "#004395",
+            "primary-container": "#dd2e2e",
+            "on-primary-fixed": "#410003",
+            "tertiary": "#0058be",
+            "on-surface": "#191c1f",
+            "surface-tint": "#bd111b",
+            "background": "#f7f9fe",
+            "on-secondary-container": "#636262",
+            "on-secondary-fixed-variant": "#474746",
+            "on-error-container": "#93000a",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-container": "#2170e4",
+            "secondary-container": "#e2dfde",
+            "on-primary-fixed-variant": "#93000e",
+            "surface-variant": "#e0e2e7",
+            "primary-fixed": "#ffdad6",
+            "primary": "#b90c18",
+            "inverse-on-surface": "#eff1f5",
+            "outline-variant": "#e5bdb9",
+            "on-tertiary": "#ffffff",
+            "on-primary": "#ffffff",
+            "surface": "#f7f9fe",
+            "on-secondary-fixed": "#1c1b1b",
+            "inverse-surface": "#2d3134",
+            "outline": "#906f6c",
+            "tertiary-fixed-dim": "#adc6ff",
+            "surface-dim": "#d8dade",
+            "on-background": "#191c1f",
+            "tertiary-fixed": "#d8e2ff",
+            "error-container": "#ffdad6",
+            "secondary-fixed": "#e5e2e1"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin-md": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "margin-lg": "2rem",
+            "gutter": "1rem",
+            "space-2xl": "2rem",
+            "gutter-sm": "0.75rem",
+            "space-md": "0.75rem",
+            "space-xl": "1.5rem",
+            "margin": "1rem",
+            "space-lg": "1rem"
+          },
+          "fontFamily": {
+            "body-sm": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-lg-mobile": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-xl-mobile": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-md": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "label-sm": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"]
+          },
+          "fontSize": {
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.005em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "headline-xl-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.025em", "fontWeight": "800" }],
+            "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "700" }],
+            "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" }]
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    body {
+      background-color: #f7f9fe;
+      color: #191c1f;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface min-h-screen pb-36">
+<!-- TOP APP BAR (Shared Components Token Implementation) -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-margin h-14 bg-surface/90 backdrop-blur-md shadow-sm">
+<div class="flex items-center gap-space-sm">
+<button aria-label="ย้อนกลับ" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<div>
+<h1 class="font-headline-md text-headline-md font-bold text-on-surface tracking-tight leading-none">LUMIÈRE</h1>
+<p class="font-label-sm text-label-sm text-secondary font-medium">VIP Handover Protocol</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container border border-surface-variant/40">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold tracking-wide">SEC-42 LIVE</span>
+</div>
+<button aria-label="โทรฉุกเฉินความปลอดภัย" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="shield">shield</span>
+</button>
+</div>
+</header>
+<!-- MAIN WRAPPER: Fluid Grid for Touch Ergonomics (max 1280px) -->
+<main class="max-w-[1280px] mx-auto pt-16 px-margin md:px-margin-md lg:px-margin-lg space-y-space-lg">
+<!-- SECURITY PROTOCOL BANNER -->
+<section class="mt-2 bg-gradient-to-r from-surface-container-lowest to-surface-container-low rounded-xl p-space-md md:p-space-lg border border-surface-variant/40 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[28px]" data-icon="verified_user">verified_user</span>
+</div>
+<div>
+<div class="flex items-center gap-2 flex-wrap">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-2.5 py-0.5 rounded-full font-bold">VIP ELITE TIER</span>
+<span class="text-secondary font-body-sm text-body-sm">คำสั่งซื้อ #LMR-8899VIP</span>
+</div>
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface mt-0.5">การส่งมอบและตรวจรับสินค้าต่อหน้า (In-Person Handover)</h2>
+<p class="font-body-sm text-body-sm text-secondary">
+            ผู้รับ: <strong class="text-on-surface">คุณ นรินทร์ วัฒนพาณิชย์</strong> • จุดรับ: เพนต์เฮาส์ ดูเพล็กซ์ ชั้น 42
+          </p>
+</div>
+</div>
+<div class="w-full sm:w-auto flex sm:flex-col items-center sm:items-end justify-between border-t sm:border-t-0 border-surface-variant/40 pt-2 sm:pt-0">
+<span class="font-label-sm text-label-sm text-secondary">มูลค่าความคุ้มครองรวม</span>
+<span class="font-headline-md text-headline-md font-extrabold text-primary">฿1,424,500</span>
+</div>
+</section>
+<!-- STEPPER: 4-STAGE DEDICATED HANDOVER PROTOCOL -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md md:p-space-lg border border-surface-variant/40 shadow-sm">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-body-lg" data-icon="timeline">timeline</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">ขั้นตอนการส่งมอบสินค้าความปลอดภัยสูง</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold">ขั้นตอนที่ 3 จาก 4</span>
+</div>
+<!-- Step Items Grid -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-sm md:gap-space-md">
+<!-- Step 1: Done -->
+<div class="flex flex-col p-space-sm bg-surface-container-low rounded-lg border border-surface-variant/40">
+<div class="flex items-center justify-between">
+<span class="w-6 h-6 rounded-full bg-emerald-500 text-white flex items-center justify-center font-label-sm text-label-sm font-bold">✓</span>
+<span class="font-label-sm text-label-sm text-emerald-600 font-semibold">สำเร็จแล้ว</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-on-surface mt-1.5">1. ยืนยันตัวตน OTP</span>
+<span class="font-body-sm text-body-sm text-secondary">รหัส 849207 สมบูรณ์</span>
+</div>
+<!-- Step 2: Done -->
+<div class="flex flex-col p-space-sm bg-surface-container-low rounded-lg border border-surface-variant/40">
+<div class="flex items-center justify-between">
+<span class="w-6 h-6 rounded-full bg-emerald-500 text-white flex items-center justify-center font-label-sm text-label-sm font-bold">✓</span>
+<span class="font-label-sm text-label-sm text-emerald-600 font-semibold">สำเร็จแล้ว</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-on-surface mt-1.5">2. ปลดซีลกล่องนิรภัย</span>
+<span class="font-body-sm text-body-sm text-secondary">ซีลไทเทเนียม #SEC-9981</span>
+</div>
+<!-- Step 3: Active Inspection -->
+<div class="flex flex-col p-space-sm bg-primary/5 rounded-lg border-2 border-primary shadow-sm relative">
+<div class="flex items-center justify-between">
+<span class="w-6 h-6 rounded-full bg-primary text-white flex items-center justify-center font-label-sm text-label-sm font-bold animate-pulse">3</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">กำลังดำเนินการ</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-on-surface mt-1.5">3. ตรวจสอบสภาพสินค้า</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Unboxing &amp; Inspection</span>
+</div>
+<!-- Step 4: Upcoming -->
+<div class="flex flex-col p-space-sm bg-surface-container rounded-lg border border-surface-variant/40 opacity-70">
+<div class="flex items-center justify-between">
+<span class="w-6 h-6 rounded-full bg-secondary text-white flex items-center justify-center font-label-sm text-label-sm font-bold">4</span>
+<span class="font-label-sm text-label-sm text-secondary font-medium">ขั้นตอนถัดไป</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-on-surface mt-1.5">4. เซ็นรับมอบดิจิทัล</span>
+<span class="font-body-sm text-body-sm text-secondary">Digital Handover Sign</span>
+</div>
+</div>
+</section>
+<!-- ESCORT CONCIERGE IDENTITY BADGE -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md md:p-space-lg border border-surface-variant/40 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="relative">
+<img alt="เจ้าหน้าที่ส่งมอบ" class="w-14 h-14 rounded-full object-cover border-2 border-surface-container-highest shadow-sm" data-alt="A portrait of a male private concierge officer wearing a tailored charcoal black luxury blazer with gold lapel pins and pristine white gloves, positioned in a high-end luxury marble lounge penthouse with warm ambient lighting. The atmosphere exudes elite corporate security, utmost professionalism, and neo-minimalist elegance with deep tones and crisp highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsq7KPZ8THGYINHysS8TAW_ubtWWBLweSiShJATMKuM_AAiCJuw7S1Bs3uSyhVCNwJDZIAx-xKEkAtsTvAo4U2T2eG0WGK_YmpMKQl445Q9Hi1M8xRb0EC9v6wg3KWstKDv6ULB5pZJPY6YFo1wLtOSFMv_hdz5MiysV6oJZl4LP9qXvJ-Xp-vJqslENd6gZFzUccUyBNvVsPlrsVzBnVPaEQtHdgjejl7ZLUU21w"/>
+<span class="absolute bottom-0 right-0 w-4 h-4 bg-emerald-500 border-2 border-surface-container-lowest rounded-full"></span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h3 class="font-headline-md text-headline-md font-bold text-on-surface">คุณ ภัทรดนัย ว.</h3>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-secondary font-label-sm text-label-sm font-semibold">ID: ESC-041</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">Senior Private Concierge Lead &amp; Armored Escort Officer</p>
+<div class="flex items-center gap-3 mt-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-emerald-600" data-icon="lock">lock</span>
+              Lloyd’s Specie Certified Carrier
+            </span>
+<span>•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-primary" data-icon="pin_drop">pin_drop</span>
+              ให้บริการ ณ เพนต์เฮาส์ ชั้น 42
+            </span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-sm w-full md:w-auto">
+<div class="px-3 py-2 bg-surface-container-low rounded-lg text-right flex-1 md:flex-initial border border-surface-variant/40">
+<span class="block font-label-sm text-label-sm text-secondary">กล้อง Body-Cam เจ้าหน้าที่</span>
+<span class="font-label-md text-label-md font-bold text-emerald-600 flex items-center gap-1 justify-end">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+            REC • 1080p Encrypted
+          </span>
+</div>
+</div>
+</section>
+<!-- UNBOXING INSPECTION CHECKLIST (BENTO STYLE DUAL GRID) -->
+<div class="space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-headline-md" data-icon="fact_check">fact_check</span>
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface">รายการตรวจสอบสภาพสินค้าต่อหน้า (Physical Checklist)</h2>
+</div>
+<span class="font-label-sm text-label-sm text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full font-bold">
+          ตรวจสอบผ่าน 7/7 รายการ (100%)
+        </span>
+</div>
+<!-- ITEM 1: HIGH JEWELRY WATCH -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md md:p-space-lg border border-surface-variant/40 shadow-sm transition-all hover:shadow-md">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Product Visual -->
+<div class="lg:col-span-4 flex flex-col">
+<div class="relative bg-surface-container-low rounded-xl overflow-hidden aspect-square border border-surface-variant/40 flex items-center justify-center">
+<img alt="Vanguard Skeleton Rose Gold 18K" class="w-full h-full object-cover" data-alt="A macro studio photograph of an ultra-luxury skeleton dial wristwatch crafted with 18-karat rose gold, displaying intricate gears and tourbillon mechanics under a flawless sapphire crystal. The watch rests on a dark matte velvet cushion with warm rim lighting highlighting the pristine rose gold beveled edges and luminous hour markers. High-fashion luxury horology aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdJsrQJKco6IrSnOrivgoqCBfNNaEE28ZrmeVARdZligHlEhs4yzeDf9IM34GoA39WvAoHT2zejtFJLFrVOMd04yYvo9hCSfMnHcEnfiC0MrUpuMp--xihmpBd-kLaNYUcfKN5yR78R0V4mTMTZt5Eowyk_zD-Out1qBDlcuXPNTroDxSj9WdRPxVJfYNx8SZ1GFDLEzn-pSLpBQw3jkSosCJ2zAhg2f3xOlMKxbo"/>
+<span class="absolute top-3 left-3 bg-primary text-on-primary font-label-sm text-label-sm px-2.5 py-1 rounded-full font-bold">
+                ชิ้นที่ 1
+              </span>
+<span class="absolute bottom-3 right-3 bg-surface/90 backdrop-blur-md text-on-surface font-label-sm text-label-sm px-2 py-0.5 rounded-full border border-surface-variant/40 font-semibold">
+                Serial: #08/25
+              </span>
+</div>
+<div class="mt-space-sm flex items-center justify-between">
+<div>
+<h4 class="font-headline-md text-headline-md font-bold text-on-surface">Vanguard Skeleton Rose Gold 18K</h4>
+<p class="font-body-sm text-body-sm text-secondary">Ref. VG-889 • Limited Edition 25 เรือนทั่วโลก</p>
+</div>
+<p class="font-headline-md text-headline-md font-extrabold text-on-surface">฿1,350,000</p>
+</div>
+</div>
+<!-- Physical Inspection Protocol Checkpoints -->
+<div class="lg:col-span-8 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-variant/40 mb-space-sm">
+<span class="font-label-md text-label-md font-bold text-on-surface">ผลการตรวจสภาพร่วมกับลูกค้า (Joint Inspection Log)</span>
+<span class="font-label-sm text-label-sm font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md">
+                  สถานะ: ตรวจสอบแล้ว สมบูรณ์แบบ (Verified Perfect)
+                </span>
+</div>
+<!-- Interactive Check items (Checked state by default for handover) -->
+<div class="space-y-2.5">
+<div class="flex items-start gap-3 p-2.5 rounded-lg bg-surface-container-low/60 border border-surface-variant/30">
+<div class="w-5 h-5 rounded-full bg-emerald-600 text-white flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px] font-bold" data-icon="check">check</span>
+</div>
+<div class="flex-1">
+<p class="font-label-md text-label-md font-bold text-on-surface">หมายเลข Serial Number บนตัวเรือนตรงกับบัตรรับประกันสากล (#08/25)</p>
+<p class="font-body-sm text-body-sm text-secondary">ตรวจเทียบสลักหลังฝาเคสไทเทเนียมและบัตรการันตี NFC Card ครบถ้วน</p>
+</div>
+<span class="font-label-sm text-label-sm text-emerald-600 font-semibold self-center">ผ่าน 100%</span>
+</div>
+<div class="flex items-start gap-3 p-2.5 rounded-lg bg-surface-container-low/60 border border-surface-variant/30">
+<div class="w-5 h-5 rounded-full bg-emerald-600 text-white flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px] font-bold" data-icon="check">check</span>
+</div>
+<div class="flex-1">
+<p class="font-label-md text-label-md font-bold text-on-surface">สภาพตัวเรือน Rose Gold 18K และกระจกแซฟไฟร์ไร้รอยขีดข่วน 100%</p>
+<p class="font-body-sm text-body-sm text-secondary">ส่องตรวจด้วยกล้องขยาย Loupe 10x ต่อหน้าลูกค้า ไร้ตำหนิและรอยขนแมว</p>
+</div>
+<span class="font-label-sm text-label-sm text-emerald-600 font-semibold self-center">ผ่าน 100%</span>
+</div>
+<div class="flex items-start gap-3 p-2.5 rounded-lg bg-surface-container-low/60 border border-surface-variant/30">
+<div class="w-5 h-5 rounded-full bg-emerald-600 text-white flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px] font-bold" data-icon="check">check</span>
+</div>
+<div class="flex-1">
+<p class="font-label-md text-label-md font-bold text-on-surface">กลไกอัตโนมัติทำงานปกติ กำลังลานสำรองและเข็มเดินราบรื่น</p>
+<p class="font-body-sm text-body-sm text-secondary">ทดสอบระบบขึ้นลานด้วยมือและปรับตั้งเวลาต่อหน้าลูกค้าได้อย่างสมบูรณ์แบบ</p>
+</div>
+<span class="font-label-sm text-label-sm text-emerald-600 font-semibold self-center">ผ่าน 100%</span>
+</div>
+<div class="flex items-start gap-3 p-2.5 rounded-lg bg-surface-container-low/60 border border-surface-variant/30">
+<div class="w-5 h-5 rounded-full bg-emerald-600 text-white flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px] font-bold" data-icon="check">check</span>
+</div>
+<div class="flex-1">
+<p class="font-label-md text-label-md font-bold text-on-surface">อุปกรณ์ครบชุด (กล่องไม้แท้, บัตร COSC Certificate, การ์ดประกันสากล 5 ปี)</p>
+<p class="font-body-sm text-body-sm text-secondary">รวมคู่มือเอกสารประทับตรา LUMIÈRE Flagship Geneva</p>
+</div>
+<span class="font-label-sm text-label-sm text-emerald-600 font-semibold self-center">ผ่าน 100%</span>
+</div>
+</div>
+</div>
+<!-- Certified Seal Tag -->
+<div class="mt-space-md p-2.5 rounded-lg bg-surface-container flex items-center justify-between text-on-surface font-label-sm text-label-sm">
+<span class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-emerald-600 text-[18px]" data-icon="workspace_premium">workspace_premium</span>
+                รับรองสภาพโดย: คุณ ภัทรดนัย ว. (Escort Lead) &amp; คุณ นรินทร์ ว. (VIP Client)
+              </span>
+<span class="font-bold text-on-surface">เวลาตรวจสอบ: 14:35 น.</span>
+</div>
+</div>
+</div>
+</article>
+<!-- DUAL SUB-GRID: ITEM 2 (PARFUM) & COMPLIMENTARY LEATHER BOX -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- ITEM 2: HAUTE PARFUM -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md border border-surface-variant/40 shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-start gap-space-md mb-space-md">
+<div class="w-24 h-24 rounded-lg bg-surface-container-low overflow-hidden flex-shrink-0 border border-surface-variant/40">
+<img alt="Santal Impérial Extrait de Parfum" class="w-full h-full object-cover" data-alt="A minimalist high-end fragrance flacon made of heavy faceted smoked crystal glass with an 18-karat gold engraved cap. The personalized engraving 'N.W.' is finely visible on the gold shoulder plate. Clean studio shot against a white and light-gray gradient background with soft reflections and sharp crimson accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6gpYqpZmm-pltD1usZOoSB9alLMq90EYEWIgZdsdAAdA2jkh6DV3Cgr2fhGDCTmK59EuSfS8HF5lbx8q1I2JlK7UW3bsVKX3fwHp5CHPA0PgVd6jE4g_Nwq57q5-FxRL3S3KqwmXVgmj2h97SjWFUph_zFKRLWXKka1-NHIfF0S7NGBxwdlK6NPIT2oIic3lKVAfNTz6MNNPNnMUAv8aSyrVxtUDsYMKyBo9IWo4"/>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="bg-surface-container text-on-surface font-label-sm text-label-sm px-2 py-0.5 rounded-full font-bold">
+                    ชิ้นที่ 2
+                  </span>
+<span class="font-headline-md text-headline-md font-extrabold text-on-surface">฿74,500</span>
+</div>
+<h4 class="font-headline-md text-headline-md font-bold text-on-surface mt-1">Santal Impérial Extrait 100ml</h4>
+<p class="font-body-sm text-body-sm text-secondary">Private Reserve • Serial #LMR-77</p>
+<span class="inline-block mt-1 font-label-sm text-label-sm text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">
+                  สถานะ: สมบูรณ์แบบ (Verified Perfect)
+                </span>
+</div>
+</div>
+<!-- Checks for Item 2 -->
+<div class="space-y-2">
+<div class="flex items-start gap-2.5 p-2 rounded-lg bg-surface-container-low/60 border border-surface-variant/30">
+<div class="w-4 h-4 rounded-full bg-emerald-600 text-white flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[13px] font-bold" data-icon="check">check</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+<strong>งานสลักชื่อพิเศษ 'N.W.'</strong> ประณีต สลักเลเซอร์คมชัดตรงตามคำสั่งซื้อ VIP
+                </p>
+</div>
+<div class="flex items-start gap-2.5 p-2 rounded-lg bg-surface-container-low/60 border border-surface-variant/30">
+<div class="w-4 h-4 rounded-full bg-emerald-600 text-white flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[13px] font-bold" data-icon="check">check</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+<strong>ขวดแก้วคริสตัลและหัวสเปรย์ทองคำ</strong> ไร้รอยตำหนิ ซีลฝาปิดแม่เหล็กแน่นหนา
+                </p>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-2 border-t border-surface-variant/40 flex items-center justify-between text-secondary font-label-sm text-label-sm">
+<span>ตรวจรับแล้ว ณ จุดส่งมอบ</span>
+<span class="font-semibold text-on-surface">14:37 น.</span>
+</div>
+</article>
+<!-- COMPLIMENTARY GIFT: VIP HANDCRAFTED LEATHER BOX -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md border border-surface-variant/40 shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-start gap-space-md mb-space-md">
+<div class="w-24 h-24 rounded-lg bg-surface-container-low overflow-hidden flex-shrink-0 border border-surface-variant/40">
+<img alt="VIP Handcrafted Leather Watch Box" class="w-full h-full object-cover" data-alt="A luxurious bespoke full-grain calfskin leather watch collector box with pristine hand-stitched borders and a debossed gold LUMIERE emblem. The interior reveals soft alcantara lining in deep crimson tone. High craftsmanship details, crisp luxury presentation in modern light setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-DIkcqjBbPgMyXIP9R52ygiOCYFEObINqzQUS9BWm7GRZv6hI3AloZ6rEID1aNJY0YKUseDW4HIT1Jyzj3AkOlHTCf7mauQXZDtJIr_2T6dTpb1KEyFQbr-sIdIcXG_hACSQA-5I4kuNuan3iwozdnADnpZREiFPgsVuV8ElRSBTCzY8jDeUg8C7G5KaGx0DLYwA90vDDtMH1fuIXz8UCuYd1xc05H5Wta9prsnE"/>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="bg-primary/10 text-primary font-label-sm text-label-sm px-2 py-0.5 rounded-full font-bold">
+                    ของสมนาคุณ VIP
+                  </span>
+<span class="font-label-md text-label-md font-bold text-emerald-600">Complimentary Gift</span>
+</div>
+<h4 class="font-headline-md text-headline-md font-bold text-on-surface mt-1">Bespoke Leather Watch Case</h4>
+<p class="font-body-sm text-body-sm text-secondary">Italian Calfskin • หนังแท้เย็บมือพิเศษ</p>
+<span class="inline-block mt-1 font-label-sm text-label-sm text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">
+                  สถานะ: สมบูรณ์แบบ (Verified Perfect)
+                </span>
+</div>
+</div>
+<!-- Checks for Gift -->
+<div class="space-y-2">
+<div class="flex items-start gap-2.5 p-2 rounded-lg bg-surface-container-low/60 border border-surface-variant/30">
+<div class="w-4 h-4 rounded-full bg-emerald-600 text-white flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[13px] font-bold" data-icon="check">check</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+<strong>สภาพหนังแท้เย็บมือสมบูรณ์</strong> ปราศจากรอยขีดข่วนพร้อมตราประทับ LUMIÈRE
+                </p>
+</div>
+<div class="flex items-start gap-2.5 p-2 rounded-lg bg-surface-container-low/60 border border-surface-variant/30">
+<div class="w-4 h-4 rounded-full bg-emerald-600 text-white flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[13px] font-bold" data-icon="check">check</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+<strong>หมอนรองนาฬิกากำมะหยี่ Alcantara</strong> ภายในครบชุด 2 ตำแหน่ง
+                </p>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-2 border-t border-surface-variant/40 flex items-center justify-between text-secondary font-label-sm text-label-sm">
+<span>ส่งมอบร่วมกับเซ็ตคำสั่งซื้อ</span>
+<span class="font-semibold text-on-surface">14:38 น.</span>
+</div>
+</article>
+</div>
+</div>
+<!-- INSPECTION PHOTO & LIVE EVIDENCE LOG (LLOYD'S SPECIE EVIDENCE) -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md md:p-space-lg border border-surface-variant/40 shadow-sm">
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 mb-space-md">
+<div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="photo_camera">photo_camera</span>
+<h3 class="font-headline-md text-headline-md font-bold text-on-surface">บันทึกภาพถ่ายหลักฐานสภาพสินค้าจริง (Inspection Evidence Log)</h3>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+            บันทึกภาพถ่ายความละเอียดสูงร่วมกับลูกค้า ณ เพนต์เฮาส์ เพื่อเป็นหลักฐานรับประกันภัย Lloyd's Specie
+          </p>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-emerald-600" data-icon="cloud_done">cloud_done</span>
+            ซิงค์ลง Secure Cloud สำเร็จ
+          </span>
+</div>
+</div>
+<!-- 3 Real-time Thumbnails -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<!-- Photo 1 -->
+<div class="group relative rounded-xl overflow-hidden bg-surface-container border border-surface-variant/40 aspect-[4/3]">
+<img alt="ภาพถ่ายหลักฐาน 1" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A close-up unboxing photo showing an open titanium armored case on a white marble table inside a modern luxury penthouse duplex. Inside lies the pristine 18K rose gold skeleton watch and high jewelry certs, with white-gloved hands holding an inspection loupe. Natural daylight floods through panoramic floor-to-ceiling windows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnY_D_qAozvToRO8FgFbqjpPHi8K-Yvd272WNC1omKG7Pwse7WpjeuBEznk0YLZ3GIxn3ej-gfNChcDyaXNM0vTRaavHxmtjUDvdCBzAIe3Jcto_UUjb3618xIXOyusHFb72TEq7OkjNNdf5WM5JpoApzX3ImAFfO6gvZi5boufRS2248wVutDyP_z3PK87-mhbtt6UnP8rx0_Gyh5H_I572VnerF01vq-mznwF-U"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-3 text-white">
+<span class="font-label-sm text-label-sm font-bold text-emerald-400">รูปที่ 1: ขณะเปิดกล่องไทเทเนียม</span>
+<span class="font-body-sm text-body-sm text-white/80">Time-stamp: วันนี้ 14:36:12 น.</span>
+</div>
+</div>
+<!-- Photo 2 -->
+<div class="group relative rounded-xl overflow-hidden bg-surface-container border border-surface-variant/40 aspect-[4/3]">
+<img alt="ภาพถ่ายหลักฐาน 2" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A detailed macro inspection photo focusing on the caseback engraving of a luxury gold watch showing the serial number 08/25 and the COSC chronometer certification card laid adjacent on a black leather tray. Crisp, bright white lighting revealing zero scratches or defects." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0MrH2RHeA0DmbmCAYnNKedFZupf2ifPUj-8VC1yUTMlmK8ZtoMTWWw8VpIVlOli8N4oLF5zIDP6Kpk9XWuM70c7N2O8pL9xYaQEuBlLfLKNE5qH40K9flH348JULHuougFCfFhvRSBbqQUA_T7YMQs01l0gKZ5bajOfS_0-8n8WeR8qoJWfNUuQIVBTvMzQp-QVCaomyMX0z1NFMoF6YJeCw_5O57dW9_BkLuq48"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-3 text-white">
+<span class="font-label-sm text-label-sm font-bold text-emerald-400">รูปที่ 2: Serial Number &amp; การ์ดประกัน</span>
+<span class="font-body-sm text-body-sm text-white/80">Time-stamp: วันนี้ 14:37:44 น.</span>
+</div>
+</div>
+<!-- Photo 3 -->
+<div class="group relative rounded-xl overflow-hidden bg-surface-container border border-surface-variant/40 aspect-[4/3]">
+<img alt="ภาพถ่ายหลักฐาน 3" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="An eye-level lifestyle photograph documenting the full completed handover set: the rose gold watch in its presentation box, the personalized Santal Imperial crystal perfume bottle, and the leather case, arranged neatly next to a sleek black handover tablet on the penthouse table." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkoYl1ATRt5E61KP5P6ClYqMS7jiKQFN7pBeC-nypvGKTWZg6kAqzFox6gMksclCfF7GJf8z70ZzGTt8_eIbbnwJuV6GG-6d8ZEwMBXjH2LIhn7Y_iL1yBBiWxbTlRw0EEcNSHbHPyAs1LA-zxSSWRM95S6CHLIVrqlpvmV6It4n8lTBMonpmGDZ2MEMq4-8pokMGWvyPCCUt46zWtDV6nPbm3ARP_sv-gaEPVzy4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-3 text-white">
+<span class="font-label-sm text-label-sm font-bold text-emerald-400">รูปที่ 3: สภาพสินค้ารวมครบชุด</span>
+<span class="font-body-sm text-body-sm text-white/80">Time-stamp: วันนี้ 14:38:50 น.</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CUSTOMER ACCEPTANCE STATEMENT (MANDATORY CONFIRMATION) -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md md:p-space-lg border-2 border-primary/20 shadow-sm">
+<label class="flex items-start gap-3 cursor-pointer select-none">
+<input checked="" class="w-6 h-6 mt-0.5 text-primary border-surface-variant rounded focus:ring-primary focus:ring-offset-0 cursor-pointer" id="confirmCheck" type="checkbox"/>
+<div class="space-y-1">
+<p class="font-headline-md text-headline-md font-bold text-on-surface">
+            ข้าพเจ้าได้ตรวจสอบสภาพสินค้าทั้งหมดต่อหน้าเจ้าหน้าที่ Concierge แล้ว สินค้าทุกรายการอยู่ในสภาพสมบูรณ์ 100% ปราศจากตำหนิ
+          </p>
+<p class="font-body-sm text-body-sm text-secondary">
+            การยืนยันนี้มีผลผูกพันตามระเบียบการส่งมอบความคุ้มครองพรีเมียมของ LUMIÈRE Private Client Services และบันทึกหลักฐานในบล็อกเชนนิรภัย
+          </p>
+</div>
+</label>
+</section>
+</main>
+<!-- STICKY BOTTOM ACTION BAR (Styled per Guidance: Safe Area, Live Total & High-Energy Red CTA) -->
+<aside class="fixed bottom-0 left-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-md border-t border-surface-variant/40 shadow-[0_-4px_24px_rgba(0,0,0,0.08)] py-3 px-margin md:px-margin-md">
+<div class="max-w-[1280px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+<!-- Live Protocol Info & Total -->
+<div class="hidden sm:flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-800 flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]" data-icon="verified">verified</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-secondary font-medium">ตรวจรับสภาพเรียบร้อย (Ready to Sign)</span>
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">ยอดรับมอบรวม: ฿1,424,500</span>
+<span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded">3 รายการ</span>
+</div>
+</div>
+</div>
+<!-- Action Buttons Cluster -->
+<div class="flex items-center gap-space-sm w-full sm:w-auto">
+<!-- Secondary / Issue Button -->
+<button class="flex-1 sm:flex-none h-[50px] px-4 rounded-xl border border-secondary/40 text-on-surface font-label-md text-label-md font-semibold hover:bg-surface-container active:scale-95 transition-transform flex items-center justify-center gap-1.5" onclick="alert('ระบบเปิดการสนทนาพิเศษกับ Head of VIP Concierge เพื่อแจ้งข้อสงสัยหน้างาน')" type="button">
+<span class="material-symbols-outlined text-body-lg text-primary" data-icon="report_problem">report_problem</span>
+<span class="whitespace-nowrap">แจ้งข้อสงสัยหน้างาน</span>
+</button>
+<!-- Primary CTA: Coral/Crimson Vibrant Action -->
+<button class="flex-1 sm:flex-none min-w-[240px] h-[50px] px-6 rounded-xl bg-primary text-on-primary font-headline-md text-headline-md font-bold shadow-md hover:bg-primary-container active:scale-[0.98] transition-all flex items-center justify-center gap-2" id="proceedBtn" onclick="alert('เข้าสู่หน้าจอเซ็นรับมอบดิจิทัล (Digital Handover Signature) ด้วยปากกา Stylus ต่อหน้าเจ้าหน้าที่')" type="button">
+<span>ลงนามรับมอบสินค้า</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="draw">draw</span>
+</button>
+</div>
+</div>
+</aside>
+<!-- Interactive Script for Toggle Consistency -->
+<script>
+    const check = document.getElementById('confirmCheck');
+    const btn = document.getElementById('proceedBtn');
+
+    check.addEventListener('change', function() {
+      if (!this.checked) {
+        btn.classList.add('opacity-50', 'pointer-events-none');
+      } else {
+        btn.classList.remove('opacity-50', 'pointer-events-none');
+      }
+    });
+  </script>
+</body></html>

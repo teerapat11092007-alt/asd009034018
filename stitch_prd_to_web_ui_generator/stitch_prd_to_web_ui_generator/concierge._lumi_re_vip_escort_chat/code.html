@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+
+<html lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>แชทส่วนตัวกับเจ้าหน้าที่ Concierge - คุณ ภัทรดนัย ว. (LUMIÈRE VIP Escort Chat)</title>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Plus Jakarta Sans & Prompt for Thai -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS with custom plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "tertiary": "#0058be",
+          "surface-variant": "#e0e2e7",
+          "primary-container": "#dd2e2e",
+          "surface-tint": "#bd111b",
+          "primary-fixed": "#ffdad6",
+          "secondary-container": "#e2dfde",
+          "tertiary-container": "#2170e4",
+          "tertiary-fixed": "#d8e2ff",
+          "surface-container-highest": "#e0e2e7",
+          "on-primary-fixed-variant": "#93000e",
+          "on-secondary-fixed": "#1c1b1b",
+          "surface-container": "#eceef2",
+          "on-primary-fixed": "#410003",
+          "primary": "#b90c18",
+          "on-primary-container": "#fffbff",
+          "secondary": "#5f5e5e",
+          "on-background": "#191c1f",
+          "on-tertiary": "#ffffff",
+          "inverse-primary": "#ffb4ac",
+          "tertiary-fixed-dim": "#adc6ff",
+          "outline": "#906f6c",
+          "surface-container-lowest": "#ffffff",
+          "on-surface": "#191c1f",
+          "background": "#f7f9fe",
+          "surface": "#f7f9fe",
+          "on-error-container": "#93000a",
+          "on-secondary": "#ffffff",
+          "surface-dim": "#d8dade",
+          "secondary-fixed": "#e5e2e1",
+          "on-surface-variant": "#5c403d",
+          "surface-container-low": "#f2f4f8",
+          "on-tertiary-fixed": "#001a42",
+          "surface-bright": "#f7f9fe",
+          "error": "#ba1a1a",
+          "error-container": "#ffdad6",
+          "primary-fixed-dim": "#ffb4ac",
+          "surface-container-high": "#e6e8ed",
+          "inverse-surface": "#2d3134",
+          "on-secondary-fixed-variant": "#474746",
+          "outline-variant": "#e5bdb9",
+          "on-tertiary-container": "#fefcff",
+          "on-primary": "#ffffff",
+          "secondary-fixed-dim": "#c8c6c5",
+          "on-secondary-container": "#636262",
+          "on-tertiary-fixed-variant": "#004395",
+          "on-error": "#ffffff",
+          "inverse-on-surface": "#eff1f5"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-sm": "0.5rem",
+          "gutter-sm": "0.75rem",
+          "space-md": "0.75rem",
+          "margin-lg": "2rem",
+          "space-2xl": "2rem",
+          "gutter": "1rem",
+          "space-xl": "1.5rem",
+          "space-xs": "0.25rem",
+          "space-lg": "1rem",
+          "margin": "1rem",
+          "margin-md": "1.5rem"
+        },
+        "fontFamily": {
+          "body-sm": ["Prompt", "Plus Jakarta Sans"],
+          "headline-lg": ["Prompt", "Plus Jakarta Sans"],
+          "label-sm": ["Prompt", "Plus Jakarta Sans"],
+          "body-lg": ["Prompt", "Plus Jakarta Sans"],
+          "headline-xl-mobile": ["Prompt", "Plus Jakarta Sans"],
+          "headline-lg-mobile": ["Prompt", "Plus Jakarta Sans"],
+          "headline-md": ["Prompt", "Plus Jakarta Sans"],
+          "label-md": ["Prompt", "Plus Jakarta Sans"],
+          "body-md": ["Prompt", "Plus Jakarta Sans"],
+          "headline-xl": ["Prompt", "Plus Jakarta Sans"],
+          "label-lg": ["Prompt", "Plus Jakarta Sans"]
+        },
+        "fontSize": {
+          "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.005em", "fontWeight": "400" }],
+          "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+          "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "700" }],
+          "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+          "headline-xl-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.025em", "fontWeight": "800" }],
+          "headline-lg-mobile": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+          "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+          "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+          "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+          "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+          "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" }]
+        }
+      }
+    }
+  }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .material-symbols-outlined.fill-icon {
+      font-variation-settings: 'FILL' 1;
+    }
+    /* Hide scrollbars while preserving scrollability */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased font-body-md min-h-screen flex flex-col justify-between selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- ================= TOP ESCORT APP BAR ================= -->
+<!-- Semantic Shell Rule: Task-Focused sub-page suppresses BottomNavBar & global menu, focusing purely on 1-on-1 VIP Security Chat -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface/90 backdrop-blur-md shadow-sm">
+<div class="px-margin h-16 flex items-center justify-between max-w-xl mx-auto w-full">
+<!-- Back Button & Profile Info -->
+<div class="flex items-center gap-space-md">
+<button aria-label="กลับสู่หน้าติดตามพัสดุ" class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<div class="relative">
+<div class="w-11 h-11 rounded-full p-[2px] bg-gradient-to-tr from-[#c8a951] via-[#f7e4a8] to-[#997328] shadow-sm">
+<img class="w-full h-full rounded-full object-cover" data-alt="Close-up portrait of a distinguished Thai male luxury security concierge officer in a sharp bespoke charcoal suit and gold lapel pin, professional confident expression, high-end VIP service aesthetic, soft studio illumination on light neutral background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpwe7HWVo26j0Kd8kvbz06XKEg9xYhPQcU9jYVScnYYIXvkkkuyqsWTVZ-4JP7G-mx84wk2am5nwHcqkZ8dru35lhcjCMBUawTjqeM3UWQznraSNmkdos4S-n53aB1V13L3qHyQvsxNSuEs3xNnCOb4I9VXlJRLrWLIPAjRs-MoT8x4ZYXcYweZWPqoQpIf60JsLc68DuMFkrnqVr75X-nDxZpxKR91Q6ke_HF0a0"/>
+</div>
+<!-- Online status dot with pulse -->
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-emerald-500 rounded-full border-2 border-surface-container-lowest"></span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<h1 class="font-headline-md text-headline-md text-on-surface leading-tight font-bold">คุณ ภัทรดนัย ว.</h1>
+<span class="material-symbols-outlined text-[#c8a951] fill-icon text-[18px]" title="VIP Escort Verified">verified</span>
+</div>
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+<span class="font-label-sm text-label-sm font-medium tracking-tight">กำลังคุ้มกันขบวนพัสดุ • ออนไลน์</span>
+<span class="bg-surface-container px-1.5 py-0.5 rounded text-[10px] font-mono text-on-surface-variant font-semibold">ID: ESC-041</span>
+</div>
+</div>
+</div>
+<!-- Action Icons (Call & E2EE Info) -->
+<div class="flex items-center gap-1">
+<button class="flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-surface-container text-on-surface hover:bg-surface-container-high active:scale-95 transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-primary text-[20px]">call</span>
+<span class="font-label-md text-label-md font-bold hidden sm:inline text-on-surface">โทรสายตรง</span>
+</button>
+<button aria-label="ข้อมูลความปลอดภัยการเข้ารหัส" class="w-10 h-10 flex items-center justify-center rounded-xl text-secondary hover:bg-surface-container hover:text-on-surface active:scale-95 transition-all" title="256-Bit E2EE Shield" type="button">
+<span class="material-symbols-outlined text-[22px] text-tertiary">shield_lock</span>
+</button>
+</div>
+</div>
+</header>
+<!-- ================= MAIN CONTAINER ================= -->
+<main class="flex-1 w-full max-w-xl mx-auto pt-16 pb-36 px-margin flex flex-col">
+<!-- PINNED MINI ORDER & SECURITY WIDGET -->
+<div class="sticky top-16 z-40 my-space-sm bg-surface-container-lowest rounded-xl p-space-md shadow-[0_8px_24px_-4px_rgba(26,26,26,0.06)] border border-surface-variant/50 backdrop-blur-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-primary/10 text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined fill-icon text-[20px]">lock</span>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-headline-md text-headline-md text-on-surface font-bold">#LMR-8899VIP</span>
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-2 py-0.5 rounded-full uppercase tracking-wider">High-Value Escort</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[15px] text-primary">near_me</span>
+              กำลังเดินทาง ถ.สุขุมวิท • คาดถึง 14:35 น. (อีก 20 นาที)
+            </p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-secondary block">รหัสส่งมอบ Handover OTP</span>
+<span class="font-headline-md text-headline-md font-mono font-extrabold text-primary tracking-widest bg-primary-fixed/40 px-2 py-0.5 rounded inline-block mt-0.5">849207</span>
+</div>
+</div>
+<div class="mt-2.5 pt-2.5 border-t border-surface-variant/40 flex items-center justify-between text-secondary">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">apartment</span>
+<span class="font-label-md text-label-md text-on-surface">เพนต์เฮาส์ ดูเพล็กซ์ ชั้น 42 (สุขุมวิท 24)</span>
+</div>
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full font-semibold">
+<span class="material-symbols-outlined text-[13px] fill-icon">gpp_good</span>
+          คุ้มกันระดับ A+
+        </span>
+</div>
+</div>
+<!-- DATE SEPARATOR & ENCRYPTION BANNER -->
+<div class="my-space-md flex flex-col items-center">
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-3 py-1 rounded-full mb-2">
+        วันนี้, 14:12 น.
+      </span>
+<div class="w-full bg-surface-container-low border border-surface-variant/60 rounded-lg p-2.5 text-center flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary">lock</span>
+<p class="font-body-sm text-body-sm text-secondary">
+          การสนทนานี้เข้ารหัสแบบ <strong class="text-on-surface font-semibold">End-to-End Encryption</strong> เพื่อความปลอดภัยสูงสุดของข้อมูลสมาชิกระดับ VIP
+        </p>
+</div>
+</div>
+<!-- CHAT MESSAGES STREAM -->
+<div class="flex flex-col space-y-space-md">
+<!-- Message 1: Officer -->
+<div class="flex items-end gap-2 max-w-[88%] self-start">
+<div class="w-7 h-7 rounded-full flex-shrink-0 mb-1 ring-1 ring-[#c8a951]/40 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Avatar portrait of private concierge officer in black tie uniform, modern refined lighting, light background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPowxPJdpaY0TqvJjJiu9jetvMzHMUEFTVacn7iYfae2CgwI0GDnaB9y-4oJZHR5sz62eknVd58-3xbwvRkgMa9k0waT26P4ll5oS_3f6BTytEkANC_6C-bEGMVQsA_xAwGArcqvF5OSgCzK3u6lsVYQiimiBDwLRGSL0xRU0sqqLfmv25UvjQXtE4XXMFw_AlEG2ZG4SuGh7I6eOX_OhjcIUMrz4OJgkc2aliP68"/>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-secondary ml-1 mb-1 block">ภัทรดนัย ว. • 14:15 น.</span>
+<div class="bg-surface-container-lowest border border-surface-variant/50 text-on-surface rounded-2xl rounded-bl-xs p-3.5 shadow-sm font-body-md text-body-md">
+            กราบเรียนคุณนรินทร์ครับ ผมภัทรดนัย หัวหน้าทีมคุ้มกันพัสดุพิเศษ ขณะนี้ขบวนรถหุ้มเกราะ LV-08 กำลังเคลื่อนตัวผ่านแยกพร้อมพงษ์ มุ่งหน้าสู่สุขุมวิท 24 ครับ
+          </div>
+</div>
+</div>
+<!-- Message 2: Officer Photo Preview Thumbnail -->
+<div class="flex items-end gap-2 max-w-[85%] self-start">
+<div class="w-7 h-7 rounded-full flex-shrink-0 mb-1 opacity-0"></div>
+<div>
+<div class="bg-surface-container-lowest border border-surface-variant/50 rounded-2xl rounded-bl-xs overflow-hidden shadow-sm">
+<div class="relative bg-surface-container-high w-64 h-48">
+<img class="w-full h-full object-cover" data-alt="Live security photo of a high-tech sealed titanium briefcase vault with holographic tamper-proof digital lock inside a dark armored vehicle interior, sharp focused luxury hardware, atmospheric subtle red and cool white illumination, realistic surveillance capture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk4oFhdGw1slMXW2Tp9-Dsuwm7XwvPSuRX5WlRWBsz4laNC6NsZLiQ7OJPCSEznMFwvrX24DifEv1PtUjQOgBUkwctoXwSbaDweXf9a4CJM2ftTScF7Vfp_DmlmwvrlZtT-x9IXJ020ju3V7vrN-XjklcTWNGRn5NIB0YyEdLBQiJYOhK2f8wG7F3gsdQk8ZyKyO4YaZ_BjlqINOZfJcrKKnJdidb79KWDW-UsonE"/>
+<span class="absolute top-2 left-2 bg-inverse-surface/80 text-inverse-on-surface backdrop-blur-sm font-label-sm text-label-sm px-2 py-0.5 rounded flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-emerald-400">verified_user</span>
+                ภาพถ่ายเรียลไทม์ (Live Photo)
+              </span>
+<span class="absolute bottom-2 right-2 bg-inverse-surface/75 text-inverse-on-surface text-[10px] font-mono px-1.5 py-0.5 rounded">
+                14:16 น.
+              </span>
+</div>
+<div class="p-3 bg-surface-container-lowest font-body-sm text-body-sm text-on-surface border-t border-surface-variant/40 flex items-start gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px] flex-shrink-0 mt-0.5">lock_person</span>
+<span>กล่องนิรภัยไทเทเนียมพร้อมซีล <strong class="text-on-surface font-mono font-bold">#SEC-9981</strong> อยู่ในสภาพสมบูรณ์ 100% ครับ</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Message 3: Officer -->
+<div class="flex items-end gap-2 max-w-[88%] self-start">
+<div class="w-7 h-7 rounded-full flex-shrink-0 mb-1 opacity-0"></div>
+<div>
+<span class="font-label-sm text-label-sm text-secondary ml-1 mb-1 block">ภัทรดนัย ว. • 14:18 น.</span>
+<div class="bg-surface-container-lowest border border-surface-variant/50 text-on-surface rounded-2xl rounded-bl-xs p-3.5 shadow-sm font-body-md text-body-md leading-relaxed">
+            คาดว่าจะเดินทางถึงจุดจอดรถชั้นใต้ดินของเพนต์เฮาส์เวลาประมาณ 14:35 น. ครับ ทางเราได้ประสานงานกับทีม รปภ. อาคารและเจ้าหน้าที่ลิฟต์ส่วนตัวเรียบร้อยแล้วครับ
+          </div>
+</div>
+</div>
+<!-- Message 4: User Reply -->
+<div class="flex flex-col items-end self-end max-w-[82%]">
+<span class="font-label-sm text-label-sm text-secondary mr-1 mb-1">คุณนรินทร์ • 14:20 น.</span>
+<div class="bg-primary text-on-primary rounded-2xl rounded-br-xs p-3.5 shadow-sm font-body-md text-body-md leading-relaxed">
+          ขอบคุณครับคุณภัทรดนัย เดี๋ยวผมให้เลขาลงไปสแกนบัตรลิฟต์ส่วนตัวรอที่โถงชั้น 42 ครับ
+        </div>
+</div>
+<!-- Message 5: Officer Reply -->
+<div class="flex items-end gap-2 max-w-[88%] self-start">
+<div class="w-7 h-7 rounded-full flex-shrink-0 mb-1 ring-1 ring-[#c8a951]/40 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Avatar photo of Thai male security escort professional in modern suit with security clearance badge on crisp light grey background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJ8x_4tigcpN6SO-DGS6MByVbCMoB-mbn30HOCoTKaP4Nqpik50y8j0Ce6UudNdlhSYD0SN7FgKBdFcKSrcnhT-p2Q07lqoUahIAP_rV8SISSiIb5rYjO5Z86fDnIifqu-WZf5DNtj5lUtketKGsKI9tGda3WdgSgaeuWk039AZq-6OCLLvxh8WILoV2qAg6KzjHoRuxbUaswzkzVZHQLzWe0KqU0aULBbZ-ehvPU"/>
+</div>
+<div>
+<div class="flex items-center gap-1.5 ml-1 mb-1">
+<span class="font-label-sm text-label-sm text-secondary">ภัทรดนัย ว. • 14:22 น.</span>
+<span class="material-symbols-outlined text-primary text-[14px]">shield</span>
+</div>
+<div class="bg-surface-container-lowest border border-surface-variant/50 text-on-surface rounded-2xl rounded-bl-xs p-3.5 shadow-sm font-body-md text-body-md leading-relaxed">
+            รับทราบครับผม เมื่อถึงชั้น 42 ผมจะแสดงบัตรประจำตัวเจ้าหน้าที่ Concierge และขออนุญาตให้คุณนรินทร์แสดงรหัสส่งมอบ Handover OTP 6 หลัก หรือสแกน Face ID เพื่อปลดล็อกหีบห่อนิรภัยส่งมอบต่อหน้าครับ
+          </div>
+</div>
+</div>
+<!-- Read Receipt -->
+<div class="flex items-center justify-end gap-1 text-secondary font-label-sm text-label-sm pr-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary">done_all</span>
+<span>อ่านแล้ว 14:23 น.</span>
+</div>
+</div>
+</main>
+<!-- ================= BOTTOM CHAT INPUT & ACTION DOCK ================= -->
+<footer class="fixed bottom-0 left-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-md shadow-[0_-4px_20px_rgba(0,0,0,0.06)] border-t border-surface-variant/40">
+<div class="max-w-xl mx-auto w-full px-margin pt-2 pb-3">
+<!-- QUICK REPLY SUGGESTION CHIPS (Horizontal Scroll) -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2">
+<button class="whitespace-nowrap flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high active:scale-95 transition-all border border-surface-variant/30 shadow-xs" type="button">
+<span>📍</span> แจ้งเปลี่ยนจุดรับของ
+        </button>
+<button class="whitespace-nowrap flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high active:scale-95 transition-all border border-surface-variant/30 shadow-xs" type="button">
+<span>⏱️</span> สอบถามเวลาถึงแม่นยำ
+        </button>
+<button class="whitespace-nowrap flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high active:scale-95 transition-all border border-surface-variant/30 shadow-xs" type="button">
+<span>📞</span> ขอเปลี่ยนเป็นคุยสายโทรศัพท์
+        </button>
+<button class="whitespace-nowrap flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high active:scale-95 transition-all border border-surface-variant/30 shadow-xs" type="button">
+<span>👤</span> มอบอำนาจให้ผู้แทนรับแทน
+        </button>
+</div>
+<!-- INPUT BAR -->
+<div class="flex items-center gap-2 mt-1">
+<!-- Attachment (+) Button -->
+<button aria-label="แนบไฟล์หรือรูปภาพ" class="w-11 h-11 flex-shrink-0 flex items-center justify-center rounded-xl bg-surface-container text-on-surface hover:bg-surface-container-high active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[24px]">add_circle</span>
+</button>
+<!-- Message Field Container -->
+<div class="flex-1 relative flex items-center">
+<input class="w-full h-12 bg-surface-container-low text-on-surface placeholder:text-secondary rounded-xl pl-4 pr-11 border border-transparent focus:border-on-surface focus:bg-surface-container-lowest font-body-md text-body-md transition-all outline-none" placeholder="พิมพ์ข้อความถึงเจ้าหน้าที่ Concierge..." type="text"/>
+<!-- Mic / Voice Memo Trigger -->
+<button aria-label="บันทึกเสียง" class="absolute right-2 w-8 h-8 flex items-center justify-center text-secondary hover:text-on-surface active:scale-90 transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">mic</span>
+</button>
+</div>
+<!-- Solid Red Primary Send Button -->
+<button aria-label="ส่งข้อความ" class="w-12 h-12 flex-shrink-0 flex items-center justify-center rounded-xl bg-primary text-on-primary font-bold shadow-md hover:bg-primary-container active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined fill-icon text-[20px]">send</span>
+</button>
+</div>
+<!-- FOOTNOTE GUARANTEE -->
+<div class="mt-2 text-center flex items-center justify-center gap-1.5 text-secondary font-label-sm text-label-sm opacity-90">
+<span class="material-symbols-outlined text-[13px] text-tertiary">verified_user</span>
+<span>LUMIÈRE VIP Escort Protocol • บันทึกและกำกับดูแลโดยศูนย์ควบคุมความปลอดภัยตลอด 24 ชม.</span>
+</div>
+</div>
+</footer>
+<!-- Micro-interactions Script -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Auto-focus input and simple chip paste interaction
+      const chips = document.querySelectorAll('button:has(span)');
+      const input = document.querySelector('input[type="text"]');
+
+      chips.forEach(chip => {
+        chip.addEventListener('click', () => {
+          const text = chip.innerText.replace(/^[^\s]+\s/, '').trim();
+          if (input && text) {
+            input.value = text;
+            input.focus();
+          }
+        });
+      });
+    });
+  </script>
+</body></html>

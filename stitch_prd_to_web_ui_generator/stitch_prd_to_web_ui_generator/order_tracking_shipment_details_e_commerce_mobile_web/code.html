@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>LUMIÈRE - ติดตามสถานะพัสดุ (#LM-8924018)</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-container": "#2170e4",
+            "inverse-on-surface": "#eff1f5",
+            "on-secondary-fixed-variant": "#474746",
+            "surface": "#f7f9fe",
+            "on-secondary": "#ffffff",
+            "on-error": "#ffffff",
+            "tertiary-fixed-dim": "#adc6ff",
+            "primary": "#b90c18",
+            "on-primary-fixed-variant": "#93000e",
+            "surface-bright": "#f7f9fe",
+            "on-primary-container": "#fffbff",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "outline-variant": "#e5bdb9",
+            "secondary-fixed-dim": "#c8c6c5",
+            "surface-container-high": "#e6e8ed",
+            "outline": "#906f6c",
+            "tertiary": "#0058be",
+            "on-tertiary-fixed": "#001a42",
+            "surface-variant": "#e0e2e7",
+            "on-background": "#191c1f",
+            "error-container": "#ffdad6",
+            "background": "#f7f9fe",
+            "surface-tint": "#bd111b",
+            "on-error-container": "#93000a",
+            "on-surface-variant": "#5c403d",
+            "on-tertiary": "#ffffff",
+            "secondary": "#5f5e5e",
+            "secondary-container": "#e2dfde",
+            "on-primary-fixed": "#410003",
+            "on-surface": "#191c1f",
+            "surface-dim": "#d8dade",
+            "primary-fixed": "#ffdad6",
+            "on-primary": "#ffffff",
+            "secondary-fixed": "#e5e2e1",
+            "primary-container": "#dd2e2e",
+            "on-secondary-container": "#636262",
+            "on-tertiary-container": "#fefcff",
+            "surface-container-low": "#f2f4f8",
+            "surface-container": "#eceef2",
+            "inverse-primary": "#ffb4ac",
+            "primary-fixed-dim": "#ffb4ac",
+            "surface-container-highest": "#e0e2e7",
+            "tertiary-fixed": "#d8e2ff",
+            "inverse-surface": "#2d3134",
+            "on-tertiary-fixed-variant": "#004395",
+            "on-secondary-fixed": "#1c1b1b"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1rem",
+            "space-xl": "1.5rem",
+            "space-2xl": "2rem",
+            "space-md": "0.75rem",
+            "gutter": "1rem",
+            "gutter-sm": "0.75rem",
+            "space-xs": "0.25rem",
+            "margin-lg": "2rem",
+            "margin-md": "1.5rem",
+            "space-sm": "0.5rem",
+            "margin": "1rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-lg-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"]
+          },
+          "fontSize": {
+            "headline-md": ["18px", {"lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+            "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "body-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400"}],
+            "body-lg": ["16px", {"lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400"}],
+            "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+            "headline-xl": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+            "label-lg": ["15px", {"lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600"}],
+            "headline-lg-mobile": ["22px", {"lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "700"}],
+            "label-sm": ["10px", {"lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "700"}],
+            "body-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.005em", "fontWeight": "400"}],
+            "headline-xl-mobile": ["28px", {"lineHeight": "34px", "letterSpacing": "-0.025em", "fontWeight": "800"}]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      line-height: 1;
+      display: inline-block;
+      vertical-align: middle;
+    }
+    .material-symbols-outlined[data-weight="fill"] {
+      font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    /* Hide scrollbar for aesthetic horizontal scroll */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased selection:bg-primary selection:text-on-primary">
+<!-- Mobile Container Wrapper with max-w constraint for preview clarity -->
+<div class="max-w-md mx-auto min-h-screen bg-background relative flex flex-col pb-28 shadow-xl">
+<!-- Top Navigation Bar (Contextual Header for Tracking Sub-page) -->
+<header class="sticky top-0 z-40 bg-surface/90 backdrop-blur-md px-margin h-14 flex items-center justify-between shadow-sm">
+<button aria-label="ย้อนกลับ" class="w-10 h-10 -ml-2 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container active:scale-95 transition-transform duration-100 ease-out" onclick="window.history.back()">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<div class="flex flex-col items-center">
+<span class="font-headline-md text-headline-md text-on-surface tracking-tight">ติดตามสถานะพัสดุ</span>
+<span class="font-label-sm text-label-sm text-secondary">คำสั่งซื้อ LUMIÈRE</span>
+</div>
+<button aria-label="ช่วยเหลือ / ฝ่ายบริการลูกค้า" class="w-10 h-10 -mr-2 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container active:scale-95 transition-transform duration-100 ease-out relative">
+<span class="material-symbols-outlined text-[24px]">support_agent</span>
+<span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-primary ring-2 ring-surface"></span>
+</button>
+</header>
+<!-- Main Scrollable Content -->
+<main class="flex-1 px-margin pt-space-md space-y-space-lg">
+<!-- Order ID and Status Pill Bar -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md border border-surface-variant/40 flex items-center justify-between shadow-sm">
+<div class="flex items-center space-x-2">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">คำสั่งซื้อ</span>
+<span class="font-headline-md text-headline-md text-on-surface">#LM-8924018</span>
+</div>
+<button class="inline-flex items-center space-x-1 px-2.5 py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm active:scale-95 transition-all" onclick="navigator.clipboard.writeText('LM-8924018')">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+<span>คัดลอก</span>
+</button>
+</div>
+<!-- Live Hero Shipment Status Card -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg border border-surface-variant/40 shadow-sm relative overflow-hidden">
+<!-- Ambient Decorative Glow -->
+<div class="absolute -right-10 -top-10 w-36 h-36 bg-primary/5 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-start justify-between mb-space-md relative z-10">
+<div>
+<div class="inline-flex items-center space-x-1.5 px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm mb-2">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-white"></span>
+</span>
+<span>กำลังจัดส่ง</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">พัสดุกำลังนำส่ง</h1>
+</div>
+<div class="w-12 h-12 rounded-xl bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[28px]" data-weight="fill">local_shipping</span>
+</div>
+</div>
+<!-- Estimated Delivery Time Highlight -->
+<div class="p-3.5 rounded-lg bg-surface-container-low/70 border border-surface-variant/30 mb-space-lg">
+<div class="flex items-center space-x-2 text-secondary mb-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span class="font-label-md text-label-md">กำหนดการส่งมอบโดยประมาณ</span>
+</div>
+<p class="font-headline-md text-headline-md text-primary pl-6">
+            วันนี้ (18 ก.ค. 2024 ภายใน 17:00 น.)
+          </p>
+</div>
+<!-- Courier & Driver Segment -->
+<div class="border-t border-surface-variant/40 pt-space-md space-y-space-md">
+<!-- Courier & Tracking No -->
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-3">
+<div class="w-9 h-9 rounded-lg bg-[#FF6600]/10 flex items-center justify-center text-[#FF6600] font-headline-md text-[13px] font-bold">
+                KEX
+              </div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Kerry Express</p>
+<p class="font-body-sm text-body-sm text-secondary tracking-wide">KEX-984210492TH</p>
+</div>
+</div>
+<button class="px-2.5 py-1 rounded-lg bg-surface hover:bg-surface-container text-secondary font-label-sm text-label-sm border border-surface-variant/40 active:scale-95 transition-all" onclick="navigator.clipboard.writeText('KEX-984210492TH')">
+              คัดลอก
+            </button>
+</div>
+<!-- Driver Profile Contact Box -->
+<div class="flex items-center justify-between p-3 rounded-lg bg-surface border border-surface-variant/30">
+<div class="flex items-center space-x-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container font-headline-md text-headline-md">
+<span class="material-symbols-outlined text-[22px]">person</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">สมชาย ใจดี</p>
+<p class="font-body-sm text-body-sm text-secondary">พนักงานจัดส่งปลายทาง</p>
+</div>
+</div>
+<div class="flex items-center space-x-2">
+<a aria-label="โทรหาพนักงานส่งพัสดุ" class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface active:scale-90 transition-transform" href="tel:0891234567">
+<span class="material-symbols-outlined text-[18px]">call</span>
+</a>
+<button aria-label="ส่งข้อความหาพนักงานส่ง" class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Step-by-Step Delivery Timeline -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg border border-surface-variant/40 shadow-sm">
+<div class="flex items-center justify-between mb-space-lg">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-primary text-[20px]">route</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">ไทม์ไลน์สถานะพัสดุ</h2>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">อัปเดตแบบเรียลไทม์</span>
+</div>
+<div class="relative pl-7 space-y-6">
+<!-- Timeline Vertical Track Line -->
+<div class="absolute left-[11px] top-2 bottom-3 w-[2px] bg-surface-variant"></div>
+<!-- Step 1 (Active/Latest) -->
+<div class="relative group">
+<div class="absolute -left-7 top-1 w-6 h-6 rounded-full bg-primary-fixed flex items-center justify-center ring-4 ring-surface-container-lowest">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+</div>
+<div class="space-y-1">
+<div class="flex items-baseline justify-between">
+<span class="font-label-sm text-label-sm font-bold text-primary">18 ก.ค. 11:20 น.</span>
+<span class="font-label-sm text-label-sm bg-primary/10 text-primary px-2 py-0.5 rounded-full">ล่าสุด</span>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface font-semibold">พัสดุกำลังนำจ่ายโดยพนักงานจัดส่ง (Kerry Express)</p>
+<p class="font-body-sm text-body-sm text-secondary">พนักงานจัดส่งรับพัสดุพร้อมออกนำจ่ายสู่ที่อยู่ผู้รับปลายทาง (สาขาคลองเตย)</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative">
+<div class="absolute -left-7 top-1 w-6 h-6 rounded-full bg-surface-container-highest flex items-center justify-center ring-4 ring-surface-container-lowest">
+<span class="material-symbols-outlined text-secondary text-[14px]">check</span>
+</div>
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-secondary">18 ก.ค. 06:45 น.</span>
+<p class="font-label-md text-label-md text-on-surface">พัสดุถึงศูนย์กระจายสินค้าปลายทาง</p>
+<p class="font-body-sm text-body-sm text-secondary">ศูนย์กระจายสินค้า Bangkok Hub (คลองเตย) เตรียมการกระจายพัสดุ</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative">
+<div class="absolute -left-7 top-1 w-6 h-6 rounded-full bg-surface-container-highest flex items-center justify-center ring-4 ring-surface-container-lowest">
+<span class="material-symbols-outlined text-secondary text-[14px]">check</span>
+</div>
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-secondary">17 ก.ค. 21:30 น.</span>
+<p class="font-label-md text-label-md text-on-surface">พัสดุออกจากศูนย์คัดแยกสินค้าหลัก</p>
+<p class="font-body-sm text-body-sm text-secondary">ออกจากศูนย์คัดแยก Central Sorting Center วังน้อย มุ่งหน้าสู่ศูนย์ปลายทาง</p>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="relative">
+<div class="absolute -left-7 top-1 w-6 h-6 rounded-full bg-surface-container-highest flex items-center justify-center ring-4 ring-surface-container-lowest">
+<span class="material-symbols-outlined text-secondary text-[14px]">check</span>
+</div>
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-secondary">17 ก.ค. 16:00 น.</span>
+<p class="font-label-md text-label-md text-on-surface">บริษัทขนส่งเข้ารับพัสดุจากคลังสินค้า LUMIÈRE เรียบร้อยแล้ว</p>
+<p class="font-body-sm text-body-sm text-secondary">พัสดุได้รับการสแกนเข้าระบบ Kerry Express อย่างเป็นทางการ</p>
+</div>
+</div>
+<!-- Step 5 -->
+<div class="relative">
+<div class="absolute -left-7 top-1 w-6 h-6 rounded-full bg-surface-container-highest flex items-center justify-center ring-4 ring-surface-container-lowest">
+<span class="material-symbols-outlined text-secondary text-[14px]">check</span>
+</div>
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-secondary">17 ก.ค. 14:30 น.</span>
+<p class="font-label-md text-label-md text-on-surface">ผู้ส่งกำลังเตรียมพัสดุและตรวจสอบคุณภาพสินค้า</p>
+<p class="font-body-sm text-body-sm text-secondary">สินค้าผ่านการตรวจสอบ QC และบรรจุลงกล่องกระดาษรักษ์โลกของ LUMIÈRE</p>
+</div>
+</div>
+<!-- Step 6 -->
+<div class="relative">
+<div class="absolute -left-7 top-1 w-6 h-6 rounded-full bg-surface-container-highest flex items-center justify-center ring-4 ring-surface-container-lowest">
+<span class="material-symbols-outlined text-secondary text-[14px]">check</span>
+</div>
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-secondary">17 ก.ค. 14:15 น.</span>
+<p class="font-label-md text-label-md text-on-surface">ชำระเงินสำเร็จ คำสั่งซื้อได้รับการยืนยัน</p>
+<p class="font-body-sm text-body-sm text-secondary">ยืนยันยอดเงินผ่านช่องทาง PromptPay QR (Ref: THB-98421)</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Recipient & Delivery Address Card -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg border border-surface-variant/40 shadow-sm space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-on-surface text-[20px]">location_on</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">ที่อยู่จัดส่งและผู้รับ</h2>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-secondary font-label-sm text-label-sm">บ้าน</span>
+</div>
+<div class="bg-surface-container-low/60 rounded-xl p-space-md border border-surface-variant/30 space-y-1.5">
+<div class="flex items-center justify-between">
+<p class="font-label-lg text-label-lg font-bold text-on-surface">Kittisak M.</p>
+<span class="font-body-sm text-body-sm text-secondary">081-xxx-xxxx</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            123/45 ถนนสุขุมวิท แขวงคลองเตย เขตคลองเตย กรุงเทพมหานคร 10110
+          </p>
+<div class="pt-1 flex items-center space-x-1.5 text-secondary font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[15px]">info</span>
+<span>หมายเหตุ: ฝากนิติบุคคลคอนโดหรือติดต่อก่อนส่ง</span>
+</div>
+</div>
+</section>
+<!-- Package Contents Summary (Items in parcel) -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg border border-surface-variant/40 shadow-sm space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-on-surface text-[20px]">inventory_2</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">รายการสินค้าในพัสดุนี้</h2>
+</div>
+<span class="font-label-md text-label-md text-secondary">3 รายการ</span>
+</div>
+<!-- Items Bento / Card List -->
+<div class="space-y-space-md">
+<!-- Item 1 -->
+<div class="flex items-center space-x-3 p-2.5 rounded-xl bg-surface border border-surface-variant/30">
+<div class="w-16 h-16 rounded-lg bg-surface-container overflow-hidden flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="A modern, high-end Aura Smart Watch Series 5 with a sleek midnight black ceramic casing and minimalist matte elastomer strap on a pristine white surface, studio product lighting with soft red tone reflections, crisp neo-minimalist retail styling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDv-WwhK_OqfauICVzmU5b37cSC_TUxLR0zjmHAXa7mmQ6XXt2KOhAYUMZBCsdxJkD7meUDKqV4COuaJEa2xCxMU2-dBKhaew43d8A3aXfgaK27EIe9opu6FRbY-cbRU04ZeoLwC8fISihAykrVOVpXg7SPdz0fgao7fkMVuMki78VWY9kOHZe7i7FkMHUC6Li7z4yANManpKTOEiaozS4PnZ0kRQJJGntPrMbQk2U"/>
+</div>
+<div class="flex-1 min-w-0">
+<p class="font-label-md text-label-md text-on-surface truncate">Aura Smart Watch Series 5</p>
+<p class="font-body-sm text-body-sm text-secondary">42mm • Midnight Black</p>
+<p class="font-label-sm text-label-sm text-primary font-bold mt-1">จำนวน: 1 ชิ้น</p>
+</div>
+<div class="text-right">
+<span class="font-label-md text-label-md text-on-surface">฿3,890</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center space-x-3 p-2.5 rounded-xl bg-surface border border-surface-variant/30">
+<div class="w-16 h-16 rounded-lg bg-surface-container overflow-hidden flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="A neatly folded premium minimalist linen shirt in warm off-white, elegant texture and button detailing displayed in a luxury airy boutique setting with soft diffused natural daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9J6ShjecbUdeoROv4fhw8tOI-V-VJ2iY6XCHAreQIttvIP5xBuy82bgBZZqKycN0s1P2gk_urtZ2Wmq6Kz_X_TukUzfrR-4Dx96v3UEBPFoTAmf2_c3CZ8EzAcAN1pBzHOS9Pr_gQIkIw7xntV6gzowTPDrPXrfTjbdUY8XYFIFXJ6l5l7ST20J8YlN4Vh5XHbTH3lN_bkmUVm-apRmi1ZReaViH7NORrbofpU6Q"/>
+</div>
+<div class="flex-1 min-w-0">
+<p class="font-label-md text-label-md text-on-surface truncate">Minimalist Linen Shirt</p>
+<p class="font-body-sm text-body-sm text-secondary">Size M • Off-White</p>
+<p class="font-label-sm text-label-sm text-primary font-bold mt-1">จำนวน: 1 ชิ้น</p>
+</div>
+<div class="text-right">
+<span class="font-label-md text-label-md text-on-surface">฿890</span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center space-x-3 p-2.5 rounded-xl bg-surface border border-surface-variant/30">
+<div class="w-16 h-16 rounded-lg bg-surface-container overflow-hidden flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="An artisanal ceramic aroma diffuser in warm terracotta edition emitting a soft plume of fragrant mist on a light neutral stone surface, calm ambient lighting with warm minimal aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnoyrApv0PfmN80p4SBI4Xc72LUaE4mTIVYaZvWItonVxooZc26TRi_ZlbeceX5KFTgRZ4HjOAIywoO6XZw_2SWFOj0MuoH_hj2G0ktS5NVfbtaY1wrHHul5tdNWd5j8Y1ese0vDB3Cn7-TOjfmDPNmOjRLccyHkH5PnRcECpd8aH6neyHAM91rtJKxp6ksTEERgn39BZhuePYmclbz3WAj-TfVq4_WY1sqIZUUts"/>
+</div>
+<div class="flex-1 min-w-0">
+<p class="font-label-md text-label-md text-on-surface truncate">Ceramic Aroma Diffuser</p>
+<p class="font-body-sm text-body-sm text-secondary">Terracotta Edition</p>
+<p class="font-label-sm text-label-sm text-primary font-bold mt-1">จำนวน: 1 ชิ้น</p>
+</div>
+<div class="text-right">
+<span class="font-label-md text-label-md text-on-surface">฿647</span>
+</div>
+</div>
+</div>
+<!-- Payment & Price Summary Box -->
+<div class="pt-space-sm border-t border-surface-variant/40 space-y-2">
+<div class="flex items-center justify-between text-body-sm">
+<span class="text-secondary">ยอดรวมสินค้า (3 ชิ้น)</span>
+<span class="text-on-surface">฿5,427</span>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<span class="text-secondary">ค่าบริการจัดส่งพัสดุด่วน</span>
+<span class="text-primary font-bold">ฟรี</span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div>
+<p class="font-label-lg text-label-lg font-bold text-on-surface">ยอดชำระสุทธิ</p>
+<p class="font-label-sm text-label-sm text-secondary">ชำระแล้วผ่าน PromptPay QR</p>
+</div>
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-on-surface">฿5,427</span>
+</div>
+</div>
+</section>
+<!-- Action Buttons & Help Center Support Links -->
+<section class="space-y-3 pt-space-xs">
+<button class="w-full h-[50px] bg-primary-container hover:bg-primary text-on-primary-container rounded-xl font-label-lg text-label-lg font-bold flex items-center justify-center space-x-2 shadow-sm active:scale-[0.98] transition-transform duration-100 ease-out">
+<span class="material-symbols-outlined text-[20px]">headset_mic</span>
+<span>ติดต่อฝ่ายบริการลูกค้า / ขนส่ง</span>
+</button>
+<div class="grid grid-cols-2 gap-3">
+<button class="h-12 bg-surface-container-lowest hover:bg-surface-container border border-surface-variant/40 rounded-xl font-label-md text-label-md text-on-surface flex items-center justify-center space-x-1.5 active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+<span>ดูใบเสร็จคำสั่งซื้อ (E-Tax)</span>
+</button>
+<button class="h-12 bg-surface-container-lowest hover:bg-surface-container border border-surface-variant/40 rounded-xl font-label-md text-label-md text-secondary hover:text-on-surface flex items-center justify-center space-x-1.5 active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined text-[18px]">assignment_return</span>
+<span>ขอคืนเงิน/คืนสินค้า</span>
+</button>
+</div>
+<p class="text-center font-body-sm text-body-sm text-secondary pt-2">
+          มีข้อสงสัยเกี่ยวกับพัสดุนี้? สายด่วนบริการลูกค้า LUMIÈRE โทร. 02-000-8899 (เปิดทุกวัน 08:00 - 22:00 น.)
+        </p>
+</section>
+</main>
+<!-- Bottom Navigation Bar (Shared Component as dictated in JSON) -->
+<!-- Destination count: 4, mapped contextually with Cart/Tracking intent -->
+<nav aria-label="แถบนำทางหลัก" class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter h-16 bg-surface/90 backdrop-blur-md border-t border-surface-variant/40 shadow-[0_-4px_20px_rgba(0,0,0,0.05)] max-w-md left-1/2 -translate-x-1/2">
+<!-- 1. Home -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Home</span>
+</a>
+<!-- 2. Explore -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined text-[24px]">explore</span>
+<span class="font-label-sm text-label-sm mt-0.5">Explore</span>
+</a>
+<!-- 3. Cart (Active context since user is tracking recently checked-out items) -->
+<a class="flex flex-col items-center justify-center text-primary font-bold py-1 active:scale-95 relative" href="#">
+<div class="relative">
+<span class="material-symbols-outlined text-[24px]" data-weight="fill">shopping_cart</span>
+<span class="absolute -top-1 -right-2 bg-primary text-on-primary text-[9px] font-bold h-4 min-w-[16px] px-1 rounded-full flex items-center justify-center ring-2 ring-surface">3</span>
+</div>
+<span class="font-label-sm text-label-sm mt-0.5">Cart</span>
+</a>
+<!-- 4. Profile -->
+<a class="flex flex-col items-center justify-center text-secondary py-1 hover:text-primary transition-colors duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="font-label-sm text-label-sm mt-0.5">Profile</span>
+</a>
+</nav>
+</div>
+</body></html>

@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+
+<html class="h-full bg-surface" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>LUMIÈRE Concierge Security • Live e-KYC Verification</title>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Plus Jakarta Sans & Sukhumvit / Noto Sans Thai hybrid feel -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&amp;family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary": "#5f5e5e",
+            "surface-bright": "#f7f9fe",
+            "error": "#ba1a1a",
+            "primary-fixed": "#ffdad6",
+            "surface-tint": "#bd111b",
+            "on-tertiary-container": "#fefcff",
+            "on-primary-fixed-variant": "#93000e",
+            "inverse-surface": "#2d3134",
+            "secondary-fixed-dim": "#c8c6c5",
+            "on-tertiary": "#ffffff",
+            "on-error-container": "#93000a",
+            "primary-container": "#dd2e2e",
+            "on-secondary-fixed": "#1c1b1b",
+            "tertiary": "#0058be",
+            "on-tertiary-fixed": "#001a42",
+            "on-surface-variant": "#5c403d",
+            "on-background": "#191c1f",
+            "outline": "#906f6c",
+            "surface-variant": "#e0e2e7",
+            "inverse-on-surface": "#eff1f5",
+            "on-secondary-container": "#636262",
+            "secondary-fixed": "#e5e2e1",
+            "primary-fixed-dim": "#ffb4ac",
+            "primary": "#b90c18",
+            "surface-container-highest": "#e0e2e7",
+            "on-secondary": "#ffffff",
+            "on-primary-container": "#fffbff",
+            "background": "#f7f9fe",
+            "on-secondary-fixed-variant": "#474746",
+            "tertiary-fixed-dim": "#adc6ff",
+            "surface-container-high": "#e6e8ed",
+            "tertiary-fixed": "#d8e2ff",
+            "secondary-container": "#e2dfde",
+            "surface-dim": "#d8dade",
+            "on-error": "#ffffff",
+            "surface": "#f7f9fe",
+            "on-surface": "#191c1f",
+            "error-container": "#ffdad6",
+            "inverse-primary": "#ffb4ac",
+            "outline-variant": "#e5bdb9",
+            "surface-container": "#eceef2",
+            "tertiary-container": "#2170e4",
+            "surface-container-low": "#f2f4f8",
+            "on-primary-fixed": "#410003",
+            "surface-container-lowest": "#ffffff",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed-variant": "#004395"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-2xl": "2rem",
+            "space-lg": "1rem",
+            "gutter-sm": "0.75rem",
+            "space-md": "0.75rem",
+            "space-sm": "0.5rem",
+            "gutter": "1rem",
+            "space-xs": "0.25rem",
+            "margin-lg": "2rem",
+            "space-xl": "1.5rem",
+            "margin": "1rem",
+            "margin-md": "1.5rem"
+          },
+          "fontFamily": {
+            "label-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-lg-mobile": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-sm": ["Plus Jakarta Sans", "Prompt", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "Prompt", "sans-serif"]
+          },
+          "fontSize": {
+            "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-xl-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.025em", "fontWeight": "800" }],
+            "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "headline-lg-mobile": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.005em", "fontWeight": "400" }],
+            "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .material-symbols-outlined.fill-icon {
+      font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+    
+    /* Subtle scanner laser pulse */
+    @keyframes scan-line {
+      0% { top: 12%; opacity: 0.8; }
+      50% { top: 88%; opacity: 1; }
+      100% { top: 12%; opacity: 0.8; }
+    }
+    .scanner-active-beam {
+      animation: scan-line 2.8s ease-in-out infinite;
+    }
+
+    /* Ambient live audio visualizer */
+    @keyframes pulse-wave {
+      0%, 100% { height: 6px; }
+      50% { height: 18px; }
+    }
+    .wave-bar-1 { animation: pulse-wave 1s ease-in-out infinite 0.1s; }
+    .wave-bar-2 { animation: pulse-wave 1s ease-in-out infinite 0.3s; }
+    .wave-bar-3 { animation: pulse-wave 1s ease-in-out infinite 0.2s; }
+    .wave-bar-4 { animation: pulse-wave 1s ease-in-out infinite 0.4s; }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="h-full bg-inverse-surface text-on-surface antialiased overflow-x-hidden select-none font-body-md flex justify-center">
+<!-- Mobile Device Simulation Frame (Max 480px) -->
+<div class="relative w-full max-w-[480px] h-full min-h-screen bg-inverse-surface flex flex-col justify-between overflow-hidden shadow-2xl">
+<!-- 1. TOP PROTOCOL & STATUS HEADER -->
+<header class="relative z-40 w-full px-margin pt-3 pb-2 flex flex-col gap-2 bg-gradient-to-b from-inverse-surface via-inverse-surface/90 to-transparent">
+<!-- Topmost Live Verification Session Pill Banner -->
+<div class="w-full flex items-center justify-between">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-lowest/10 border border-surface-container-lowest/20 backdrop-blur-md">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-surface-container-lowest font-bold">
+            LIVE SECURE e-KYC • CASE #SEC-8821
+          </span>
+</div>
+<!-- Connection Security Tag -->
+<div class="flex items-center gap-1 text-[11px] font-semibold text-emerald-400 bg-emerald-950/40 border border-emerald-500/30 px-2 py-0.5 rounded-full backdrop-blur-sm">
+<span class="material-symbols-outlined text-xs" data-icon="lock">lock</span>
+<span>256-bit TLS</span>
+</div>
+</div>
+<!-- App Header Bar with Brand & Minimize/Audio info -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest/10 border border-surface-container-lowest/20 flex items-center justify-center text-surface-container-lowest">
+<span class="material-symbols-outlined text-lg" data-icon="shield_person">shield_person</span>
+</div>
+<div>
+<h1 class="font-headline-md text-[15px] font-bold tracking-tight text-surface-container-lowest leading-tight">
+              LUMIÈRE CYBER SHIELD
+            </h1>
+<p class="font-label-sm text-label-sm text-secondary-fixed-dim">
+              VIP Customer: คุณ นรินทร์ วัฒนพาณิชย์
+            </p>
+</div>
+</div>
+<div class="flex items-center gap-1.5">
+<!-- Session Timer Badge -->
+<div class="flex items-center gap-1 px-2.5 py-1 rounded-xl bg-inverse-surface/80 border border-surface-container-lowest/15 backdrop-blur-md">
+<span class="material-symbols-outlined text-xs text-primary-fixed-dim" data-icon="timer">timer</span>
+<span class="font-label-md text-label-md text-surface-container-lowest font-mono" id="call-timer">02:45</span>
+</div>
+<!-- Minimize Icon Trigger -->
+<button aria-label="Minimize Call" class="w-8 h-8 rounded-full bg-surface-container-lowest/10 hover:bg-surface-container-lowest/20 active:scale-95 transition flex items-center justify-center text-surface-container-lowest" type="button">
+<span class="material-symbols-outlined text-sm" data-icon="close_fullscreen">close_fullscreen</span>
+</button>
+</div>
+</div>
+</header>
+<!-- 2. MAIN IMMERSIVE LIVE VIDEO CALL STAGE -->
+<main class="relative flex-1 w-full flex flex-col justify-between overflow-hidden">
+<!-- Video Feed Background Layer (Concierge Officer) -->
+<div class="absolute inset-0 z-0 bg-neutral-900">
+<img class="w-full h-full object-cover object-top opacity-95 filter brightness-95" data-alt="A professional Asian female security concierge officer wearing a tailored navy blue luxury LUMIÈRE uniform with embroidered gold security insignia and an official credential lanyard, seated inside a sleek high-tech corporate cybersecurity operations center with soft modern ambient lighting, looking directly into the camera with a warm, confident, and reassuring posture in an ultra-crisp 4K frame." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5tLEgo0qVr9Lw9z7Si-jiJDW_0ITpfYxGTceWiDC8ALKLYF2uks8udOSyW5lXHKpMQfOcLjl5Tf1TrnGz5pYEwmhqQLHw26QtsE0DMnIsyzvV7A-7Wr12JabtLMtNzSC477R0dIrXV7TD6BSbBcWP9bABdXhBchwkSC7wiE2FX-9JXGOkYEOIt5uXBFqkkaYG397XOMPilT5aEj14IFQuQ9ICagM2dVpu_wJ-zqQ"/>
+<!-- Ambient Video Vignette and Scrim for readability -->
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-inverse-surface/20 to-inverse-surface/60 pointer-events-none"></div>
+<!-- Real-time AR Overlay Graphic: Optical Alignment HUD Guide for Thai ID verification -->
+<div class="absolute inset-x-8 top-16 bottom-36 border-2 border-dashed border-surface-container-lowest/25 rounded-2xl pointer-events-none flex flex-col items-center justify-between p-4">
+<!-- Top Left / Right Corner Reticles -->
+<div class="w-full flex justify-between">
+<div class="w-5 h-5 border-t-2 border-l-2 border-emerald-400"></div>
+<div class="w-5 h-5 border-t-2 border-r-2 border-emerald-400"></div>
+</div>
+<!-- Live Scanning Laser Line (Simulated AI OCR) -->
+<div class="absolute inset-x-4 h-[2px] bg-gradient-to-r from-transparent via-emerald-400 to-transparent shadow-[0_0_12px_#34d399] scanner-active-beam"></div>
+<!-- Bottom Corner Reticles -->
+<div class="w-full flex justify-between">
+<div class="w-5 h-5 border-b-2 border-l-2 border-emerald-400"></div>
+<div class="w-5 h-5 border-b-2 border-r-2 border-emerald-400"></div>
+</div>
+</div>
+</div>
+<!-- Live Officer Audio Visualizer & Name Pill (Top Left over video) -->
+<div class="relative z-20 px-margin pt-2 flex flex-col items-start gap-1.5">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-inverse-surface/80 border border-surface-container-lowest/15 backdrop-blur-md shadow-lg">
+<!-- Voice Activity Waveform -->
+<div class="flex items-center gap-0.5 h-4">
+<span class="w-0.5 bg-emerald-400 rounded-full wave-bar-1"></span>
+<span class="w-0.5 bg-emerald-400 rounded-full wave-bar-2"></span>
+<span class="w-0.5 bg-emerald-400 rounded-full wave-bar-3"></span>
+<span class="w-0.5 bg-emerald-400 rounded-full wave-bar-4"></span>
+</div>
+<div class="text-left">
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md font-bold text-surface-container-lowest">
+                พิชชาภา รัตนวิมล (Officer Pitchapa R.)
+              </span>
+<span class="material-symbols-outlined text-sm text-tertiary-container fill-icon" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<span class="font-label-sm text-[10px] text-secondary-fixed-dim block">
+              Certified Concierge Officer • ID: #CS-9941
+            </span>
+</div>
+</div>
+</div>
+<!-- PIP USER CAMERA FEED (Top Right Inset) -->
+<aside aria-label="Customer Front Camera Preview" class="absolute z-30 top-3 right-margin w-28 h-40 rounded-2xl overflow-hidden shadow-2xl border-2 border-emerald-400/80 bg-neutral-800">
+<!-- Self View Placeholder -->
+<img class="w-full h-full object-cover" data-alt="Close-up selfie camera perspective of a well-groomed Thai VIP gentleman customer in a high-end neutral cashmere polo, holding up a blue smart Thai National ID card parallel to his face for live biometric video authentication, soft cinematic home office lighting in luxury setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6v88O0PeNP89tGuIwDMZG5GgnQxjFNUVc4SvtC_zEOsnKprMFE1dSUapopFwDxQJ6St9ZCAeercroAFOoiJZbyMugpTjFxjTPFBt2COu_F0hEHmulY1EuJKGfmKFfI9pNxbuUngH0lfGeqSaPFAJAIc2PfNmeR6zGzyEQC9OUIdFRUqnB9160d84RnlK4ZXopWER5ncNV8NAJQj9qH7PHLCQL17ELVNQ75irL1YA"/>
+<!-- Self Front Face Alignment Guide Oval -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none p-2">
+<div class="w-20 h-28 border border-emerald-400/70 rounded-full flex items-end justify-center pb-1">
+<span class="font-label-sm text-[9px] text-emerald-300 font-medium bg-black/60 px-1 rounded backdrop-blur-xs">
+              ใบหน้าตรง
+            </span>
+</div>
+</div>
+<!-- Camera Label Pill -->
+<div class="absolute top-1 left-1.5 flex items-center gap-1 bg-black/60 px-1.5 py-0.5 rounded-full backdrop-blur-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+<span class="font-label-sm text-[9px] text-white font-semibold">YOU</span>
+</div>
+<!-- Flip Mini Action -->
+<button aria-label="Flip Camera" class="absolute bottom-1 right-1.5 w-6 h-6 rounded-full bg-black/70 hover:bg-black text-white flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[12px]" data-icon="flip_camera_ios">flip_camera_ios</span>
+</button>
+</aside>
+<!-- 3. LIVE GUIDED STEP & INTERACTIVE OCR RECOGNITION OVERLAY CARD -->
+<section class="relative z-30 w-full px-margin pb-3 flex flex-col gap-2 mt-auto">
+<!-- Concierge Audio Prompt Bubble -->
+<div class="w-full bg-inverse-surface/85 border border-surface-container-lowest/15 backdrop-blur-xl p-3 rounded-2xl shadow-xl flex items-start gap-2.5">
+<div class="w-7 h-7 rounded-full bg-primary/20 text-primary-fixed-dim flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-base" data-icon="support_agent">support_agent</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-[11px] uppercase tracking-wide text-primary-fixed-dim font-bold">
+                คำแนะนำจากเจ้าหน้าที่รักษาความปลอดภัย
+              </span>
+<span class="font-label-sm text-[10px] text-secondary-fixed-dim">กำลังพูด</span>
+</div>
+<p class="font-body-sm text-body-sm text-surface-container-lowest font-medium mt-0.5">
+              “กรุณาถือบัตรประชาชนแนบข้างใบหน้า และขยับบัตรให้สะท้อนแสงโฮโลแกรมเล็กน้อย เพื่อระบบอ่านชิปความปลอดภัยค่ะ”
+            </p>
+</div>
+</div>
+<!-- e-KYC Stage & Realtime AI Validation Checklist -->
+<div class="w-full bg-surface-container-lowest/95 backdrop-blur-md rounded-2xl p-3.5 shadow-xl border border-surface-variant/40">
+<!-- Progress Step Pill -->
+<div class="flex items-center justify-between mb-2 pb-2 border-b border-surface-container">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-bold">
+                ขั้นตอนที่ 2 จาก 3
+              </span>
+<span class="font-label-md text-label-md font-bold text-on-surface">
+                แสดงบัตรประชาชนคู่ใบหน้า
+              </span>
+</div>
+<span class="font-label-sm text-label-sm font-bold text-emerald-600 flex items-center gap-0.5">
+<span class="material-symbols-outlined text-xs animate-spin" data-icon="sync">sync</span> AI 99.4%
+            </span>
+</div>
+<!-- Micro Checklist Steps -->
+<div class="space-y-1.5">
+<!-- Step 1: Checked -->
+<div class="flex items-center justify-between py-1 px-2 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<div class="w-4 h-4 rounded-full bg-emerald-500 text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[11px] font-bold" data-icon="check">check</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">
+                  ยืนยันบุคคลมีชีวิตจริง (Facial Liveness Verified)
+                </span>
+</div>
+<span class="font-label-sm text-[10px] text-emerald-700 bg-emerald-100 px-1.5 py-0.5 rounded font-semibold">สำเร็จ</span>
+</div>
+<!-- Step 2: Currently Active / Scanning -->
+<div class="flex items-center justify-between py-1 px-2 rounded-lg bg-primary-fixed/40 border border-primary-fixed">
+<div class="flex items-center gap-2">
+<div class="relative flex h-4 w-4 items-center justify-center">
+<span class="animate-ping absolute inline-flex h-3 w-3 rounded-full bg-primary opacity-60"></span>
+<span class="material-symbols-outlined text-sm text-primary" data-icon="document_scanner">document_scanner</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface font-bold">
+                  สแกนชิปและโฮโลแกรมบัตร ปชช. (Scanning Chip)
+                </span>
+</div>
+<span class="font-label-sm text-[10px] text-primary font-bold animate-pulse">กำลังสแกน...</span>
+</div>
+<!-- Step 3: Pending -->
+<div class="flex items-center justify-between py-1 px-2 rounded-lg opacity-60">
+<div class="flex items-center gap-2">
+<div class="w-4 h-4 rounded-full border border-secondary flex items-center justify-center">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">
+                  ลงนามบันทึกคำขอยกเลิกระงับบัญชี (Digital Signature)
+                </span>
+</div>
+<span class="font-label-sm text-[10px] text-secondary">รอขั้นตอนถัดไป</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. FLOATING IN-CALL ACTION CONTROL TOOLBAR -->
+<div class="relative z-40 w-full px-margin pb-3 pt-1">
+<div class="w-full bg-inverse-surface/95 border border-surface-container-lowest/20 rounded-2xl p-2.5 backdrop-blur-xl shadow-2xl flex items-center justify-between">
+<!-- Mic Toggle Button -->
+<button aria-label="Toggle Microphone" class="flex flex-col items-center gap-1 px-2 py-1 rounded-xl hover:bg-surface-container-lowest/15 active:scale-95 transition text-surface-container-lowest" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest/15 flex items-center justify-center text-surface-container-lowest">
+<span class="material-symbols-outlined text-lg" data-icon="mic">mic</span>
+</div>
+<span class="font-label-sm text-[10px] font-medium text-surface-container-lowest">ปิดเสียง</span>
+</button>
+<!-- Camera Switch Toggle -->
+<button aria-label="Flip to Document Camera" class="flex flex-col items-center gap-1 px-2 py-1 rounded-xl hover:bg-surface-container-lowest/15 active:scale-95 transition text-surface-container-lowest" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest/15 flex items-center justify-center text-surface-container-lowest">
+<span class="material-symbols-outlined text-lg" data-icon="cameraswitch">cameraswitch</span>
+</div>
+<span class="font-label-sm text-[10px] font-medium text-surface-container-lowest">สลับกล้อง</span>
+</button>
+<!-- Torch Light Toggle -->
+<button aria-label="Toggle Flashlight" class="flex flex-col items-center gap-1 px-2 py-1 rounded-xl hover:bg-surface-container-lowest/15 active:scale-95 transition text-surface-container-lowest" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest/15 flex items-center justify-center text-surface-container-lowest">
+<span class="material-symbols-outlined text-lg" data-icon="flashlight_on">flashlight_on</span>
+</div>
+<span class="font-label-sm text-[10px] font-medium text-surface-container-lowest">เปิดไฟส่องบัตร</span>
+</button>
+<!-- Secure Document Attachment / Chat -->
+<button aria-label="Open Secure Chat" class="relative flex flex-col items-center gap-1 px-2 py-1 rounded-xl hover:bg-surface-container-lowest/15 active:scale-95 transition text-surface-container-lowest" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest/15 flex items-center justify-center text-surface-container-lowest">
+<span class="material-symbols-outlined text-lg" data-icon="chat">chat</span>
+</div>
+<!-- Notification Dot for Officer Message -->
+<span class="absolute top-1 right-3 w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-[10px] font-medium text-surface-container-lowest">แชทส่งเอกสาร</span>
+</button>
+<!-- End Call Button (Primary Alert Coral) -->
+<button aria-label="End Video Call" class="flex flex-col items-center gap-1 px-2 py-1 rounded-xl active:scale-95 transition text-surface-container-lowest" type="button">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white shadow-md shadow-primary/40">
+<span class="material-symbols-outlined text-lg" data-icon="call_end">call_end</span>
+</div>
+<span class="font-label-sm text-[10px] font-medium text-primary-fixed">วางสาย</span>
+</button>
+</div>
+</div>
+</main>
+<!-- 5. REGULATORY COMPLIANCE FOOTER & SECURITY GUARANTEE -->
+<footer class="relative z-40 w-full px-margin pb-3 pt-1 text-center bg-inverse-surface border-t border-surface-container-lowest/10">
+<div class="flex items-center justify-center gap-1.5 text-secondary-fixed-dim">
+<span class="material-symbols-outlined text-xs text-emerald-400" data-icon="verified_user">verified_user</span>
+<span class="font-label-sm text-[10px] tracking-tight">
+          มาตรฐาน e-KYC กำกับโดย ธปท. &amp; สพร. (BOT &amp; DGA Standard) • บันทึกวิดีโอเพื่อการตรวจสอบความปลอดภัย
+        </span>
+</div>
+</footer>
+</div>
+<!-- Micro Interaction Script for Session Timer -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      let seconds = 165; // 02:45
+      const timerElement = document.getElementById('call-timer');
+      
+      setInterval(() => {
+        seconds++;
+        const mins = Math.floor(seconds / 60);
+        const remSecs = seconds % 60;
+        const formatted = `${String(mins).padStart(2, '0')}:${String(remSecs).padStart(2, '0')}`;
+        if (timerElement) {
+          timerElement.textContent = formatted;
+        }
+      }, 1000);
+    });
+  </script>
+</body></html>

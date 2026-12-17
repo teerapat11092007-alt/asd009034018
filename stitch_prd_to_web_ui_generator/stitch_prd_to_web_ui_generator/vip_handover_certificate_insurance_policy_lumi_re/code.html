@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUMIÈRE - เอกสารรับรองการส่งมอบและกรมธรรม์ประกันภัย VIP</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Playfair+Display:ital,wght@0,600;0,800;1,600&amp;family=Noto+Sans+Thai:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration with Design System Tokens -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-tertiary-fixed": "#001a42",
+            "secondary-fixed": "#e5e2e1",
+            "surface-dim": "#d8dade",
+            "on-primary-fixed": "#410003",
+            "surface-container": "#eceef2",
+            "on-secondary-container": "#636262",
+            "background": "#f7f9fe",
+            "on-secondary-fixed": "#1c1b1b",
+            "primary-fixed-dim": "#ffb4ac",
+            "outline-variant": "#e5bdb9",
+            "tertiary-fixed": "#d8e2ff",
+            "on-error": "#ffffff",
+            "surface-tint": "#bd111b",
+            "surface-container-lowest": "#ffffff",
+            "secondary": "#5f5e5e",
+            "on-surface": "#191c1f",
+            "inverse-primary": "#ffb4ac",
+            "surface-container-low": "#f2f4f8",
+            "secondary-fixed-dim": "#c8c6c5",
+            "surface": "#f7f9fe",
+            "primary-container": "#dd2e2e",
+            "on-background": "#191c1f",
+            "on-error-container": "#93000a",
+            "tertiary": "#0058be",
+            "surface-container-highest": "#e0e2e7",
+            "surface-container-high": "#e6e8ed",
+            "error-container": "#ffdad6",
+            "on-surface-variant": "#5c403d",
+            "on-primary": "#ffffff",
+            "tertiary-fixed-dim": "#adc6ff",
+            "on-primary-container": "#fffbff",
+            "on-secondary": "#ffffff",
+            "tertiary-container": "#2170e4",
+            "inverse-on-surface": "#eff1f5",
+            "surface-bright": "#f7f9fe",
+            "on-tertiary-fixed-variant": "#004395",
+            "secondary-container": "#e2dfde",
+            "primary": "#b90c18",
+            "primary-fixed": "#ffdad6",
+            "on-tertiary-container": "#fefcff",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed-variant": "#93000e",
+            "surface-variant": "#e0e2e7",
+            "error": "#ba1a1a",
+            "on-secondary-fixed-variant": "#474746",
+            "inverse-surface": "#2d3134",
+            "outline": "#906f6c"
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          spacing: {
+            "space-lg": "1rem",
+            "space-2xl": "2rem",
+            "space-md": "0.75rem",
+            "space-xs": "0.25rem",
+            "margin-md": "1.5rem",
+            "margin": "1rem",
+            "gutter-sm": "0.75rem",
+            "space-xl": "1.5rem",
+            "margin-lg": "2rem",
+            "space-sm": "0.5rem",
+            "gutter": "1rem"
+          },
+          fontFamily: {
+            "body-md": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "label-sm": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-md": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-xl-mobile": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-lg-mobile": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "serif-luxury": ["Playfair Display", "serif"]
+          },
+          fontSize: {
+            "body-md": ["14px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "400" }],
+            "label-lg": ["15px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "600" }],
+            "headline-xl": ["36px", { lineHeight: "44px", letterSpacing: "-0.03em", fontWeight: "800" }],
+            "label-sm": ["10px", { lineHeight: "12px", letterSpacing: "0.04em", fontWeight: "700" }],
+            "body-lg": ["16px", { lineHeight: "24px", letterSpacing: "-0.005em", fontWeight: "400" }],
+            "headline-md": ["18px", { lineHeight: "24px", letterSpacing: "-0.01em", fontWeight: "700" }],
+            "headline-lg": ["28px", { lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "700" }],
+            "headline-xl-mobile": ["28px", { lineHeight: "34px", letterSpacing: "-0.025em", fontWeight: "800" }],
+            "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "600" }],
+            "body-sm": ["12px", { lineHeight: "16px", letterSpacing: "0.005em", fontWeight: "400" }],
+            "headline-lg-mobile": ["22px", { lineHeight: "28px", letterSpacing: "-0.015em", fontWeight: "700" }]
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .gold-foil {
+      background: linear-gradient(135deg, #fce8a6 0%, #d4af37 45%, #aa771c 80%, #ffd700 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .certificate-border {
+      background-image: repeating-linear-gradient(45deg, #d4af37, #d4af37 8px, #ffffff 8px, #ffffff 16px);
+    }
+    .custom-scroll::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased font-body-md text-body-md min-h-screen pb-36 selection:bg-primary selection:text-on-primary">
+<!-- TOP APP BAR (FROSTED GLASS EFFECT) -->
+<header class="fixed top-0 left-0 w-full z-40 bg-surface/90 backdrop-blur-md h-14 flex items-center justify-between px-margin shadow-sm">
+<div class="flex items-center space-x-2">
+<button aria-label="กลับสู่หน้าก่อนหน้า" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container active:scale-95 transition-transform duration-100 ease-out" onclick="history.back()">
+<span class="material-symbols-outlined text-[22px]">arrow_back</span>
+</button>
+<div>
+<h1 class="font-headline-md text-headline-md font-bold tracking-tight text-on-surface leading-tight">เอกสารรับรอง &amp; กรมธรรม์ VIP</h1>
+<p class="font-label-sm text-label-sm text-secondary tracking-wider">ORDER #LMR-8899VIP</p>
+</div>
+</div>
+<div class="flex items-center space-x-1">
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container active:scale-95 transition-transform duration-100 ease-out" onclick="alert('กำลังดาวน์โหลดไฟล์ PDF ใบรับรองอย่างเป็นทางการ...')" title="แชร์หรือส่งต่อเอกสาร">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+</header>
+<!-- MAIN SCROLLABLE CONTENT CANVAS -->
+<main class="pt-16 px-margin space-y-4 max-w-md mx-auto">
+<!-- STATUS BANNER PILL -->
+<div class="bg-surface-container-lowest p-3 rounded-xl border border-surface-container shadow-sm flex items-center justify-between">
+<div class="flex items-center space-x-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-md text-label-md text-on-surface font-bold">VIP HANDOVER SEALED</span>
+</div>
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-2.5 py-1 rounded-full uppercase tracking-wider">
+        Officially Verified
+      </span>
+</div>
+<!-- 1. OFFICIAL CERTIFICATE OF HANDOVER & AUTHENTICITY -->
+<section class="relative bg-inverse-surface text-inverse-on-surface rounded-xl p-5 shadow-sm overflow-hidden border border-[#d4af37]/40">
+<!-- Watermark / Geometric Luxury Backing -->
+<div class="absolute -right-12 -bottom-12 w-48 h-48 opacity-5 pointer-events-none rounded-full border-8 border-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[140px] text-white">verified</span>
+</div>
+<!-- Certificate Header -->
+<div class="text-center pb-4 border-b border-white/10 relative">
+<div class="inline-flex items-center space-x-1.5 px-3 py-0.5 rounded-full bg-white/10 text-white font-label-sm text-label-sm tracking-widest uppercase mb-1">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<span>LUMIÈRE ATELIER CERTIFIED</span>
+</div>
+<h2 class="font-serif-luxury text-xl font-bold tracking-tight text-white mt-1">CERTIFICATE OF HANDOVER &amp; AUTHENTICITY</h2>
+<p class="font-body-sm text-body-sm text-secondary-fixed-dim">หนังสือสำคัญรับรองการส่งมอบกรรมสิทธิ์และสินค้าแท้ 100%</p>
+<p class="font-label-sm text-label-sm text-[#d4af37] tracking-wider mt-1 font-mono">REF: #CERT-2024-8899-VIP</p>
+</div>
+<!-- Certificate Content Grid -->
+<div class="py-4 space-y-3 font-body-sm text-body-sm text-secondary-fixed">
+<div class="flex justify-between items-start border-b border-white/5 pb-2">
+<span class="text-secondary-fixed-dim font-label-md text-label-md">ผู้รับมอบสิทธิ์ (Client):</span>
+<div class="text-right">
+<span class="font-label-lg text-label-lg text-white font-bold block">คุณ นรินทร์ วัฒนพาณิชย์</span>
+<span class="font-label-sm text-label-sm text-[#d4af37] tracking-wider">VIP ELITE CLIENTELE</span>
+</div>
+</div>
+<div class="flex justify-between items-start border-b border-white/5 pb-2">
+<span class="text-secondary-fixed-dim font-label-md text-label-md">เวลา &amp; สถานที่ส่งมอบ:</span>
+<div class="text-right text-white">
+<span class="font-body-sm text-body-sm font-semibold block">วันนี้, 14:40 น.</span>
+<span class="font-body-sm text-body-sm text-secondary-fixed-dim">เพนต์เฮาส์ ดูเพล็กซ์ ชั้น 42 (สุขุมวิท 24)</span>
+</div>
+</div>
+<div class="flex justify-between items-start border-b border-white/5 pb-2">
+<span class="text-secondary-fixed-dim font-label-md text-label-md">เจ้าหน้าที่รับรอง (Lead Concierge):</span>
+<div class="text-right text-white">
+<span class="font-body-sm text-body-sm font-bold block">คุณ ภัทรดนัย ว.</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed-dim">ESC-041 • Private Concierge Lead</span>
+</div>
+</div>
+<!-- Cryptographic Proof Hash -->
+<div class="pt-1">
+<div class="flex items-center justify-between text-secondary-fixed-dim mb-1">
+<span class="font-label-sm text-label-sm uppercase flex items-center space-x-1">
+<span class="material-symbols-outlined text-[13px]">lock</span>
+<span>SHA-256 Ledger Hash</span>
+</span>
+<span class="font-label-sm text-label-sm text-emerald-400 font-mono">Verified Immutable</span>
+</div>
+<div class="bg-black/30 p-2 rounded-lg font-mono text-[10px] text-white/70 break-all border border-white/10 select-all leading-relaxed">
+            e89b4f9103c80a52df491c7849e7fa1b0219c0b11c97a827d04899c73024c088
+          </div>
+</div>
+</div>
+<!-- Watermarked Luxury Stamp Footer -->
+<div class="pt-3 border-t border-white/10 flex items-center justify-between">
+<div class="flex items-center space-x-2">
+<div class="w-7 h-7 rounded-full bg-[#d4af37]/20 border border-[#d4af37] flex items-center justify-center text-[#d4af37]">
+<span class="material-symbols-outlined text-[16px]">fingerprint</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-white font-bold block">GENUINE ATELIER ORIGIN</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed-dim">Inspected &amp; Documented</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-[#d4af37] border border-[#d4af37]/50 px-2 py-0.5 rounded uppercase">
+          SEALED &amp; BOUND
+        </span>
+</div>
+</section>
+<!-- 2. VALUABLES INSURANCE POLICY SUMMARY -->
+<section class="bg-surface-container-lowest rounded-xl p-4 shadow-sm border border-surface-container">
+<div class="flex items-center justify-between pb-3 border-b border-surface-container">
+<div class="flex items-center space-x-2">
+<div class="w-8 h-8 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">security</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold">กรมธรรม์ความคุ้มครองพิเศษ</h3>
+<p class="font-label-sm text-label-sm text-secondary">Lloyd's Specie &amp; Fine Art Syndicate</p>
+</div>
+</div>
+<span class="bg-emerald-50 text-emerald-700 border border-emerald-200 font-label-sm text-label-sm px-2.5 py-1 rounded-full font-bold">
+          ACTIVE • คุ้มครองทันที
+        </span>
+</div>
+<!-- Policy Key Metadata -->
+<div class="grid grid-cols-2 gap-2 my-3 text-left">
+<div class="p-2.5 rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-secondary block">เลขที่กรมธรรม์</span>
+<span class="font-label-md text-label-md text-on-surface font-mono font-bold">#VIP-SEC-9981-LMR</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-secondary block">ระยะเวลาคุ้มครอง</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">1 ปีเต็ม (มีผลทันที)</span>
+</div>
+</div>
+<!-- Insured Items Breakdown Cards -->
+<div class="space-y-2 pt-1">
+<span class="font-label-md text-label-md text-secondary font-bold uppercase tracking-wider block">รายการทรัพย์สินที่คุ้มครอง</span>
+<!-- Item 1: Vanguard Skeleton Watch -->
+<div class="p-3 rounded-lg border border-surface-container flex items-center justify-between">
+<div class="flex items-center space-x-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[22px]">watch</span>
+</div>
+<div>
+<p class="font-label-md text-label-md font-bold text-on-surface">Vanguard Skeleton Rose Gold 18K</p>
+<p class="font-body-sm text-body-sm text-secondary">Ref. VG-889 • Serial #08/25</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-md text-label-md font-bold text-on-surface">฿1,350,000</span>
+<span class="font-label-sm text-label-sm text-secondary block">ทุนคุ้มครอง</span>
+</div>
+</div>
+<!-- Item 2: Perfume Extrait -->
+<div class="p-3 rounded-lg border border-surface-container flex items-center justify-between">
+<div class="flex items-center space-x-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[22px]">science</span>
+</div>
+<div>
+<p class="font-label-md text-label-md font-bold text-on-surface">Santal Impérial Extrait 100ml</p>
+<p class="font-body-sm text-body-sm text-secondary">Batch #LMR-77 (สลักชื่อ N.W.)</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-md text-label-md font-bold text-on-surface">฿74,500</span>
+<span class="font-label-sm text-label-sm text-secondary block">ทุนคุ้มครอง</span>
+</div>
+</div>
+<!-- Item 3: Leather Case -->
+<div class="p-3 rounded-lg border border-surface-container flex items-center justify-between">
+<div class="flex items-center space-x-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[22px]">inventory_2</span>
+</div>
+<div>
+<p class="font-label-md text-label-md font-bold text-on-surface">Bespoke Leather Watch Case</p>
+<p class="font-body-sm text-body-sm text-secondary">อุปกรณ์เสริมแท้ระดับ Atellier</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-md text-label-md font-bold text-emerald-600">รวมในกรมธรรม์</span>
+<span class="font-label-sm text-label-sm text-secondary block">Full Cover</span>
+</div>
+</div>
+</div>
+<!-- Total Insured Sum Highlight -->
+<div class="mt-4 p-3 rounded-xl bg-surface-container flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider block">วงเงินเอาประกันภัยรวม (Sum Insured)</span>
+<span class="font-body-sm text-body-sm text-on-surface">คุ้มครองสูญหาย เสียหาย หรือโจรกรรม</span>
+</div>
+<div class="text-right font-headline-md text-headline-md text-on-surface font-extrabold">
+          ฿2,000,000
+        </div>
+</div>
+</section>
+<!-- 3. OFFICIAL FINANCIAL RECEIPT & E-TAX INVOICE -->
+<section class="bg-surface-container-lowest rounded-xl p-4 shadow-sm border border-surface-container">
+<div class="flex items-center justify-between pb-3 border-b border-surface-container">
+<div class="flex items-center space-x-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container text-on-surface flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">receipt_long</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold">ใบเสร็จ &amp; ใบกำกับภาษีอิเล็กทรอนิกส์</h3>
+<p class="font-label-sm text-label-sm text-secondary">e-Tax Invoice by RD Certified</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-secondary block font-mono">INV-202410-0988</span>
+<span class="font-label-sm text-label-sm text-emerald-600 font-bold">PAID IN FULL</span>
+</div>
+</div>
+<div class="text-[11px] text-secondary py-2 border-b border-surface-container space-y-0.5">
+<p><span class="font-semibold text-on-surface">ผู้ออก:</span> บริษัท ลูมิแยร์ ลักชัวรี รีเทล จำกัด (สำนักงานใหญ่)</p>
+<p><span class="font-semibold text-on-surface">เลขประจำตัวผู้เสียภาษี:</span> 0105562098821</p>
+<p><span class="font-semibold text-on-surface">ลูกค้า:</span> คุณ นรินทร์ วัฒนพาณิชย์ (Tax ID: 1100500293811)</p>
+</div>
+<!-- Detailed Breakdown -->
+<div class="py-3 space-y-2 border-b border-surface-container font-body-sm text-body-sm">
+<div class="flex justify-between">
+<span class="text-secondary">ราคาสินค้ารวม (Subtotal):</span>
+<span class="font-semibold text-on-surface">฿1,454,500</span>
+</div>
+<div class="flex justify-between text-primary">
+<span>สิทธิพิเศษคูปอง VIP Elite (LUMIÈRE-ELITE):</span>
+<span>-฿25,000</span>
+</div>
+<div class="flex justify-between text-primary">
+<span>แต้มสะสมแลกส่วนลด (50,000 Points):</span>
+<span>-฿5,000</span>
+</div>
+<div class="flex justify-between text-secondary">
+<span>บริการคุ้มกัน White-Glove Armored Escort:</span>
+<span class="text-emerald-600 font-semibold">อภินันทนาการ (ปกติ ฿35,000)</span>
+</div>
+<div class="flex justify-between text-secondary text-[12px] pt-1 border-t border-surface-container-low">
+<span>ภาษีมูลค่าเพิ่ม VAT 7% (รวมในยอดชำระ):</span>
+<span>฿93,186.92</span>
+</div>
+</div>
+<!-- Net Grand Total -->
+<div class="pt-3 flex items-baseline justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold block">ยอดสุทธิที่ชำระแล้ว (Net Total)</span>
+<span class="font-label-sm text-label-sm text-secondary">Bangkok Bank Visa Infinite (•••• 4092)</span>
+</div>
+<div class="text-right">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary">฿1,424,500</span>
+<span class="font-label-sm text-label-sm text-emerald-600 block flex items-center justify-end space-x-1">
+<span class="material-symbols-outlined text-[13px]">lock</span>
+<span>2FA Auth Verified</span>
+</span>
+</div>
+</div>
+</section>
+<!-- 4. JOINT SIGNATURES & VERIFICATION STAMP -->
+<section class="bg-surface-container-lowest rounded-xl p-4 shadow-sm border border-surface-container space-y-4">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-primary text-[20px]">draw</span>
+<h4 class="font-headline-md text-headline-md text-on-surface font-bold">ลายมือชื่ออิเล็กทรอนิกส์ &amp; การรับรอง</h4>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<!-- Client Signature Block -->
+<div class="p-3 rounded-xl bg-surface-container-low border border-surface-container flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary block uppercase">ลายเซ็นผู้รับมอบกรรมสิทธิ์</span>
+<!-- Stylized Signature Display -->
+<div class="h-14 flex items-center justify-center font-serif-luxury text-xl italic text-on-surface font-bold tracking-wider select-none">
+              Narin W.
+            </div>
+</div>
+<div class="pt-2 border-t border-surface-container text-center">
+<span class="font-label-sm text-label-sm text-on-surface font-bold block">คุณ นรินทร์ วัฒนพาณิชย์</span>
+<span class="font-label-sm text-label-sm text-emerald-600">e-Signed • 14:40 น.</span>
+</div>
+</div>
+<!-- Concierge Officer Signature Block -->
+<div class="p-3 rounded-xl bg-surface-container-low border border-surface-container flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary block uppercase">เจ้าหน้าที่ผู้ส่งมอบและตรวจสอบ</span>
+<div class="h-14 flex items-center justify-center font-serif-luxury text-xl italic text-secondary font-bold tracking-wider select-none">
+              P. Wuttikorn
+            </div>
+</div>
+<div class="pt-2 border-t border-surface-container text-center">
+<span class="font-label-sm text-label-sm text-on-surface font-bold block">คุณ ภัทรดนัย ว. (ESC-041)</span>
+<span class="font-label-sm text-label-sm text-secondary">Verified Officer</span>
+</div>
+</div>
+</div>
+<!-- QR Code Live Verification Badge -->
+<div class="p-3 rounded-xl bg-surface-container flex items-center space-x-3">
+<!-- Mock QR Box -->
+<div class="w-14 h-14 bg-white p-1 rounded-lg border border-surface-container shrink-0 flex items-center justify-center">
+<div class="grid grid-cols-4 gap-0.5 w-full h-full p-0.5">
+<div class="bg-on-surface rounded-xs"></div>
+<div class="bg-on-surface rounded-xs"></div>
+<div class="bg-transparent"></div>
+<div class="bg-on-surface rounded-xs"></div>
+<div class="bg-on-surface rounded-xs"></div>
+<div class="bg-transparent"></div>
+<div class="bg-on-surface rounded-xs"></div>
+<div class="bg-on-surface rounded-xs"></div>
+<div class="bg-transparent"></div>
+<div class="bg-on-surface rounded-xs"></div>
+<div class="bg-on-surface rounded-xs"></div>
+<div class="bg-transparent"></div>
+<div class="bg-on-surface rounded-xs"></div>
+<div class="bg-transparent"></div>
+<div class="bg-on-surface rounded-xs"></div>
+<div class="bg-on-surface rounded-xs"></div>
+</div>
+</div>
+<div class="flex-1">
+<p class="font-label-md text-label-md font-bold text-on-surface">สแกนเพื่อตรวจสอบสถานะแบบเรียลไทม์</p>
+<p class="font-body-sm text-body-sm text-secondary leading-tight">บันทึกบนฐานข้อมูลกลาง LUMIÈRE Atelier &amp; Lloyd’s Registry เรียบร้อยแล้ว</p>
+</div>
+</div>
+</section>
+<!-- ASSISTANCE & VIP CONCIERGE HOTLINE -->
+<div class="p-3 rounded-xl bg-surface-container-low flex items-center justify-between text-secondary">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-[20px]">support_agent</span>
+<span class="font-body-sm text-body-sm">VIP Dedicated Hotlines 24/7</span>
+</div>
+<a class="font-label-md text-label-md text-primary font-bold" href="tel:+6620008899">โทร 02-000-8899</a>
+</div>
+</main>
+<!-- STICKY BOTTOM ACTION CONTROLS (HIGH CONVERSION / VALUE SECURE) -->
+<aside class="fixed bottom-0 left-0 w-full z-50 bg-surface/95 backdrop-blur-md px-margin py-3 border-t border-surface-variant/40 shadow-[0_-4px_20px_rgba(0,0,0,0.06)]">
+<div class="max-w-md mx-auto space-y-2">
+<!-- Primary Action: Download PDF -->
+<button class="w-full h-[50px] bg-primary-container text-on-primary-container font-label-lg text-label-lg font-bold rounded-xl flex items-center justify-center space-x-2 shadow-sm active:scale-[0.98] transition-transform duration-100 ease-out" onclick="downloadDocument()">
+<span class="material-symbols-outlined text-[22px]">download</span>
+<span>ดาวน์โหลดเอกสาร PDF (Download Certificate &amp; Policy)</span>
+</button>
+<!-- Secondary Dual Actions -->
+<div class="grid grid-cols-2 gap-2">
+<button class="h-10 bg-surface-container text-on-surface font-label-md text-label-md font-semibold rounded-xl flex items-center justify-center space-x-1.5 hover:bg-surface-container-high active:scale-[0.98] transition-transform" onclick="emailReceipt()">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+<span>ส่งเข้าอีเมล</span>
+</button>
+<button class="h-10 border border-outline text-on-surface font-label-md text-label-md font-semibold rounded-xl flex items-center justify-center space-x-1.5 hover:bg-surface-container-low active:scale-[0.98] transition-transform" onclick="window.location.href='#home'">
+<span class="material-symbols-outlined text-[18px]">home</span>
+<span>กลับสู่หน้าหลัก</span>
+</button>
+</div>
+</div>
+</aside>
+<!-- Lightweight Script for Interaction Feedback -->
+<script>
+    function downloadDocument() {
+      const btn = event.currentTarget;
+      const originalText = btn.innerHTML;
+      btn.innerHTML = `<span class="material-symbols-outlined animate-spin text-[20px]">sync</span><span>กำลังเตรียมเอกสารฉบับสมบูรณ์...</span>`;
+      setTimeout(() => {
+        btn.innerHTML = `<span class="material-symbols-outlined text-[20px]">check_circle</span><span>บันทึกไฟล์เรียบร้อยแล้ว</span>`;
+        setTimeout(() => {
+          btn.innerHTML = originalText;
+        }, 2200);
+      }, 1200);
+    }
+
+    function emailReceipt() {
+      alert("ระบบได้จัดส่งเอกสารรับรอง กรมธรรม์ และใบกำกับภาษีไปยัง narin.w@wattana-holdings.co.th เรียบร้อยแล้ว");
+    }
+  </script>
+</body></html>

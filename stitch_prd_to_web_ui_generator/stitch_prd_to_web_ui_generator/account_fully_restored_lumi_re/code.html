@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ปลดล็อกและคืนสิทธิ์สำเร็จ - LUMIÈRE</title>
+<!-- Google Fonts: Plus Jakarta Sans & Prompt for Thai elegance -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS with Container Queries -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-surface": "#2d3134",
+            "on-primary-fixed": "#410003",
+            "primary-fixed-dim": "#ffb4ac",
+            "surface-dim": "#d8dade",
+            "primary": "#b90c18",
+            "tertiary": "#0058be",
+            "primary-fixed": "#ffdad6",
+            "error-container": "#ffdad6",
+            "outline": "#906f6c",
+            "on-error-container": "#93000a",
+            "secondary": "#5f5e5e",
+            "secondary-fixed": "#e5e2e1",
+            "surface-container-highest": "#e0e2e7",
+            "on-secondary-container": "#636262",
+            "on-tertiary": "#ffffff",
+            "on-secondary-fixed": "#1c1b1b",
+            "tertiary-fixed-dim": "#adc6ff",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary-fixed": "#001a42",
+            "on-background": "#191c1f",
+            "tertiary-container": "#2170e4",
+            "on-tertiary-container": "#fefcff",
+            "surface-bright": "#f7f9fe",
+            "secondary-fixed-dim": "#c8c6c5",
+            "primary-container": "#dd2e2e",
+            "error": "#ba1a1a",
+            "surface-container": "#eceef2",
+            "surface-container-high": "#e6e8ed",
+            "on-secondary": "#ffffff",
+            "on-secondary-fixed-variant": "#474746",
+            "on-primary-fixed-variant": "#93000e",
+            "on-primary": "#ffffff",
+            "background": "#f7f9fe",
+            "on-surface-variant": "#5c403d",
+            "surface-tint": "#bd111b",
+            "tertiary-fixed": "#d8e2ff",
+            "on-tertiary-fixed-variant": "#004395",
+            "outline-variant": "#e5bdb9",
+            "on-primary-container": "#fffbff",
+            "surface-container-low": "#f2f4f8",
+            "secondary-container": "#e2dfde",
+            "surface-variant": "#e0e2e7",
+            "surface": "#f7f9fe",
+            "on-error": "#ffffff",
+            "inverse-primary": "#ffb4ac",
+            "inverse-on-surface": "#eff1f5",
+            "on-surface": "#191c1f"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin-lg": "2rem",
+            "space-xl": "1.5rem",
+            "space-md": "0.75rem",
+            "space-xs": "0.25rem",
+            "margin-md": "1.5rem",
+            "gutter-sm": "0.75rem",
+            "margin": "1rem",
+            "space-lg": "1rem",
+            "gutter": "1rem",
+            "space-2xl": "2rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Plus Jakarta Sans", "Prompt"],
+            "body-lg": ["Plus Jakarta Sans", "Prompt"],
+            "headline-xl": ["Plus Jakarta Sans", "Prompt"],
+            "headline-lg-mobile": ["Plus Jakarta Sans", "Prompt"],
+            "body-md": ["Plus Jakarta Sans", "Prompt"],
+            "headline-md": ["Plus Jakarta Sans", "Prompt"],
+            "headline-xl-mobile": ["Plus Jakarta Sans", "Prompt"],
+            "body-sm": ["Plus Jakarta Sans", "Prompt"],
+            "headline-lg": ["Plus Jakarta Sans", "Prompt"],
+            "label-md": ["Plus Jakarta Sans", "Prompt"],
+            "label-lg": ["Plus Jakarta Sans", "Prompt"]
+          },
+          "fontSize": {
+            "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "headline-lg-mobile": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-xl-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.025em", "fontWeight": "800" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.005em", "fontWeight": "400" }],
+            "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', 'Prompt', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    @keyframes pulse-subtle {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.04); opacity: 0.9; }
+    }
+    .animate-glow {
+      animation: pulse-subtle 3s ease-in-out infinite;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen pb-24 selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- ================= TOP APP BAR (from Shared Components JSON) ================= -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-margin h-14 bg-surface/90 backdrop-blur-md shadow-sm border-b border-surface-variant/40">
+<!-- Leading Icon / Action -->
+<div class="flex items-center gap-space-sm">
+<button aria-label="Menu" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container active:scale-95 transition-transform duration-100 ease-out text-on-surface">
+<span class="material-symbols-outlined text-[22px]">menu</span>
+</button>
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-surface-container-high border border-outline-variant/40">
+<span class="material-symbols-outlined text-[13px] text-tertiary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-sm text-label-sm text-secondary tracking-wider">#SEC-8821</span>
+</div>
+</div>
+<!-- Center Brand Logo -->
+<div class="text-center">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold tracking-tight text-on-surface">LUMIÈRE</span>
+</div>
+<!-- Trailing Action / Shopping Bag with active status -->
+<div class="flex items-center gap-1">
+<button aria-label="Shopping Bag" class="relative w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container active:scale-95 transition-transform duration-100 ease-out text-on-surface">
+<span class="material-symbols-outlined text-[22px]">shopping_bag</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary ring-2 ring-surface"></span>
+</button>
+</div>
+</header>
+<!-- ================= MAIN CONTAINER ================= -->
+<main class="max-w-[480px] mx-auto pt-16 px-margin">
+<!-- Secondary Context Bar: Case Status Banner -->
+<div class="mt-3 flex items-center justify-between px-space-md py-2 bg-surface-container-low rounded-xl border border-surface-container-high">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant font-bold tracking-wide">CASE #SEC-8821 • CLOSED &amp; RESOLVED</span>
+</div>
+<div class="flex items-center gap-1 text-secondary">
+<span class="font-label-sm text-label-sm">VIP Tier</span>
+<span class="material-symbols-outlined text-[14px] text-amber-500" style="font-variation-settings: 'FILL' 1;">diamond</span>
+</div>
+</div>
+<!-- ================= 2. HERO CELEBRATION & RESTORATION BADGE ================= -->
+<section class="mt-5 text-center flex flex-col items-center">
+<!-- Premium Multi-layer Shield & Checkmark -->
+<div class="relative w-24 h-24 flex items-center justify-center mb-4">
+<!-- Glow Backing -->
+<div class="absolute inset-0 rounded-full bg-emerald-500/15 blur-xl animate-glow"></div>
+<div class="absolute inset-1 rounded-full bg-primary/10 blur-md"></div>
+<!-- Outer Ring -->
+<div class="relative w-20 h-20 rounded-full bg-surface-container-lowest border-2 border-emerald-500/30 flex items-center justify-center shadow-lg shadow-emerald-500/10">
+<!-- Inner Hex Shield Accent -->
+<div class="w-14 h-14 rounded-full bg-gradient-to-tr from-emerald-600 to-teal-500 flex items-center justify-center text-white shadow-inner">
+<span class="material-symbols-outlined text-[32px] text-white" style="font-variation-settings: 'FILL' 1;">lock_open</span>
+</div>
+<!-- Verified Floating Badge -->
+<div class="absolute -bottom-1 -right-1 w-7 h-7 rounded-full bg-surface-container-lowest shadow-md flex items-center justify-center border border-emerald-500/20">
+<span class="material-symbols-outlined text-[18px] text-emerald-600" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+</div>
+<!-- Restoration Pill Badge -->
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200/80 mb-3 shadow-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+<span class="font-label-sm text-label-sm tracking-wide font-bold">คืนสิทธิ์การใช้งานบัญชี 100% (FULL RESTORATION)</span>
+</div>
+<!-- Main Headline -->
+<h1 class="font-headline-xl-mobile text-headline-xl-mobile font-bold text-on-surface tracking-tight mb-2">
+        ปลดล็อกและคืนสิทธิ์บัญชีสำเร็จ
+      </h1>
+<!-- Welcome Salutation & Target Customer -->
+<div class="flex items-center justify-center gap-1.5 mb-2">
+<span class="font-label-md text-label-md text-secondary">ยินดีต้อนรับกลับสู่ LUMIÈRE,</span>
+<span class="font-label-md text-label-md font-bold text-primary">คุณ นรินทร์ วัฒนพาณิชย์</span>
+<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-amber-100 text-amber-800 border border-amber-200">VIP ELITE</span>
+</div>
+<!-- Subtitle Description -->
+<p class="font-body-md text-body-md text-secondary max-w-[380px] leading-relaxed mb-3">
+        ระบบได้ดำเนินการตรวจสอบเอกสารลงนามดิจิทัล (Digital Signature) และอนุมัติการยกเลิกระงับบัญชีของคุณเรียบร้อยแล้ว ทุกฟังก์ชันและสิทธิประโยชน์กลับมาพร้อมใช้งานตามปกติ
+      </p>
+<!-- Timestamp & Audit Reference -->
+<div class="flex items-center justify-center gap-1.5 px-3 py-1.5 bg-surface-container rounded-lg text-secondary">
+<span class="material-symbols-outlined text-[15px] text-secondary">schedule</span>
+<span class="font-body-sm text-body-sm">เวลาที่อนุมัติ: วันนี้, 14:58 น. • อ้างอิง #SEC-8821-RESTORED</span>
+</div>
+</section>
+<!-- ================= 3. OFFICER VERIFICATION STAMP / CERTIFICATE CARD ================= -->
+<section class="mt-6">
+<div class="relative bg-surface-container-lowest rounded-xl border border-surface-container-highest p-space-lg shadow-sm overflow-hidden">
+<!-- Top Verified Ribbon Line -->
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-emerald-500 via-primary to-amber-500"></div>
+<div class="flex items-start justify-between mb-3.5">
+<div>
+<div class="flex items-center gap-1.5 mb-1">
+<span class="material-symbols-outlined text-[16px] text-emerald-600" style="font-variation-settings: 'FILL' 1;">shield_with_heart</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">รับรองโดยฝ่ายความปลอดภัยพิเศษ (Concierge Security)</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">ผ่านการตรวจสอบตัวตนขั้นสูง e-KYC และอนุมัติด้วยระบบลายมือชื่อดิจิทัล</p>
+</div>
+<!-- Government / Compliance Watermark Badge -->
+<div class="flex flex-col items-end">
+<span class="font-label-sm text-label-sm text-tertiary bg-tertiary-fixed/40 px-2 py-0.5 rounded border border-tertiary-fixed font-bold tracking-tight">DGA &amp; BOT</span>
+<span class="text-[9px] text-secondary font-mono mt-0.5">COMPLIANT</span>
+</div>
+</div>
+<!-- Officer Info & Avatar -->
+<div class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low border border-surface-container-high mb-3">
+<div class="flex items-center gap-3">
+<div class="relative w-11 h-11 rounded-full overflow-hidden ring-2 ring-surface shadow-sm bg-surface-container-highest flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Close-up professional portrait of Officer Pitchapa, an Asian female luxury concierge security specialist wearing an elegant charcoal modern uniform against a minimal studio background with gentle rim lighting and polished high-end ambiance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLW7sy1Eb43lhymUiN0X_8RnY0xlDXu7jFDHtsjN1L5N7xNgMQCVUfRXZB6SHKO_NVt4bEgLboQuudEXYwH1eH18x4feWqOw4__Bi2FrCpQb80jUxipIaNI5IA-l4MvKt1gKNKaaAArkuD1nn2E2ibaYcetqXCXagFWaXjM3SmzphQt_h8jV268JI1RNasZjdvNr23A1qbgz_7TGq1TVaC8d3NY6-nRiB5r8uMXis"/>
+</div>
+<div>
+<div class="flex items-center gap-1">
+<span class="font-label-md text-label-md font-bold text-on-surface">พิชชาภา รัตนวิมล</span>
+<span class="material-symbols-outlined text-[14px] text-tertiary" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">Officer Pitchapa R. • ID: <span class="font-mono text-on-surface font-medium">#CS-9941</span></p>
+</div>
+</div>
+<div class="text-right">
+<span class="inline-block px-2 py-1 rounded bg-surface-container font-mono text-[10px] text-on-surface font-semibold border border-surface-container-high">
+              STAMP APPROVED
+            </span>
+</div>
+</div>
+<!-- Digital Signature Certificate Info -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between pt-2.5 border-t border-surface-container text-secondary gap-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-secondary">key</span>
+<span class="font-body-sm text-body-sm font-mono truncate max-w-[210px] text-on-surface-variant">PKI-CERT-8821-TH-2025</span>
+</div>
+<a class="inline-flex items-center gap-1 text-primary hover:text-primary-container font-label-md text-label-md font-bold transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]">download</span>
+<span>ใบรับรองสิทธิ์ (PDF)</span>
+</a>
+</div>
+</div>
+</section>
+<!-- ================= 4. RESTORED PRIVILEGES & SERVICES CHECKLIST ================= -->
+<section class="mt-6">
+<div class="flex items-center justify-between mb-3 px-1">
+<h2 class="font-headline-md text-headline-md text-on-surface">สิทธิ์และบริการที่คืนกลับมาสมบูรณ์</h2>
+<span class="font-label-sm text-label-sm text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full font-bold">5 รายการปลอดภัย</span>
+</div>
+<div class="space-y-2.5">
+<!-- Item 1: Payment & Cards -->
+<div class="flex items-start gap-3 p-3.5 bg-surface-container-lowest rounded-xl border border-surface-container-highest shadow-xs hover:border-surface-variant transition-all">
+<div class="w-9 h-9 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center flex-shrink-0 mt-0.5 border border-emerald-100">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">credit_card</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<h3 class="font-label-md text-label-md font-bold text-on-surface">ช่องทางชำระเงินและบัตรเครดิต</h3>
+<span class="font-label-sm text-label-sm text-emerald-600 flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                พร้อมใช้งาน
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">ปลดล็อกบัตรหลัก Visa Infinite (••• 4092) พร้อมเปิดเกราะ 2FA ยืนยันยอดอัตโนมัติ</p>
+</div>
+</div>
+<!-- Item 2: VIP Points -->
+<div class="flex items-start gap-3 p-3.5 bg-surface-container-lowest rounded-xl border border-surface-container-highest shadow-xs hover:border-surface-variant transition-all">
+<div class="w-9 h-9 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center flex-shrink-0 mt-0.5 border border-amber-100">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">diamond</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<h3 class="font-label-md text-label-md font-bold text-on-surface">สิทธิประโยชน์และคะแนนสะสม VIP</h3>
+<span class="font-label-sm text-label-sm text-emerald-600 flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                ครบถ้วน
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">
+              ยอดคงเหลือ <span class="font-bold text-on-surface font-mono">124,500 LUMIÈRE Points</span> และสถานะ VIP Lounge Access ได้รับการต่ออายุเต็มอัตรา
+            </p>
+</div>
+</div>
+<!-- Item 3: Orders Unfrozen -->
+<div class="flex items-start gap-3 p-3.5 bg-surface-container-lowest rounded-xl border border-surface-container-highest shadow-xs hover:border-surface-variant transition-all">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high text-on-surface flex items-center justify-center flex-shrink-0 mt-0.5 border border-surface-container">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<h3 class="font-label-md text-label-md font-bold text-on-surface">คำสั่งซื้อล่าสุด (Order #LM-9021)</h3>
+<span class="font-label-sm text-label-sm text-emerald-600 flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                ปลดอายัด
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">สินค้าคอลเลกชันฤดูใบไม้ผลิพร้อมจัดส่งโดย White-Glove Courier วันพรุ่งนี้</p>
+</div>
+</div>
+<!-- Item 4: Trusted Device Registered -->
+<div class="flex items-start gap-3 p-3.5 bg-surface-container-lowest rounded-xl border border-surface-container-highest shadow-xs hover:border-surface-variant transition-all">
+<div class="w-9 h-9 rounded-lg bg-blue-50 text-tertiary flex items-center justify-center flex-shrink-0 mt-0.5 border border-blue-100">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">phone_iphone</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<h3 class="font-label-md text-label-md font-bold text-on-surface">อุปกรณ์ที่เชื่อถือได้ (Trusted Device)</h3>
+<span class="font-label-sm text-label-sm text-emerald-600 flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                บันทึกแล้ว
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">บันทึก <span class="font-semibold text-on-surface">iPhone 15 Pro (Bangkok, TH)</span> เครื่องนี้เป็นอุปกรณ์หลักสำหรับการอนุมัติ</p>
+</div>
+</div>
+<!-- Item 5: Unknown Sessions Terminated -->
+<div class="flex items-start gap-3 p-3.5 bg-surface-container-lowest rounded-xl border border-surface-container-highest shadow-xs hover:border-surface-variant transition-all">
+<div class="w-9 h-9 rounded-lg bg-red-50 text-primary flex items-center justify-center flex-shrink-0 mt-0.5 border border-red-100">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">no_accounts</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<h3 class="font-label-md text-label-md font-bold text-on-surface">บังคับออกจากระบบในเครื่องอื่น</h3>
+<span class="font-label-sm text-label-sm text-emerald-600 flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                เสร็จสิ้น 100%
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">สั่ง Terminate และยกเลิกโทเค็นในอุปกรณ์แปลกปลอมทั้งหมดแล้วโดยทันที</p>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 5. SECURITY RECOMMENDATIONS ================= -->
+<section class="mt-6">
+<div class="p-4 rounded-xl bg-surface-container-low border border-surface-container-high">
+<div class="flex items-center gap-2 mb-2 text-on-surface font-bold">
+<span class="material-symbols-outlined text-[18px] text-tertiary">lightbulb</span>
+<span class="font-label-md text-label-md">คำแนะนำเพื่อความปลอดภัยต่อเนื่อง</span>
+</div>
+<ul class="space-y-2 text-secondary">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-emerald-600 mt-0.5">notifications_active</span>
+<span class="font-body-sm text-body-sm">
+              เปิดการแจ้งเตือนยอดใช้จ่ายผ่าน <span class="text-on-surface font-medium">SMS &amp; Push Notification</span> ทุกยอดธุรกรรมแบบเรียลไทม์
+            </span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-emerald-600 mt-0.5">security_update_good</span>
+<span class="font-body-sm text-body-sm">
+              หากพบคอมพิวเตอร์หรือโทรศัพท์เครื่องอื่นพยายามล็อกอิน ระบบ Concierge AI จะส่งเสียงเตือนและระงับให้อัตโนมัติทันที
+            </span>
+</li>
+</ul>
+</div>
+</section>
+<!-- ================= 6. PRIMARY ACTION BUTTONS ================= -->
+<section class="mt-8 space-y-3">
+<!-- Primary CTA: High conversion solid brand button -->
+<button class="w-full min-h-[50px] bg-primary text-on-primary rounded-[14px] font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-md shadow-primary/20 hover:bg-primary-container active:scale-[0.98] transition-all" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+<span>เข้าสู่หน้าหลักและเริ่มช้อปปิ้ง (Continue to Home)</span>
+</button>
+<!-- Secondary CTA: Ghost border action -->
+<button class="w-full min-h-[48px] bg-surface-container-lowest text-on-surface border-[1.5px] border-surface-container-highest rounded-[14px] font-label-md text-label-md font-bold flex items-center justify-center gap-2 hover:bg-surface-container active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined text-[18px] text-secondary">history</span>
+<span>ดูประวัติความปลอดภัยและการตั้งค่าบัญชี (Security Logs)</span>
+</button>
+<!-- Tertiary Link -->
+<div class="text-center pt-1">
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-secondary hover:text-on-surface transition-colors py-1" href="#">
+<span class="material-symbols-outlined text-[16px]">print</span>
+<span>พิมพ์หรือบันทึกสำเนาหลักฐานการคืนสิทธิ์</span>
+</a>
+</div>
+</section>
+<!-- ================= 7. FOOTER COMPLIANCE & PROTOCOL ================= -->
+<footer class="mt-8 mb-6 text-center text-secondary">
+<div class="flex items-center justify-center gap-2 mb-1.5">
+<span class="material-symbols-outlined text-[14px] text-emerald-600">lock</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">256-Bit TLS Bank Grade Encryption</span>
+</div>
+<p class="font-body-sm text-body-sm max-w-[340px] mx-auto text-secondary/80">
+        Certified by Bank of Thailand (BOT) &amp; Digital Government Agency (DGA) e-KYC Guidelines. Confidential to Khun Narin Wattanapanich.
+      </p>
+</footer>
+</main>
+<!-- ================= BOTTOM NAVIGATION BAR (from Shared Components JSON) ================= -->
+<!-- Active state determined as 'Home' because primary intent is completed restoration allowing return to Home shopping -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter h-16 bg-surface/90 backdrop-blur-md shadow-[0_-4px_20px_rgba(0,0,0,0.05)] border-t border-surface-variant/40">
+<!-- Tab 1: Home (ACTIVE - User is unblocked and guided to resume shopping) -->
+<a aria-current="page" class="flex flex-col items-center justify-center text-primary font-bold py-1 active:scale-95 transition-transform duration-100 ease-out" href="#">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Home</span>
+</a>
+<!-- Tab 2: Explore -->
+<a class="flex flex-col items-center justify-center text-secondary hover:text-primary transition-colors duration-150 py-1 active:scale-95 transition-transform duration-100 ease-out" href="#">
+<span class="material-symbols-outlined text-[24px]">explore</span>
+<span class="font-label-sm text-label-sm mt-0.5">Explore</span>
+</a>
+<!-- Tab 3: Cart -->
+<a class="flex flex-col items-center justify-center text-secondary hover:text-primary transition-colors duration-150 py-1 active:scale-95 transition-transform duration-100 ease-out relative" href="#">
+<span class="material-symbols-outlined text-[24px]">shopping_cart</span>
+<span class="font-label-sm text-label-sm mt-0.5">Cart</span>
+</a>
+<!-- Tab 4: Profile -->
+<a class="flex flex-col items-center justify-center text-secondary hover:text-primary transition-colors duration-150 py-1 active:scale-95 transition-transform duration-100 ease-out" href="#">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="font-label-sm text-label-sm mt-0.5">Profile</span>
+</a>
+</nav>
+<!-- Interactive Subtle Feedback Script -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Add subtle ripple / tactile press to cards
+      const actionCards = document.querySelectorAll('button, a');
+      actionCards.forEach(el => {
+        el.addEventListener('touchstart', () => {}, {passive: true});
+      });
+    });
+  </script>
+</body></html>

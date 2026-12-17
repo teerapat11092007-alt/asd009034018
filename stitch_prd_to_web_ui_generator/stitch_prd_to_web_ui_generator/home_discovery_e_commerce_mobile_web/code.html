@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>LUMIÈRE | Elevated Thai &amp; English Lifestyle Commerce</title>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+Thai:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-variant": "#e0e2e7",
+            "on-secondary-fixed-variant": "#474746",
+            "tertiary-fixed-dim": "#adc6ff",
+            "tertiary-fixed": "#d8e2ff",
+            "secondary-container": "#e2dfde",
+            "surface-container-low": "#f2f4f8",
+            "on-primary": "#ffffff",
+            "primary": "#b90c18",
+            "on-tertiary-fixed-variant": "#004395",
+            "secondary-fixed-dim": "#c8c6c5",
+            "on-surface-variant": "#5c403d",
+            "background": "#f7f9fe",
+            "on-tertiary-fixed": "#001a42",
+            "on-secondary": "#ffffff",
+            "on-error": "#ffffff",
+            "primary-fixed": "#ffdad6",
+            "on-surface": "#191c1f",
+            "secondary": "#5f5e5e",
+            "tertiary-container": "#2170e4",
+            "inverse-primary": "#ffb4ac",
+            "primary-container": "#dd2e2e",
+            "surface-dim": "#d8dade",
+            "surface": "#f7f9fe",
+            "surface-container": "#eceef2",
+            "primary-fixed-dim": "#ffb4ac",
+            "surface-bright": "#f7f9fe",
+            "on-primary-container": "#fffbff",
+            "on-secondary-fixed": "#1c1b1b",
+            "outline": "#906f6c",
+            "on-tertiary": "#ffffff",
+            "surface-tint": "#bd111b",
+            "secondary-fixed": "#e5e2e1",
+            "surface-container-lowest": "#ffffff",
+            "inverse-surface": "#2d3134",
+            "on-background": "#191c1f",
+            "surface-container-highest": "#e0e2e7",
+            "on-tertiary-container": "#fefcff",
+            "outline-variant": "#e5bdb9",
+            "on-primary-fixed": "#410003",
+            "error-container": "#ffdad6",
+            "tertiary": "#0058be",
+            "surface-container-high": "#e6e8ed",
+            "on-primary-fixed-variant": "#93000e",
+            "error": "#ba1a1a",
+            "on-error-container": "#93000a",
+            "inverse-on-surface": "#eff1f5",
+            "on-secondary-container": "#636262"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-2xl": "2rem",
+            "space-lg": "1rem",
+            "gutter-sm": "0.75rem",
+            "gutter": "1rem",
+            "margin-md": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "margin-lg": "2rem",
+            "margin": "1rem",
+            "space-md": "0.75rem",
+            "space-xl": "1.5rem"
+          },
+          "fontFamily": {
+            "label-md": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-md": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-xl-mobile": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-lg-mobile": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"],
+            "label-sm": ["Plus Jakarta Sans", "Noto Sans Thai", "sans-serif"]
+          },
+          "fontSize": {
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.005em", "fontWeight": "400" }],
+            "headline-xl-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.025em", "fontWeight": "800" }],
+            "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "700" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    /* Custom scrollbar suppression for horizontal rails */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased min-h-screen pb-24 selection:bg-primary selection:text-on-primary">
+<!-- ================= TOP APP BAR (Shared Component Anchor) ================= -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-margin h-14 bg-surface/90 dark:bg-inverse-surface/90 backdrop-blur-md shadow-sm">
+<!-- Leading Icon / Drawer Trigger -->
+<button aria-label="Open menu" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container active:scale-95 transition-transform duration-100 ease-out text-on-surface" type="button">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+<!-- Brand Wordmark -->
+<div class="flex items-center tracking-tight">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold tracking-tight text-on-surface">LUMIÈRE</span>
+</div>
+<!-- Trailing Action Cluster: Notifications & Shopping Bag -->
+<div class="flex items-center space-x-1">
+<button aria-label="Notifications" class="relative w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container active:scale-95 transition-transform duration-100 ease-out text-on-surface" type="button">
+<span class="material-symbols-outlined text-[22px]">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary ring-2 ring-surface-container-lowest"></span>
+</button>
+<button aria-label="View shopping bag" class="relative w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container active:scale-95 transition-transform duration-100 ease-out text-primary" type="button">
+<span class="material-symbols-outlined text-[24px]">shopping_bag</span>
+<span class="absolute 1 top-1.5 -right-0.5 bg-primary text-on-primary font-label-sm text-label-sm w-4 h-4 rounded-full flex items-center justify-center leading-none shadow-sm">3</span>
+</button>
+</div>
+</header>
+<!-- Canvas Container (Mobile First, Clamped on Desktop) -->
+<main class="pt-16 max-w-lg mx-auto md:max-w-4xl px-margin space-y-6">
+<!-- ================= SEARCH BAR INPUT COMPONENT ================= -->
+<section class="mt-2">
+<div class="relative flex items-center w-full h-12 bg-surface-container-low rounded-xl px-space-lg transition-all focus-within:ring-1 focus-within:ring-on-surface focus-within:bg-surface-container-lowest border border-surface-variant/50">
+<span class="material-symbols-outlined text-secondary text-[22px] mr-2">search</span>
+<input class="w-full bg-transparent border-0 p-0 text-on-surface placeholder:text-secondary font-body-md text-body-md focus:ring-0 focus:outline-none" placeholder="ค้นหาสินค้า แบรนด์ หรือหมวดหมู่..." type="text"/>
+<div class="flex items-center space-x-2 pl-2">
+<button aria-label="Search by camera" class="p-1.5 text-secondary hover:text-on-surface active:scale-95 transition" type="button">
+<span class="material-symbols-outlined text-[20px]">photo_camera</span>
+</button>
+<div class="h-4 w-[1px] bg-surface-variant"></div>
+<button aria-label="Filter search" class="p-1.5 text-secondary hover:text-on-surface active:scale-95 transition" type="button">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</button>
+</div>
+</div>
+</section>
+<!-- ================= FEATURED PROMO HERO CAROUSEL BANNER ================= -->
+<section class="relative overflow-hidden rounded-xl bg-surface-container-lowest border border-surface-variant/40 shadow-sm">
+<div class="relative w-full min-h-[170px] flex items-center p-space-xl overflow-hidden bg-gradient-to-r from-primary via-primary-container to-surface-tint text-on-primary">
+<!-- Abstract Atmospheric Glow -->
+<div class="absolute -right-8 -bottom-8 w-44 h-44 rounded-full bg-white/10 blur-2xl pointer-events-none"></div>
+<div class="absolute right-4 top-2 text-white/5 font-headline-xl font-extrabold select-none pointer-events-none text-right">
+          70%<br/>SALE
+        </div>
+<div class="relative z-10 max-w-[65%] space-y-2">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm bg-surface-container-lowest/20 backdrop-blur-md px-2.5 py-1 rounded-full uppercase tracking-wider text-on-primary border border-white/20">
+<span class="material-symbols-outlined text-[14px]">local_fire_department</span>
+            จำกัดเวลาเท่านั้น
+          </span>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-extrabold leading-tight text-on-primary">
+            MID-YEAR<br/>MEGA SALE
+          </h1>
+<p class="font-body-sm text-body-sm text-on-primary/90 font-medium">
+            ลดสูงสุด 70% + ส่งฟรีทุกออเดอร์ทั่วไทย
+          </p>
+<div class="pt-2">
+<button class="px-space-lg h-9 bg-surface-container-lowest text-on-surface font-label-md text-label-md rounded-xl hover:bg-surface-container active:scale-95 transition-all shadow-sm flex items-center space-x-1.5">
+<span>ช้อปเลย</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Hero Visual Badge Decoration -->
+<div class="absolute right-3 bottom-3 w-28 h-28 md:w-36 md:h-36 flex items-center justify-center">
+<div class="w-full h-full rounded-xl overflow-hidden shadow-md border border-white/30 transform rotate-3 hover:rotate-0 transition-transform">
+<img class="w-full h-full object-cover" data-alt="Modern lifestyle editorial showcase presenting minimal chic summer apparel, neutral ceramic vase, and wireless audio earbuds on a warm architectural stone block under crisp sunlight. Aesthetic studio light, warm neutral beige and vivid red accent tone." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCkqvnJ_ujBOIzUsH5XF25q7YOjMZbdOO_PmHwNfJ2wE7rURQvTpOPOPbNdSDXTOir5bbf--ifTRxwse5zmegawgrI2EBxXMsb2J7VCOf5Xzu5H69b_RC2hFQP7GMa1oHBTtaajTVEburku2MOqPLk5W-Cl-k1Kn3ON2zs58EiK-HtFZ5ONHyKXaRWF2AMd3msvq_Z3GB-uErGNL71cGO_ZLQ2koT9yNT3RTaG3d4"/>
+</div>
+</div>
+</div>
+<!-- Carousel Indicator Dots -->
+<div class="flex justify-center items-center gap-1.5 py-2.5 bg-surface-container-lowest">
+<span class="w-5 h-1.5 rounded-full bg-primary"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-surface-variant"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-surface-variant"></span>
+</div>
+</section>
+<!-- ================= CATEGORY QUICK NAVIGATION (Horizontal Rail) ================= -->
+<section>
+<div class="flex items-center justify-between mb-space-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface">หมวดหมู่ยอดนิยม</h2>
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition flex items-center" href="#all">
+          ดูทั้งหมด
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<div class="flex gap-3 overflow-x-auto no-scrollbar py-1 -mx-margin px-margin">
+<!-- Item: All (Active) -->
+<button class="flex flex-col items-center flex-shrink-0 group">
+<div class="w-14 h-14 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm group-active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[24px]">grid_view</span>
+</div>
+<span class="mt-2 font-label-md text-label-md text-on-surface font-bold">ทั้งหมด</span>
+</button>
+<!-- Item: Fashion -->
+<button class="flex flex-col items-center flex-shrink-0 group">
+<div class="w-14 h-14 rounded-full bg-surface-container-low text-on-surface flex items-center justify-center border border-surface-variant/40 group-active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[24px]">checkroom</span>
+</div>
+<span class="mt-2 font-label-md text-label-md text-secondary group-hover:text-on-surface">แฟชั่น</span>
+</button>
+<!-- Item: Gadgets -->
+<button class="flex flex-col items-center flex-shrink-0 group">
+<div class="w-14 h-14 rounded-full bg-surface-container-low text-on-surface flex items-center justify-center border border-surface-variant/40 group-active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[24px]">devices</span>
+</div>
+<span class="mt-2 font-label-md text-label-md text-secondary group-hover:text-on-surface">แก็ดเจ็ต</span>
+</button>
+<!-- Item: Beauty -->
+<button class="flex flex-col items-center flex-shrink-0 group">
+<div class="w-14 h-14 rounded-full bg-surface-container-low text-on-surface flex items-center justify-center border border-surface-variant/40 group-active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[24px]">spa</span>
+</div>
+<span class="mt-2 font-label-md text-label-md text-secondary group-hover:text-on-surface">ความงาม</span>
+</button>
+<!-- Item: Living -->
+<button class="flex flex-col items-center flex-shrink-0 group">
+<div class="w-14 h-14 rounded-full bg-surface-container-low text-on-surface flex items-center justify-center border border-surface-variant/40 group-active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[24px]">chair</span>
+</div>
+<span class="mt-2 font-label-md text-label-md text-secondary group-hover:text-on-surface">แต่งบ้าน</span>
+</button>
+<!-- Item: Footwear -->
+<button class="flex flex-col items-center flex-shrink-0 group">
+<div class="w-14 h-14 rounded-full bg-surface-container-low text-on-surface flex items-center justify-center border border-surface-variant/40 group-active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[24px]">steps</span>
+</div>
+<span class="mt-2 font-label-md text-label-md text-secondary group-hover:text-on-surface">รองเท้า</span>
+</button>
+</div>
+</section>
+<!-- ================= FLASH SALE HORIZONTAL MODULE ================= -->
+<section class="bg-surface-container-low rounded-xl p-space-md border border-surface-variant/40">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-primary text-[24px]" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Flash Sale</h2>
+<!-- Countdown Badge -->
+<div class="flex items-center space-x-1 bg-primary text-on-primary px-2 py-0.5 rounded-lg font-label-sm text-label-sm font-bold tracking-wider">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+<span>04:32:15</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase cursor-pointer hover:underline">ดูรอบนี้</span>
+</div>
+<!-- Horizontal Swipe Flash Sale Cards -->
+<div class="flex gap-3 overflow-x-auto no-scrollbar -mx-space-md px-space-md">
+<!-- Flash Item 1 -->
+<div class="flex-shrink-0 w-36 bg-surface-container-lowest rounded-xl p-2.5 shadow-sm border border-surface-variant/30 flex flex-col justify-between">
+<div class="relative w-full aspect-square rounded-lg bg-surface-container overflow-hidden mb-2">
+<img class="w-full h-full object-cover" data-alt="Premium wireless noise cancelling headphones in matte cream off-white resting against a geometric marble block. Studio bright minimal photography, contemporary lighting with elegant cast shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl0DWj5XqrH4mgackjEdooTKRZQ5zTRlTn6qbjfrjIil5ONZAFV_ofCGItdYw1mgwjXul0Nb__E2pd1SJ-XYD8k38JarnD6WaLze3skJMseCtDxoM2_MLPifC14EkVp8ey2PSpaULOZ3vyxAZHjnAPZMg9OPn2iwtRElMjdqzv2TsgxpTmKgcSAofEcsMC28V-hYBO8t9IEWaX2bHdOGAYZ04E9Ic19B9cpZNyC5o"/>
+<span class="absolute top-1.5 left-1.5 bg-primary text-on-primary font-label-sm text-label-sm px-1.5 py-0.5 rounded-md font-bold">
+              -60%
+            </span>
+</div>
+<div>
+<div class="flex items-baseline space-x-1.5">
+<span class="font-headline-md text-headline-md text-primary font-bold">฿1,190</span>
+<span class="font-body-sm text-body-sm text-secondary line-through">฿2,990</span>
+</div>
+<!-- Progress Bar -->
+<div class="mt-2 space-y-1">
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="w-[85%] h-full bg-primary rounded-full"></div>
+</div>
+<p class="font-label-sm text-label-sm text-secondary font-medium">ขายแล้ว 85%</p>
+</div>
+</div>
+</div>
+<!-- Flash Item 2 -->
+<div class="flex-shrink-0 w-36 bg-surface-container-lowest rounded-xl p-2.5 shadow-sm border border-surface-variant/30 flex flex-col justify-between">
+<div class="relative w-full aspect-square rounded-lg bg-surface-container overflow-hidden mb-2">
+<img class="w-full h-full object-cover" data-alt="Ultrasonic essential oil ceramic aromatherapy diffuser emitting a fine vertical mist against an ultra minimalist warm light interior background. Clean scandinavian zen atmosphere with organic shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuApdech16c6vL4cNtsU8OkGfQUlFcnwEyy-cwYU39py9pFWsFMFw3acBmxGjzuqZVs7ipC4e9ZciTPm5Jenc8vwhck3lIFqlL8DRnyOD39uDBr-NrEke1L6AW-qnYe2svGzJkvTOPvu1HAnJzNViIVjklWDtSa5ufchkXxV2Okx4cWkpmYVwZNG89TXzbJhYH22rkloOBQHwPhRmx-IA46m4I5gREgrYtzw6hW5DIc"/>
+<span class="absolute top-1.5 left-1.5 bg-primary text-on-primary font-label-sm text-label-sm px-1.5 py-0.5 rounded-md font-bold">
+              -50%
+            </span>
+</div>
+<div>
+<div class="flex items-baseline space-x-1.5">
+<span class="font-headline-md text-headline-md text-primary font-bold">฿890</span>
+<span class="font-body-sm text-body-sm text-secondary line-through">฿1,780</span>
+</div>
+<!-- Progress Bar -->
+<div class="mt-2 space-y-1">
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="w-[62%] h-full bg-primary rounded-full"></div>
+</div>
+<p class="font-label-sm text-label-sm text-secondary font-medium">ขายแล้ว 62%</p>
+</div>
+</div>
+</div>
+<!-- Flash Item 3 -->
+<div class="flex-shrink-0 w-36 bg-surface-container-lowest rounded-xl p-2.5 shadow-sm border border-surface-variant/30 flex flex-col justify-between">
+<div class="relative w-full aspect-square rounded-lg bg-surface-container overflow-hidden mb-2">
+<img class="w-full h-full object-cover" data-alt="Minimalist beige leather sneakers with crisp white rubber soles placed gracefully on an elevated architectural plinth. Soft directional sunlight highlighting fine calfskin texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBL4H6wSvdROx12ACcUPEVExRv37qW7D8NvqWgQr1-3NyEk7kMGfEWd_Xc6RT_yqOxOOc7aoepPzJz5PJ2mAEO9Enx-724eyMf95ghX5mCUtJ6IZxPsL9qIrJklUg6w_i4Kvg2KOotzu-mk-rSFWHVu3mtHtqavtQuFrkc30MCmyDjmsALAQtX0t-IaXtp8BsRj_Bc9HKMnP4WVwa1jeTUIc79LB31d0WBRevIAY-4"/>
+<span class="absolute top-1.5 left-1.5 bg-primary text-on-primary font-label-sm text-label-sm px-1.5 py-0.5 rounded-md font-bold">
+              -45%
+            </span>
+</div>
+<div>
+<div class="flex items-baseline space-x-1.5">
+<span class="font-headline-md text-headline-md text-primary font-bold">฿1,590</span>
+<span class="font-body-sm text-body-sm text-secondary line-through">฿2,890</span>
+</div>
+<!-- Progress Bar -->
+<div class="mt-2 space-y-1">
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="w-[40%] h-full bg-primary rounded-full"></div>
+</div>
+<p class="font-label-sm text-label-sm text-secondary font-medium">ขายแล้ว 40%</p>
+</div>
+</div>
+</div>
+<!-- Flash Item 4 -->
+<div class="flex-shrink-0 w-36 bg-surface-container-lowest rounded-xl p-2.5 shadow-sm border border-surface-variant/30 flex flex-col justify-between">
+<div class="relative w-full aspect-square rounded-lg bg-surface-container overflow-hidden mb-2">
+<img class="w-full h-full object-cover" data-alt="Sleek aluminum smart water bottle in matte slate finish sitting on a clean granite counter top. High end product photography showcasing crisp condensation drops with minimalist modern vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAUL6rTBU2JkDKpDaBWVQ1eH9BQjaVPvBeNz_ihzAcpMjQIjxkQkKgK_LP-J5JGmKo9fgkL7CDPUOS-NXQQsnCMHiPaJAtNcJKYlTRObWRgZ7DjIbotNfumqFsZHndBkyuozba9wLqzUq5PoI19glogN_FFdseai38OjG_-WsebU0aF-Yb5Mc2TdvhZPlmrDcRTPnIdDazs-Jia0p-rfdnQnNxzmgC5GMZy-9vEwY"/>
+<span class="absolute top-1.5 left-1.5 bg-primary text-on-primary font-label-sm text-label-sm px-1.5 py-0.5 rounded-md font-bold">
+              -30%
+            </span>
+</div>
+<div>
+<div class="flex items-baseline space-x-1.5">
+<span class="font-headline-md text-headline-md text-primary font-bold">฿690</span>
+<span class="font-body-sm text-body-sm text-secondary line-through">฿990</span>
+</div>
+<!-- Progress Bar -->
+<div class="mt-2 space-y-1">
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="w-[91%] h-full bg-primary rounded-full"></div>
+</div>
+<p class="font-label-sm text-label-sm text-secondary font-medium">ขายแล้ว 91%</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= CURATED COLLECTION / TRENDING 2-COLUMN GRID ================= -->
+<section class="space-y-3">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">สินค้าแนะนำยอดนิยม</h2>
+<p class="font-body-sm text-body-sm text-secondary">คัดสรรไอเทมดีไซน์โมเดิร์นเพื่อไลฟ์สไตล์คุณ</p>
+</div>
+<!-- Filter pill -->
+<button class="flex items-center space-x-1 text-on-surface font-label-md text-label-md bg-surface-container-lowest px-3 py-1.5 rounded-full border border-surface-variant/60 shadow-sm active:scale-95 transition">
+<span>ความนิยม</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+<!-- 2-Column Responsive Grid -->
+<div class="grid grid-cols-2 gap-gutter-sm md:gap-gutter">
+<!-- Product Card 1 -->
+<article class="bg-surface-container-lowest rounded-xl p-space-sm border border-surface-variant/40 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<!-- Image & Wishlist Container -->
+<div class="relative w-full aspect-[4/5] rounded-lg bg-surface-container overflow-hidden mb-2.5 group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Folded luxury relaxed fit linen resort shirt in warm oatmeal cream color on a pristine smooth concrete pedestal. High-key natural light photography, subtle shadows, ultra refined lifestyle catalog aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqdc-CoPNFf_4PMUCmSlAok8dCIQX9XN_3-wbeRjNs9hrdlxrPS5QP3MfpB2dpBH4M4M-xPjFVJsEKAwD23foyQpkehbSWb18M4ELZwZhu-jinZshfKm_zN_bZGNL1X0QWhSwA8_ZKdEEfXv3v0wNV4Fn1rXlDnb4hNg_noLN2DfnJASGfhUJ_CXsYha8t0rB6zQ54Vniudx8dTUnuXArNaRCtpAEYUZCyrU4WL_Y"/>
+<!-- Wishlist Floating Icon Button -->
+<button aria-label="Add to wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary active:scale-90 transition shadow-sm">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<span class="absolute bottom-2 left-2 bg-on-surface text-on-primary font-label-sm text-label-sm px-2 py-0.5 rounded-full">
+                ใหม่ล่าสุด
+              </span>
+</div>
+<!-- Content -->
+<div class="space-y-1">
+<div class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-[14px] text-amber-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">4.9</span>
+<span class="font-body-sm text-body-sm text-secondary">(128)</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface line-clamp-1 font-semibold">Minimalist Linen Shirt</h3>
+<p class="font-body-sm text-body-sm text-secondary line-clamp-1">เสื้อเชิ้ตลินินแท้เนื้อนุ่ม ระบายอากาศ</p>
+</div>
+</div>
+<!-- Price & Quick Add -->
+<div class="mt-3 pt-2 border-t border-surface-variant/30 flex items-center justify-between">
+<div>
+<p class="font-headline-md text-headline-md text-on-surface font-bold">฿1,290</p>
+<p class="font-body-sm text-body-sm text-secondary line-through">฿1,590</p>
+</div>
+<button aria-label="Add Minimalist Linen Shirt to cart" class="w-9 h-9 rounded-xl bg-surface-container-low hover:bg-primary hover:text-on-primary text-on-surface flex items-center justify-center active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+</div>
+</article>
+<!-- Product Card 2 -->
+<article class="bg-surface-container-lowest rounded-xl p-space-sm border border-surface-variant/40 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="relative w-full aspect-[4/5] rounded-lg bg-surface-container overflow-hidden mb-2.5 group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Matte black wireless noise-cancelling in-ear earbuds in an open charging case displayed on sleek reflective acrylic. Editorial studio illumination highlighting polished edges and minimal typography branding." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtGkaEb3QPiqNvsmagchcIT2XldmKyD5hTa45FX_n6VrYDb9yEesx-kohgBeJkVr5QzN0zVgoPgU8U-qUqz_QMmRRUIipYxTIh14sQLz565QVxWn383du2cRASUQ90E2kF3bT1EBXAW2sHWc7ntxvab49Sl2I2RWuH6OVlNKR42tMA0FefPTUdPBmG8-ZWmcE9hzSemkQj0fLPiS54vgPP-EqOMArSoG2gkIoJHyY"/>
+<button aria-label="Add to wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary active:scale-90 transition shadow-sm">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<span class="absolute bottom-2 left-2 bg-primary text-on-primary font-label-sm text-label-sm px-2 py-0.5 rounded-full font-bold">
+                HOT
+              </span>
+</div>
+<div class="space-y-1">
+<div class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-[14px] text-amber-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">4.8</span>
+<span class="font-body-sm text-body-sm text-secondary">(340)</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface line-clamp-1 font-semibold">Wireless ANC Earbuds Pro</h3>
+<p class="font-body-sm text-body-sm text-secondary line-clamp-1">หูฟังไร้สายระบบตัดเสียงรอบข้าง</p>
+</div>
+</div>
+<div class="mt-3 pt-2 border-t border-surface-variant/30 flex items-center justify-between">
+<div>
+<p class="font-headline-md text-headline-md text-on-surface font-bold">฿2,590</p>
+<p class="font-body-sm text-body-sm text-secondary line-through">฿3,890</p>
+</div>
+<button aria-label="Add Wireless ANC Earbuds Pro to cart" class="w-9 h-9 rounded-xl bg-surface-container-low hover:bg-primary hover:text-on-primary text-on-surface flex items-center justify-center active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+</div>
+</article>
+<!-- Product Card 3 -->
+<article class="bg-surface-container-lowest rounded-xl p-space-sm border border-surface-variant/40 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="relative w-full aspect-[4/5] rounded-lg bg-surface-container overflow-hidden mb-2.5 group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Sculptural terracotta ceramic aroma diffuser and natural botanical branch arranged thoughtfully in an airy contemporary architectural living room. Soft warm sunlight casting dramatic soft linear shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA89VPj7c0Dl4dRVC6TkFMrgs2JycfPICPO-QfvWZ1VeFR8YXxgC_GS6gu9tv52mjDCAq8iOKJ6U4E7w99WZC1xFMauFpxccOeKVpNPu-AJ9UpA6nYn-HRCfe5R_ho1z_rWcZjuAFyrTx-AVpXg8puFLOme4kJ9DeFfMOzQA-PzWC9t0hX-5w7eYsymOPcuKaRFSEP32_L0sGipYhIXidL6dXJjVu7B0MI8EbAEFtw"/>
+<button aria-label="Add to wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary active:scale-90 transition shadow-sm">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="space-y-1">
+<div class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-[14px] text-amber-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">5.0</span>
+<span class="font-body-sm text-body-sm text-secondary">(89)</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface line-clamp-1 font-semibold">Ceramic Aroma Diffuser</h3>
+<p class="font-body-sm text-body-sm text-secondary line-clamp-1">เครื่องพ่นอโรมาเซรามิกขึ้นรูปมือ</p>
+</div>
+</div>
+<div class="mt-3 pt-2 border-t border-surface-variant/30 flex items-center justify-between">
+<div>
+<p class="font-headline-md text-headline-md text-on-surface font-bold">฿1,450</p>
+<p class="font-body-sm text-body-sm text-secondary line-through">฿1,850</p>
+</div>
+<button aria-label="Add Ceramic Aroma Diffuser to cart" class="w-9 h-9 rounded-xl bg-surface-container-low hover:bg-primary hover:text-on-primary text-on-surface flex items-center justify-center active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+</div>
+</article>
+<!-- Product Card 4 -->
+<article class="bg-surface-container-lowest rounded-xl p-space-sm border border-surface-variant/40 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="relative w-full aspect-[4/5] rounded-lg bg-surface-container overflow-hidden mb-2.5 group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Tan saddle brown genuine leather crossbody bag with brushed brass hardware displayed on a minimalist off-white pedestal. Elegant luxury catalog presentation with crisp light and warm studio reflections." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1FPU9xZSLQMlQFaC4N-nI4pdwk43_cofWXsSxSX3iMYiNoMs4MXSnhI6QezfI_JEguK8EQyn8vIZfL5bo3rhOppX5y6EC8P5kH740kzBVusztZeomwDTIyLBBA_QKq8Lr1HONwrc2V0gP52edHdFV5trOcsA8I7M9_uZlIHcSJwGhEfAXJ-Hmd7e4wxjo3nIbe0M0zdletnqYCRCLvm84VSsfVCQjXzJM1opyiZs"/>
+<button aria-label="Add to wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary active:scale-90 transition shadow-sm">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="space-y-1">
+<div class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-[14px] text-amber-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">4.7</span>
+<span class="font-body-sm text-body-sm text-secondary">(215)</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface line-clamp-1 font-semibold">Leather Crossbody Bag</h3>
+<p class="font-body-sm text-body-sm text-secondary line-clamp-1">กระเป๋าสะพายข้างหนังแท้เกรดพรีเมียม</p>
+</div>
+</div>
+<div class="mt-3 pt-2 border-t border-surface-variant/30 flex items-center justify-between">
+<div>
+<p class="font-headline-md text-headline-md text-on-surface font-bold">฿2,190</p>
+<p class="font-body-sm text-body-sm text-secondary line-through">฿2,890</p>
+</div>
+<button aria-label="Add Leather Crossbody Bag to cart" class="w-9 h-9 rounded-xl bg-surface-container-low hover:bg-primary hover:text-on-primary text-on-surface flex items-center justify-center active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+</div>
+</article>
+</div>
+</section>
+<!-- Refined Brand Guarantee / Trust Badges -->
+<section class="grid grid-cols-3 gap-2 py-4 px-2 bg-surface-container-low rounded-xl border border-surface-variant/30 text-center">
+<div class="flex flex-col items-center p-2">
+<span class="material-symbols-outlined text-primary text-[24px] mb-1">verified</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">ของแท้ 100%</span>
+<span class="font-label-sm text-label-sm text-secondary">รับประกันทุกชิ้น</span>
+</div>
+<div class="flex flex-col items-center p-2 border-x border-surface-variant/40">
+<span class="material-symbols-outlined text-primary text-[24px] mb-1">local_shipping</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">ส่งฟรีทั่วไทย</span>
+<span class="font-label-sm text-label-sm text-secondary">เมื่อช้อปครบ ฿990</span>
+</div>
+<div class="flex flex-col items-center p-2">
+<span class="material-symbols-outlined text-primary text-[24px] mb-1">assignment_return</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">คืนสินค้าได้</span>
+<span class="font-label-sm text-label-sm text-secondary">ภายใน 14 วัน</span>
+</div>
+</section>
+</main>
+<!-- ================= BOTTOM NAVIGATION BAR (Shared Component Anchor) ================= -->
+<!-- 
+    Destination Rule: Home/Discovery is the primary top-level screen.
+    Active Tab Logic: Exact Match Priority -> "Home" is active.
+    Executed using style_active_navigation and style_inactive_navigation verbatim.
+  -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter h-16 bg-surface/90 dark:bg-inverse-surface/90 backdrop-blur-md shadow-[0_-4px_20px_rgba(0,0,0,0.05)] border-t border-surface-variant/40 dark:border-outline/20">
+<!-- Tab 1: Home (ACTIVE STATE) -->
+<a aria-current="page" class="flex flex-col items-center justify-center text-primary dark:text-inverse-primary font-bold py-1 hover:text-primary dark:hover:text-inverse-primary transition-colors duration-150 active:scale-95 transition-transform duration-100 ease-out" href="#home">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Home</span>
+</a>
+<!-- Tab 2: Explore -->
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim py-1 hover:text-primary dark:hover:text-inverse-primary transition-colors duration-150 active:scale-95 transition-transform duration-100 ease-out" href="#explore">
+<span class="material-symbols-outlined text-[24px]">explore</span>
+<span class="font-label-sm text-label-sm mt-0.5">Explore</span>
+</a>
+<!-- Tab 3: Cart -->
+<a class="relative flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim py-1 hover:text-primary dark:hover:text-inverse-primary transition-colors duration-150 active:scale-95 transition-transform duration-100 ease-out" href="#cart">
+<div class="relative">
+<span class="material-symbols-outlined text-[24px]">shopping_cart</span>
+<span class="absolute -top-1 -right-2 bg-primary text-on-primary font-label-sm text-label-sm w-4 h-4 rounded-full flex items-center justify-center leading-none">3</span>
+</div>
+<span class="font-label-sm text-label-sm mt-0.5">Cart</span>
+</a>
+<!-- Tab 4: Profile -->
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim py-1 hover:text-primary dark:hover:text-inverse-primary transition-colors duration-150 active:scale-95 transition-transform duration-100 ease-out" href="#profile">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="font-label-sm text-label-sm mt-0.5">Profile</span>
+</a>
+</nav>
+<!-- Interactive script for wishlist hearts & shopping micro-interactions -->
+<script>
+    document.querySelectorAll('button[aria-label="Add to wishlist"]').forEach(button => {
+      button.addEventListener('click', function(e) {
+        e.preventDefault();
+        const icon = this.querySelector('.material-symbols-outlined');
+        if (icon.style.fontVariationSettings && icon.style.fontVariationSettings.includes("'FILL' 1")) {
+          icon.style.fontVariationSettings = "'FILL' 0";
+          icon.classList.remove('text-primary');
+          icon.classList.add('text-on-surface');
+        } else {
+          icon.style.fontVariationSettings = "'FILL' 1";
+          icon.classList.remove('text-on-surface');
+          icon.classList.add('text-primary');
+        }
+      });
+    });
+  </script>
+</body></html>
